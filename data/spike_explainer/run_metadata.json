@@ -1,8 +1,8 @@
 {
-    "started_at": "2026-11-28T07:19:47.415129+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261128_071101/rank_changes.csv",
-    "selected_appid": "4653750",
-    "selected_game_title": "The Brave Few",
+    "started_at": "2026-11-28T19:56:42.124938+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261128_194643/rank_changes.csv",
+    "selected_appid": "3384600",
+    "selected_game_title": "Professor Layton and the New World of Steam",
     "top_n": 1,
     "old_snapshot_date": "2026-11-25",
     "new_snapshot_date": "2026-11-28",
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-11-28T07:19:47.415141+00:00",
+    "finished_at": "2026-11-28T19:56:42.124956+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }

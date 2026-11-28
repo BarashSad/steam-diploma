@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+3384600,Professor Layton and the New World of Steam,"""Professor Layton and the New World of Steam"" Steam",general,1,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"""Professor Layton and the New World of Steam"" trailer",general,1,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"""Professor Layton and the New World of Steam"" gameplay",general,1,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"""Professor Layton and the New World of Steam"" demo",general,1,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"""Professor Layton and the New World of Steam"" release date",general,1,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"""Professor Layton and the New World of Steam"" announcement",general,1,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"""Professor Layton and the New World of Steam"" preview",general,1,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"""Professor Layton and the New World of Steam"" review",general,1,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"""Professor Layton and the New World of Steam"" publisher",general,1,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"""Professor Layton and the New World of Steam"" developer",general,1,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"site:pcgamer.com ""Professor Layton and the New World of Steam""",press,2,tavily,False,General budget exhausted,0
+3384600,Professor Layton and the New World of Steam,"site:rockpapershotgun.com ""Professor Layton and the New World of Steam""",press,2,tavily,False,General budget exhausted,0
+3384600,Professor Layton and the New World of Steam,"site:ign.com ""Professor Layton and the New World of Steam""",press,2,tavily,False,General budget exhausted,0
+3384600,Professor Layton and the New World of Steam,"site:gamespot.com ""Professor Layton and the New World of Steam""",press,2,tavily,False,General budget exhausted,0
+3384600,Professor Layton and the New World of Steam,"site:game8.co ""Professor Layton and the New World of Steam""",press,2,tavily,False,General budget exhausted,0
+3384600,Professor Layton and the New World of Steam,"site:reddit.com ""Professor Layton and the New World of Steam""",social,3,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"site:tiktok.com ""Professor Layton and the New World of Steam""",social,4,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"site:instagram.com ""Professor Layton and the New World of Steam""",social,4,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"site:x.com ""Professor Layton and the New World of Steam""",social,4,tavily,True,,5
+3384600,Professor Layton and the New World of Steam,"site: ""Professor Layton and the New World of Steam""",social,4,tavily,True,,5

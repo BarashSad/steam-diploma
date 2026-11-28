@@ -1,0 +1,21 @@
+{
+    "appnews": {
+        "appid": 3384600,
+        "newsitems": [
+            {
+                "gid": "1849192144186243",
+                "title": "Professor Layton and the New World of Steam arrives December 9 with Steam Deck support",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1849192144186243",
+                "is_external_url": true,
+                "author": "",
+                "contents": "For fans of puzzle mystery adventures, Professor Layton and the New World of Steam is set to arrive on December 9th. Read the full article here: https://www.gamingonlinux.com/2026/11/professor-layton-and-the-new-world-of-steam-arrives-december-9-with-steam-deck-support/ ",
+                "feedlabel": "GamingOnLinux",
+                "date": 1794557206,
+                "feedname": "GamingOnLinux",
+                "feed_type": 0,
+                "appid": 3384600
+            }
+        ],
+        "count": 1
+    }
+}
