@@ -1,0 +1,9 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+4264000,Orion Blue,Orion Blue,625,569,56,56,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Nov 29, 2026","Nov 29, 2026",False
+4653750,The Brave Few,The Brave Few,552,498,54,54,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Nov 30, 2026","Nov 30, 2026",False
+3384600,Professor Layton and the New World of Steam,Professor Layton and the New World of Steam,1031,986,45,45,up,upward_spike,$64.99,$64.99,False,"Dec 9, 2026","Dec 9, 2026",False
+4018610,A Game About Digging A Hole™ Together,A Game About Digging A Hole™ Together,916,883,33,33,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Dec 4, 2026","Dec 4, 2026",False
+3509380,GrimKeep,GrimKeep,570,538,32,32,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Nov 30, 2026","Nov 30, 2026",False
+5189950,Winx Club - Moonlight Quest,Winx Club - Moonlight Quest,306,276,30,30,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Nov 29, 2026","Nov 29, 2026",False
+4542740,Dinghai: The Ocean Pillar,Dinghai: The Ocean Pillar,903,880,23,23,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Dec 2, 2026","Dec 2, 2026",False
+5518060,Flarefall,Flarefall,941,920,21,21,up,upward_spike,Free,Free,False,2027,2027,False

@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-11-29T20:22:34.485860+00:00",
+    "timestamp": "20261129_202234",
+    "input_file": "data/spike_explainer/2026-11-29__appid_4264000__rank_625_to_569__up_56/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-11-29__appid_4264000__rank_625_to_569__up_56/llm_outputs/gemini_20261129_202234.md",
+    "game_title": "Orion Blue",
+    "appid": "4264000",
+    "duration_sec": 25.11,
+    "response_length": 7370,
+    "error": null
+}
