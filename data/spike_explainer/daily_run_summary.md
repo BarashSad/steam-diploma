@@ -1,4 +1,4 @@
 # Daily Spike Run
-Analyzed: Professor Layton and the New World of Steam
+Analyzed: The Brave Few
 Tavily Budget Used: 15
 Errors: 0

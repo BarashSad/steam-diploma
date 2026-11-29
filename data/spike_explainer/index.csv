@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-11-28T19:56:25.560181+00:00,3384600,Professor Layton and the New World of Steam,data/spike_explainer/2026-11-28__appid_3384600__rank_1100_to_1063__up_37,37,70,data/spike_explainer/2026-11-28__appid_3384600__rank_1100_to_1063__up_37/llm_summary_input.md
+2026-11-29T06:51:40.535924+00:00,4653750,The Brave Few,data/spike_explainer/2026-11-29__appid_4653750__rank_587_to_552__up_35,35,85,data/spike_explainer/2026-11-29__appid_4653750__rank_587_to_552__up_35/llm_summary_input.md

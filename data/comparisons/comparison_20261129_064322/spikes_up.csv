@@ -1,0 +1,5 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+4653750,The Brave Few,The Brave Few,587,552,35,35,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Nov 30, 2026","Nov 30, 2026",False
+3384600,Professor Layton and the New World of Steam,Professor Layton and the New World of Steam,1063,1031,32,32,up,upward_spike,$64.99,$64.99,False,"Dec 9, 2026","Dec 9, 2026",False
+4264000,Orion Blue,Orion Blue,653,625,28,28,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Nov 29, 2026","Nov 29, 2026",False
+4018610,A Game About Digging A Hole™ Together,A Game About Digging A Hole™ Together,943,916,27,27,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Dec 4, 2026","Dec 4, 2026",False
