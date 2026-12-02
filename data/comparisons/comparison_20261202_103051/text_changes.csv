@@ -1,0 +1,9 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+3788110,DungeonBox,DungeonBox,415,389,26,26,up,upward_spike,Unpriced (Coming Soon),Free,True,"Dec 1, 2026",Coming soon,True
+3432980,Ballistic.exe,Ballistic.exe,496,483,13,13,up,none,Free,Free,False,2027,"Mar 11, 2027",True
+2359660,Arisen Force: Vonimir,Arisen Force: Vonimir,717,709,8,8,up,none,Unpriced (Coming Soon),Free,True,December 2026,"Jan 17, 2027",True
+3651540,Peeping Office Worker,Peeping Office Worker,321,316,5,5,up,none,Unpriced (Coming Soon),Unpriced (Coming Soon),False,December 2026,"Dec 17, 2026",True
+3126410,Expedition: Into Darkness,Expedition: Into Darkness,103,101,2,2,up,none,Unpriced (Coming Soon),Free,True,Q4 2026,Q2 2027,True
+3092530,Fate Trigger,Fate Trigger,108,109,-1,1,down,none,Free,Free,False,2026,2027,True
+4280880,SHORE,SHORE,505,504,1,1,up,none,Unpriced (Coming Soon),Free,True,Q4 2026,2027,True
+3106270,HELLCARD II,HELLCARD II,834,835,-1,1,down,none,Free,Free,False,Q1 2027,"Jan 21, 2027",True

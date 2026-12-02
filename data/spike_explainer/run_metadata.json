@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-01T01:44:34.380516+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261201_013408/rank_changes.csv",
-    "selected_appid": "3384600",
-    "selected_game_title": "Professor Layton and the New World of Steam",
+    "started_at": "2026-12-02T10:40:43.981516+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261202_103051/rank_changes.csv",
+    "selected_appid": "5398980",
+    "selected_game_title": "Hitch Happens",
     "top_n": 1,
-    "old_snapshot_date": "2026-11-28",
-    "new_snapshot_date": "2026-12-01",
+    "old_snapshot_date": "2026-11-29",
+    "new_snapshot_date": "2026-12-02",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-01T01:44:34.380532+00:00",
+    "finished_at": "2026-12-02T10:40:43.981532+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
