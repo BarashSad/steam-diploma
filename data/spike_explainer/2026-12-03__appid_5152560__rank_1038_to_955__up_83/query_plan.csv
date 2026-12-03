@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5152560,Quadrillion Carrots,"""Quadrillion Carrots"" Steam",general,1,tavily,True,,5
+5152560,Quadrillion Carrots,"""Quadrillion Carrots"" trailer",general,1,tavily,True,,5
+5152560,Quadrillion Carrots,"""Quadrillion Carrots"" gameplay",general,1,tavily,True,,5
+5152560,Quadrillion Carrots,"""Quadrillion Carrots"" demo",general,1,tavily,True,,5
+5152560,Quadrillion Carrots,"""Quadrillion Carrots"" release date",general,1,tavily,True,,5
+5152560,Quadrillion Carrots,"""Quadrillion Carrots"" announcement",general,1,tavily,True,,5
+5152560,Quadrillion Carrots,"""Quadrillion Carrots"" preview",general,1,tavily,True,,5
+5152560,Quadrillion Carrots,"""Quadrillion Carrots"" review",general,1,tavily,True,,5
+5152560,Quadrillion Carrots,"""Quadrillion Carrots"" publisher",general,1,tavily,True,,5
+5152560,Quadrillion Carrots,"""Quadrillion Carrots"" developer",general,1,tavily,True,,5
+5152560,Quadrillion Carrots,"site:pcgamer.com ""Quadrillion Carrots""",press,2,tavily,False,General budget exhausted,0
+5152560,Quadrillion Carrots,"site:rockpapershotgun.com ""Quadrillion Carrots""",press,2,tavily,False,General budget exhausted,0
+5152560,Quadrillion Carrots,"site:ign.com ""Quadrillion Carrots""",press,2,tavily,False,General budget exhausted,0
+5152560,Quadrillion Carrots,"site:gamespot.com ""Quadrillion Carrots""",press,2,tavily,False,General budget exhausted,0
+5152560,Quadrillion Carrots,"site:game8.co ""Quadrillion Carrots""",press,2,tavily,False,General budget exhausted,0
+5152560,Quadrillion Carrots,"site:reddit.com ""Quadrillion Carrots""",social,3,tavily,True,,5
+5152560,Quadrillion Carrots,"site:tiktok.com ""Quadrillion Carrots""",social,4,tavily,True,,5
+5152560,Quadrillion Carrots,"site:instagram.com ""Quadrillion Carrots""",social,4,tavily,True,,5
+5152560,Quadrillion Carrots,"site:x.com ""Quadrillion Carrots""",social,4,tavily,True,,5
+5152560,Quadrillion Carrots,"site: ""Quadrillion Carrots""",social,4,tavily,True,,5

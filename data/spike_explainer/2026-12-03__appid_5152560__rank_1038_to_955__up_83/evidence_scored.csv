@@ -1,0 +1,662 @@
+appid,evidence_type,date_classification,url,title,snippet,contents_preview,matched_keywords,evidence_score,confidence_label,reason_for_score,query_group
+5152560,youtube_video,inside_spike_window,https://www.youtube.com/watch?v=dzWSLlWxJxc,Quadrillion Carrots - Official Launch Trailer,,Start with your bare hands. End up harvesting a quadrillion carrots! Quadrillion Carrots is a first-person incremental farming game ...,trailer,85,strong,Inside spike window (+30); YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+5152560,youtube_video,inside_spike_window,https://www.youtube.com/watch?v=jo482P-CkJ4,Quadrillion Carrots - Trailer,,"Welcome to Quadrillion Carrots, a first-person incremental farming game where you start with your bare hands and work your way ...",trailer,85,strong,Inside spike window (+30); YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+5152560,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302235433,Quadrillion Carrots - Gameplay Improvements & Bug Fixes,,"We've rolled out a new update for Quadrillion Carrots! This patch brings bug fixes, performance improvements, and several gameplay changes to make carrot harvesting smoother and more enjoyable.Patch NotesBug Fixes & Optimization: Fixed various bugs and improved overall game performance.Improved Robo",gameplay,75,strong,Inside extended window (+15); Official Steam News (+20); Exact title match (+20); Keywords ['gameplay'] (+20),
+5152560,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302231767,Quadrillion Carrots Launches December 3!,,"Hey, carrot enjoyers!We've got some exciting news Quadrillion Carrots is officially launching on December 3 on Steam and PS5! 🎉The response to our demo has been incredible! Seeing you play, share your feedback, and get completely carried away harvesting carrots means a lot to us. And with over 15,00",demo,75,strong,Inside extended window (+15); Official Steam News (+20); Exact title match (+20); Keywords ['demo'] (+20),
+5152560,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114037477,Quadrillion Carrots: Demo Now Localized,,Localization & BalanceAdded localization for all announced languages.Increased the power of later Hand upgrades.Increased the base values of Pitchfork upgrades.Adjusted upgrade prices.Reduced Fountain bonuses by 10%.Robot ReworkThe robot has been completely reworked. It now collects carrots that hav,demo,75,strong,Inside extended window (+15); Official Steam News (+20); Exact title match (+20); Keywords ['demo'] (+20),
+5152560,steam_news,inside_spike_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999538,Quadrillion Carrots Is Steam Deck & Steam Machine Verified!,,"Howdy, carrot farmers!We’re happy to announce that Quadrillion Carrots is officially Steam Deck and Steam Machine Verified!Starting December 3, you’ll be able to enjoy the game on both devices.Whether you’re playing on the go or relaxing on your couch, you can pull carrots, unlock new tools, upgrade",,70,strong,Inside spike window (+30); Official Steam News (+20); Exact title match (+20),
+5152560,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=VxiOK3jVZ0s,Quadrillion Carrots - FuLL Gameplay [4K 60fps PC ULTRA],,Quadrillion Carrots - FuLL Gameplay [4K 60fps PC ULTRA] #farming #simulation #quadrillioncarrots Harvest an absurd number ...,gameplay,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['gameplay'] (+20),
+5152560,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=ta-2-mkPR5o,Diggy Diggy Carrot! - Quadrillion Carrots (Demo),,"Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming ...",demo,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['demo'] (+20),
+5152560,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=cM1STIaB92I,"Quadrillion Carrots Demo PS5, Let&#39;s Check It Out.",,"Join me as we explore the game, discover what it's all about and see whether it's one worth keeping an eye on for the full release.",demo,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['demo'] (+20),
+5152560,youtube_video,inside_spike_window,https://www.youtube.com/watch?v=QuKXDim1CK0,I need to pull up 1 Quadrillion carrots,,Check out my NEW channel memberships for exclusive videos and my discord! Become a member ➞ https://bit.ly/ImCadeSub ...,,65,strong,Inside spike window (+30); YouTube (+15); Exact title match (+20),
+5152560,youtube_video,inside_spike_window,https://www.youtube.com/watch?v=QuKXDim1CK0,I need to pull up 1 Quadrillion carrots,,Check out my NEW channel memberships for exclusive videos and my discord! Become a member ➞ https://bit.ly/ImCadeSub ...,,65,strong,Inside spike window (+30); YouTube (+15); Exact title match (+20),
+5152560,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880479584,"25,000 WISHLISTS! THANK YOU!",,"25,000 wishlists! That's an incredible number of carrots on our journey, and we're so happy to see so many of you excited about Quadrillion Carrots.Thank you for every wishlist, every comment, every video, and every bit of support you've shown us. It genuinely means a lot to our team!We're continuin",,55,medium,Inside extended window (+15); Official Steam News (+20); Exact title match (+20),
+5152560,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114042641,"10,000 Wishlists — Thank You!🥕",,"Quadrillion Carrots gained 10,000 wishlists during Steam Next Fest! Thank you for playing, wishlisting, and supporting the game!",,55,medium,Inside extended window (+15); Official Steam News (+20); Exact title match (+20),
+5152560,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114029439,New Demo Update!,,Added a new helper robotFixed several bugsThe Map now only shows content available in the demoPitchforks are now cheaperThanks for playing the demo and sending us your feedback!,demo,55,medium,Inside extended window (+15); Official Steam News (+20); Keywords ['demo'] (+20),
+5152560,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706694691,"Demo Update! New Upgrades, Music & More",,"Thanks for playing the demo and sharing your feedback! Here's what's new in this update:Balance & UpgradesAdded new upgrade levels for Hand and Pitchfork.Adjusted upgrade and tool prices and stats.Reduced the number of coins found in chests.Carrot Vision now has a limited duration, with updated UI i",demo,55,medium,Inside extended window (+15); Official Steam News (+20); Keywords ['demo'] (+20),
+5152560,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706689864,"2,000+ Wishlists! Thank You for the Amazing Support! 🥕",,"We’ve reached over 2,000 wishlists in just a few days!A huge thank you to everyone who has added Quadrillion Carrots to their Wishlist! We’ve reached over 2,000 wishlists in just a few days, and it’s great to see so much interest in our game. 🥕Start by picking carrots by hand, then upgrade your tool",,55,medium,Inside extended window (+15); Official Steam News (+20); Exact title match (+20),
+5152560,youtube_video,outside_window,https://www.youtube.com/watch?v=1KSRDOq-84Q,Quadrillion Carrots - Demo Launch Trailer,,https://store.steampowered.com/app/5152560/Quadrillion_Carrots/ Harvest an absurd number of carrots and turn hard work into ...,"trailer, demo",55,medium,"YouTube (+15); Exact title match (+20); Keywords ['trailer', 'demo'] (+20)",
+5152560,youtube_video,outside_window,https://www.youtube.com/watch?v=_C_FP2FgtX8,Quadrillion Carrots - Official Trailer,,"Quadrillion Carrots, the chaotic first-person carrot-harvesting simulator Steam: ...",trailer,55,medium,YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+5152560,youtube_video,outside_window,https://www.youtube.com/watch?v=LHdnnEMZCJQ,Quadrillion Carrots – Official Launch Trailer,,"quadrillioncarrots Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, ...",trailer,55,medium,YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+5152560,steam_news,inside_spike_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004146,"50,000 Wishlists! Thank You!",,"That’s a huge milestone for our team, and we’re incredibly grateful to everyone who helped us get here.Thank you for wishlisting the game, sharing it with others, and supporting our work.It really means a lot to an indie team like ours.We can’t wait for you to experience the full game.See you on Dec",,50,medium,Inside spike window (+30); Official Steam News (+20),
+5152560,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=__uY5xvtUWo,Quadrillion Carrots,,Sleep Channel - https://www.youtube.com/@SleepyDF-s8t They're carrots Game: Quadrillion Carrots Music provided by: ...,,50,medium,Inside extended window (+15); YouTube (+15); Exact title match (+20),
+5152560,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=AWfKxG8D2TU,one quadrillion carrots,,Become a Channel Member ➞ https://www.youtube.com/@AzrilichIdle/join ▻Twitter https://x.com/azrilich ☆ Instagram ...,,50,medium,Inside extended window (+15); YouTube (+15); Exact title match (+20),
+5152560,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=LUrpBCIo91M,Pulling 1 Carrot At A Time ... Quadrillion Carrots,,"Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming ...",,50,medium,Inside extended window (+15); YouTube (+15); Exact title match (+20),
+5152560,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=__uY5xvtUWo,Quadrillion Carrots,,Sleep Channel - https://www.youtube.com/@SleepyDF-s8t They're carrots Game: Quadrillion Carrots Music provided by: ...,,50,medium,Inside extended window (+15); YouTube (+15); Exact title match (+20),
+5152560,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=GmusL9o-h6o,I Didn&#39;t Expect a Carrot Game to Be This Fun | Quadrillion Carrots,,"Cookie picked this one for me. It's a game about pulling carrots out of the ground, and I went in expecting to be pretty bored.",,50,medium,Inside extended window (+15); YouTube (+15); Exact title match (+20),
+5152560,social_post,unknown_date,https://www.tiktok.com/@koalachills/video/7526131913900199184,Koala Chills on TikTok,"Title: Koala Chills on TikTok
+Image 1: Abzu is the Most Relaxing Game I've Ever Played Ever wondered what life is like beneath the surface of the ocean. This game was actually recommended by @atthedeskof in one of my previous  Tiktok videos, and I liked to thank you mate for bringing this game to my attention  Check out the full review on my channel for the full breakdown. Abzu is the Most Relaxing Game I've Ever Played. Ever wondered what life is like beneath the surface of the ocean. This game was actually recommended by @atthedeskof in one of my previous Tiktok videos, and I liked to thank you mate for bringing this game to my attention. Image 3: Reshine Demo – Bringing a Forgotten World Back to Life https://www.youtube.com/@koalachills https://store.steampowered.com/app/4513190/https://store.steampowered.com/app/4668060/Reshine_Demo/ #koalachills #vtuber #cozygames #envtuber #aussie #chillvibes #positivevibes #steam #steamdemo #reshine #restoration #cleaning #vintage. Reshine Demo – Bringing a Forgotten World Back to Life. https://www.youtube.com/@koalachills https://store.steampowered.com/app/4513190/https://store.steampowered.com/app/4668060/Reshine_Demo/. Image 6: Totally Nutz Demo – Pure 80s Cartoon Chaos https://www.youtube.com/@koalachills https://store.steampowered.com/app/4513190/Totally_Nutz_An_80s_Adventure_Demo/ #koalachills #vtuber #cozygames #envtuber #aussie #chillvibes #positivevibes #steam #steamdemo #totallynutz #hiddenobject #80s. Totally Nutz Demo – Pure 80s Cartoon Chaos https://www.youtube.com/@koalachills https://store.steampowered.com/app/4513190/Totally_Nutz_An_80s_Adventure_Demo/ #koalachills #vtuber #cozygames #envtuber #aussie #chillvibes #positivevibes #steam #steamdemo #totallynutz #hiddenobject #80s. Image 7: Moomin: Midsummer Madness Demo – A Whimsical Adventure Full of Heart https://www.youtube.com/@koalachills https://store.steampowered.com/app/4463520/Moomin_Midsummer_Madness/ #koalachills #vtuber #cozygames #envtuber #aussie #chillvibes #positivevibes #steam #steamdemo #moominmidsummermadness #moomintroll. Moomin: Midsummer Madness Demo – A Whimsical Adventure Full of Heart https://www.youtube.com/@koalachills https://store.steampowered.com/app/4463520/Moomin_Midsummer_Madness/ #koalachills #vtuber #cozygames #envtuber #aussie #chillvibes #positivevibes #steam #steamdemo #moominmidsummermadness #moomintroll. Image 9: Quadrillion Carrots Demo – Harvesting an Absurd Number of Carrots With Robot Helpers https://www.youtube.com/@koalachills https://store.steampowered.com/app/5152560/Quadrillion_Carrots/ #koalachills #vtuber #cozygames #envtuber #aussie #chillvibes #positivevibes #cozycorner #steam #steamdemo #quadrillioncarrots #farming #incremental. Quadrillion Carrots Demo – Harvesting an Absurd Number of Carrots With Robot Helpers https://www.youtube.com/@koalachills https://store.steampowered.com/app/5152560/Quadrillion_Carrots/ #koalachills #vtuber #cozygames #envtuber #aussie #chillvibes #positivevibes #cozycorner #steam #steamdemo #quadrillioncarrots #farming #incremental. Image 12: RhythMania Demo – A Burst of Rhythm, Colour, and Cozy Chaos https://www.youtube.com/@koalachills https://store.steampowered.com/app/3647530/RhythMania_Demo/ #koalachills #vtuber #cozygames #envtuber #aussie #chillvibes #positivevibes #cozycorner #steam #steamdemo #rhythmania #music #brazillian. RhythMania Demo – A Burst of Rhythm, Colour, and Cozy Chaos https://www.youtube.com/@koalachills https://store.steampowered.com/app/3647530/RhythMania_Demo/ #koalachills #vtuber #cozygames #envtuber #aussie #chillvibes #positivevibes #cozycorner #steam #steamdemo #rhythmania #music #brazillian.",,demo,45,medium,Social Index (+5); Exact title match (+20); Keywords ['demo'] (+20),social
+5152560,social_post,unknown_date,https://www.instagram.com/p/DgSsUL9lgHv,PS5: Quadrillion Carrots [Demo] - Instagram,"The Carrots Leaderboard Campaign is officially ON! Play, collect Carrots and climb your way to the Top 3 for a chance to win: 1st — 5",,demo,45,medium,Social Index (+5); Exact title match (+20); Keywords ['demo'] (+20),social
+5152560,social_post,unknown_date,https://gameswithdemos.com/games/quadrillion-carrots,Quadrillion Carrots demo: players and release date,"Steam users tag Quadrillion Carrots as Incremental, Collectathon, First-Person, Cleaning and Relaxing. Its Steam page lists it as single-player only. Quadrillion Carrots is being made by TryMyGames.
+
+> 🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+Wishlist on Steam ▶ Play the demo
+
+## Browse related lists [...] Single-player game demosSimulation game demosAutomation game demos
+
+Steam tags: Incremental, Collectathon, First-Person, Cleaning, Relaxing, Simulation, Casual, Physics, Automation, Cozy.
+
+| Demo | Demo live |
+---|
+| Demo up since | Oct 16, 2026 |
+| In the demo now | 69 (Nov 25, 16:28 UTC) |
+| 7-day peak | 121 |
+| Full game | Dec 3, 2026 |
+| Play | Single-player |
+| Platforms | Windows, Linux |
+| Developer | TryMyGames |
+| Publisher | Own It Interactive | [...] Yes. Quadrillion Carrots has a free demo on Steam; it went up on Oct 16, 2026, 40 days ago. Developers can take a demo down at any time, so it may not stay.
+
+## When does Quadrillion Carrots come out?
+
+Quadrillion Carrots is planned for Dec 3, 2026, according to its Steam store page. Release dates of unreleased games often move. Wishlisting it on Steam sends a notice when it releases.
+
+## How many people are playing the Quadrillion Carrots demo?",,"demo, release date",45,medium,"Social Index (+5); Exact title match (+20); Keywords ['demo', 'release date'] (+20)",social
+5152560,social_post,unknown_date,https://www.facebook.com/61589677057313/videos/quadrillion-carrots-is-a-farming-incremental-with-a-grenade-launcherin-the-game-/2137667800956671,"Sonoket Gaming on Facebook: ""Quadrillion Carrots is a farming incremental with a grenade launcher in the game quadrillion carrots…""","in the game quadrillion carrots you have to pick up carrots out of the farm and then deposit them for money. it's your typical incremental game except it's on a farm and they have a grenade launcher for some reason. if you're into incremental games you may want to give this one a check as it's a free demo right now.
+
+#viral #indiegames #gaming #sonoket #incremental #fyp [...] - Author: Sonoket Gaming
+- Posted: 2026-10-22T01:05:55+00:00
+- Reactions: 415
+- Comment count: 11
+- Hashtags: #viral, #indiegames, #gaming, #sonoket, #incremental, #fyp
+- Privacy: Public
+
+## Comments",,demo,45,medium,Social Index (+5); Exact title match (+20); Keywords ['demo'] (+20),social
+5152560,social_post,unknown_date,https://www.youtube.com/watch?v=ta-2-mkPR5o,Diggy Diggy Carrot! - Quadrillion Carrots (Demo),"Hello everybody and welcome to Quadrillion Carrots. This is a game where like it says on the tin, we are going to just be harvesting absurd amounts of carrots. The developer for this one is Own it Interactive and apparently I need to stand up using E. So let's start with that. We were given a chair to sit in to start. How nice of them. Okay, so we are in level one skylit so skylight cave. I believe there are a few different farming zones and I probably expect that the demo will cover the first [...] # Diggy Diggy Carrot! - Quadrillion Carrots (Demo)
+
+Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 
+
+ 
+
+Quadrillion Carrots on Steam: 
+Quadrillion Carrots on X: 
+
+Find me on:
+
+Twitter:   / ladyshelab  
+Twitch:   / ladyshelab  
+
+Click here to subscribe: [...] look at this place. So that was like our starter tutorial area. And now we're at the proper carrot fields. Goodness me, there's a lot of carrots around here. unavailable in the demo. Okay, this one looks like it's available in the demo, though. So, there's definitely a few levels available in the demo. That one looks like the biggest carrot field, so I can understand they would keep that for the full release. And yes, I've started managing to say the word full release instead of the word main",,demo,45,medium,Social Index (+5); Exact title match (+20); Keywords ['demo'] (+20),social
+5152560,web_result,unknown_date,https://gameswithdemos.com/games/quadrillion-carrots,Quadrillion Carrots demo: players and release date,"Steam users tag Quadrillion Carrots as Incremental, Collectathon, First-Person, Cleaning and Relaxing. Its Steam page lists it as single-player only. Quadrillion Carrots is being made by TryMyGames.
+
+> 🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+Wishlist on Steam ▶ Play the demo
+
+## Browse related lists [...] Yes. Quadrillion Carrots has a free demo on Steam; it went up on Oct 16, 2026, 40 days ago. Developers can take a demo down at any time, so it may not stay.
+
+## When does Quadrillion Carrots come out?
+
+Quadrillion Carrots is planned for Dec 3, 2026, according to its Steam store page. Release dates of unreleased games often move. Wishlisting it on Steam sends a notice when it releases.
+
+## How many people are playing the Quadrillion Carrots demo? [...] Single-player game demosSimulation game demosAutomation game demos
+
+Steam tags: Incremental, Collectathon, First-Person, Cleaning, Relaxing, Simulation, Casual, Physics, Automation, Cozy.
+
+| Demo | Demo live |
+---|
+| Demo up since | Oct 16, 2026 |
+| In the demo now | 69 (Nov 25, 16:28 UTC) |
+| 7-day peak | 121 |
+| Full game | Dec 3, 2026 |
+| Play | Single-player |
+| Platforms | Windows, Linux |
+| Developer | TryMyGames |
+| Publisher | Own It Interactive |",,"demo, release date",40,medium,"Exact title match (+20); Keywords ['demo', 'release date'] (+20)",general
+5152560,web_result,unknown_date,https://steamcommunity.com/app/5152560?curator_clanid=4777282,Steam Community :: Quadrillion Carrots,"collecting carrots. Carrot Selling Points: When opened, selling points now collect all nearby carrots for 30 seconds. New Pitchfork Upgrade: Replaced the Reach upgrade with Toss. Adjustable Crosshair: Added a new setting to lower the crosshair, giving you a better view of the surrounding world while harvesting. Easier Mandrake Catching: Mandrakes are now easier to catch. Explosive Carrots Rebalanced: They take longer to awaken, have a shorter lifespan, and are easier to kill. Improved Map: The [...] to our demo has been incredible! Seeing you play, share your feedback, and get completely carried away harvesting carrots means a lot to us. And with over 15,000 Steam wishlists, it's clear that we're not the only ones excited about this ridiculous carrot adventure! Your support is pushing us to make the full game even better. We're adding more tools, more upgrades, and even more ways to harvest ridiculous amounts of carrots. The demo is still available to play, and it's just a taste of what's [...] Improved Map: The map now shows which fields have been harvested and which still have carrots waiting to be collected. Thanks for playing Quadrillion Carrots and helping us improve the game! We appreciate your feedback and are always happy to hear your suggestions. Quadrillion Carrots 11 2 Quadrillion Carrots Launches December 3! 28 Oct Hey, carrot enjoyers! We've got some exciting news Quadrillion Carrots is officially launching on December 3 on Steam and PS5 ! 🎉 The response to our demo has",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://www.steampageanalyzer.com/games/5152560,Quadrillion Carrots Steam App ID 5152560: 10 screenshots…,"These rates come from a wider set than the percentiles above: the narrower cohort had pages from only one version of the issue generator, which cannot be published as a range.Based on 113 of 405 Steam store pages analyzed by Steam Page Analyzer, 2026-02-10 to 2026-07-30.
+
+## Page details
+
+Release status
+
+Coming soon (Dec 3, 2026)
+
+Steam genres
+
+Casual, Indie and Simulation
+
+Platforms
+
+Windows
+
+Developer
+
+TryMyGames
+
+Publisher
+
+Own It Interactive
+
+Steam app ID [...] # Quadrillion Carrots Steam App ID 5152560: 10 screenshots, 1 trailer
+
+Quadrillion Carrots is not out yet (Steam lists: Dec 3, 2026), so it has no sales, and any sales figure you see for it is a guess. An estimate appears here once it has 50 Steam reviews.
+
+Is this your game?See how the page compares.
+
+Making a game like Quadrillion Carrots?Paste your Steam App ID and see how your page compares.
+
+Quadrillion Carrots Steam header capsule [...] Steam lists this page under Casual, Indie and Simulation, and the game is not out yet, so the comparison set is every Simulation page in our corpus at the same release stage.
+
+Cohort size: 59pages. Based on 59 of 405 Steam store pages analyzed by Steam Page Analyzer, 2026-02-10 to 2026-07-30.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=JZvxo1G6gqw,Quadrillion Carrots (Demo) | Steam NEXT Fest October 2026,"Look at this little guy. Look at this little guy. Oh, they just put you right into it. All right, fair enough. This is the demo for Quadrillion Carrots. I have a feeling This is uh one of those incrementally style games where things go crazy very quickly. As of right now, it's very difficult to get to even a single carrot. There you go. Five carats. Inventory full. Sell your carrots. Where? Down the hole. Down the hole. Great. Purchase an upgrade. Hang on a sec. All right. Uh, purchase an [...] uh, considering the name of the game, I feel like we're going to have a lot more blooded carrots. Uh, more pockets, more pockets, more carrots. Uh, that that escalated quickly though. Um, we went from carrying five carats to 50 carats to 250 carats. So, so far it's times five on the inventory each time. If it keeps incrementing like that, it might uh it might go out of hand very quickly. I I want I want to play this until we get to something weird cuz we know there's something weird. We know [...] faster. Um, that's a tough one. I mean, this most of them do have an incremental light style mechanic to them. and that they typically do speed up progression over time. Um h hadn't considered I had always considered the the organization tidy up cleanup games to be their own separate thing. They they do have um incremental mechanics to them. So I guess I guess kind of more carrots per pole. So So, this is this is a lot of carrots. Um, a lot a lot of blooded carrots. And, uh, considering the",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=LHdnnEMZCJQ,Quadrillion Carrots – Official Launch Trailer - YouTube,"quadrillioncarrots Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots,",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+5152560,web_result,unknown_date,https://www.steampageanalyzer.com/games/5152560,Quadrillion Carrots Steam App ID 5152560: 10 screenshots…,"Quadrillion Carrotsships 10screenshots,1 trailer, a 228-character short description and a6,855-character About This Game section. Below is where each of those four numbers sits among the 59coming-soon Simulation pagesin our corpus, and what those pages most often get flagged for.
+
+## The four numbers, in context
+
+These four are raw Steam facts, counted from the store page itself. Everything else on this page is a comparison against other pages, never a judgement of the game.
+
+### Screenshots [...] # Quadrillion Carrots Steam App ID 5152560: 10 screenshots, 1 trailer
+
+Quadrillion Carrots is not out yet (Steam lists: Dec 3, 2026), so it has no sales, and any sales figure you see for it is a guess. An estimate appears here once it has 50 Steam reviews.
+
+Is this your game?See how the page compares.
+
+Making a game like Quadrillion Carrots?Paste your Steam App ID and see how your page compares.
+
+Quadrillion Carrots Steam header capsule [...] Percentiles are read as the lowest position consistent with a number, so a value shared by many pages -- five screenshots, one trailer -- reads low rather than being flattered by the tie. That is why every line above says how many pages carryfewer, never how many carry more.
+
+## Similar pages, same measurements
+
+Other coming-soon Simulation pagesfrom the corpus Quadrillion Carrotsis measured against, each with the same four numbers published in full.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=fj8l_JT_Dmk,Harvesting Carrots Is WAY Too Addictive! — Quadrillion Carrots [First Look],"have been a messy morning. is this? What the are you doing? Holy Okay. Wow. I felt that one down to my loins up through the back of my head. Okay, let's uh [laughter] I was not expecting that. I even knew that there was exploding carrots in this cuz I watched the trailer and I was not expecting that. I that that took me off guard. I was not ready for that. My goodness. [...] Everything in one place 👇
+
+#carrots #simulationgame #floppysims
+
+- Author: FloppySims
+- Channel: 
+- Published: 2026-11-23
+- View count: 24,504 views
+
+## Transcript [...] # Harvesting Carrots Is WAY Too Addictive! — Quadrillion Carrots [First Look]
+
+This is Quadrillion Carrots gameplay by FloppySims. Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos.
+
+More Floppy 👇
+🎮 Twitch:   / floppyswordlive  
+▶️ Second Channel:    / @floppyswordgaming  
+🎵 TikTok:   / floppyswordgaming  
+👕 Merch:",,"trailer, gameplay",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay'] (+20)",general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=pL4RbObuLeg,Quadrillion Carrots 🥕 FIRST LOOK Demo Long Gameplay - No Commentary,"- Author: stenwick
+- Channel: 
+- Published: 2026-10-20
+- View count: 15,100 views
+
+## Related
+
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- [...] # Quadrillion Carrots 🥕 FIRST LOOK Demo Long Gameplay - No Commentary
+
+It is Quadrillion Carrots day!
+⁠Don't forget to subscribe for more⁠ 🫶🏻🥹
+
+Check it out on Steam: 
+
+▶What is Quadrillion Carrots about?
+🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+▶SUBSCRIBE - [   / @stenwickwalkthroughs  ] [...] ▶Check out my other channel 
+   / @stenwickdrives  
+
+▶Follow me on Steam Curator
+
+▶Join my Steam Group 
+
+▶ More No Commentary Walkthroughs: [   / @stenwickwalkthroughs  ]  
+▶ More SIMULATION Games Walkthroughs: [   • SIMULATION Games Gameplay Walkthroughs  ]  
+▶ More INDIE Games Walkthroughs: [   • INDIE Games Gameplay Walkthroughs  ]
+
+#cozygaming #cozygames #relaxinggames #indiegames #simulationgames #quadrillioncarrots
+#quadrillioncarrotsgameplay #longplay #chillgames #nocommentary #tidyup",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=tsApFHB0oys,This Game Is WAY More Addictive Than I Expected! 🥕 | Quadrillion Carrots Demo,"Oo, fell. Do you have the last bunch, little one? Yay. Yay. [cheering] So, that's not going to be available in the demo. And that is it, I think. Can we go up? Nope. Oh, is there anything here? Oh, hidden stuff. Hi. Oh, I love him. A screenshot of him. [laughter] Anyway, that is it. That's the end of the demo. Thank you very much for watching. If you like the video, leave a like. I really appreciate that. If you didn't like the video, dislike. I do not mind. Uh if you want to see me play more [...] Happy carrot picking! 🥕✨
+
+- Author: Kimi Kiwi
+- Channel: 
+- Published: 2026-10-24
+- View count: 688 views
+
+## Transcript [...] ✨ Just a little note: Quadrillion Carrots isn’t fully released yet, so today we’re playing the demo! If you enjoy the video and would like to see more, let me know in the comments below. 💚 If you’d like me to return, I’d love to play the full game when it officially releases!
+
+So grab your favourite drink, get comfy, sit back, relax, and get Cozy with me! ☕
+And, as always, thank you so much for watching and spending a little bit of your day with me. It really means the world to me! 🥹💚",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=GOEN7qVSWl8,🥕 Quadrillion Carrots Demo Gameplay – Can We Harvest MILLIONS of Carrots?! | Let's Play,"🌱 WHAT TO EXPECT IN THIS LET'S PLAY:
+🥕 Harvest mountains of carrots and build up our earnings.
+🛠️ Discover tools and upgrades to make harvesting faster.
+💰 Sell our carrots and invest in improving our operation.
+🤖 Explore the possibilities of automation and helper robots.
+🌍 Discover new farming areas and expand our harvesting adventure.
+😂 Experience the wonderfully weird world of carrot farming! [...] of some kind. Quite nice. Uh, right. So, left mouse but Oh, you got to keep clicking. Oh, there we go. Oh, that's going to be a pain. You got to click multiple times to get in each carrot to get them out the ground. It's not just a case of click and hold. You got to click multiple times. It's mildly annoying. Hopefully, we'll get some power ups or something. Sell your carrots. What do I sell my carrots? That's it. Is that that over there? I expected that to be Mario coming out. Ah, sell the [...] Starting with nothing but our bare hands, we'll work our way towards better tools, bigger harvests, and a more efficient carrot-collecting operation. With plenty of upgrades and increasingly chaotic harvesting methods to discover, how far can we progress in this addictive indie simulation game?",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+5152560,web_result,unknown_date,https://gameswithdemos.com/games/quadrillion-carrots,Quadrillion Carrots demo: players and release date,"Steam users tag Quadrillion Carrots as Incremental, Collectathon, First-Person, Cleaning and Relaxing. Its Steam page lists it as single-player only. Quadrillion Carrots is being made by TryMyGames.
+
+> 🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+Wishlist on Steam ▶ Play the demo
+
+## Browse related lists [...] Single-player game demosSimulation game demosAutomation game demos
+
+Steam tags: Incremental, Collectathon, First-Person, Cleaning, Relaxing, Simulation, Casual, Physics, Automation, Cozy.
+
+| Demo | Demo live |
+---|
+| Demo up since | Oct 16, 2026 |
+| In the demo now | 69 (Nov 25, 16:28 UTC) |
+| 7-day peak | 121 |
+| Full game | Dec 3, 2026 |
+| Play | Single-player |
+| Platforms | Windows, Linux |
+| Developer | TryMyGames |
+| Publisher | Own It Interactive | [...] The Quadrillion Carrots demo peaked at 91 players on Steam in the last 24 hours. Its highest count in the last 7 days was 121.
+
+Most people in the Quadrillion Carrots demo at once on Steam, per day.
+
+## Is Quadrillion Carrots co-op?
+
+No. Quadrillion Carrots is listed as single-player only on its Steam store page. A demo does not always include every mode of the full game.
+
+## What is Quadrillion Carrots?",,"demo, release date",40,medium,"Exact title match (+20); Keywords ['demo', 'release date'] (+20)",general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=pL4RbObuLeg,Quadrillion Carrots 🥕 FIRST LOOK Demo Long Gameplay - No Commentary,"# Quadrillion Carrots 🥕 FIRST LOOK Demo Long Gameplay - No Commentary
+
+It is Quadrillion Carrots day!
+⁠Don't forget to subscribe for more⁠ 🫶🏻🥹
+
+Check it out on Steam: 
+
+▶What is Quadrillion Carrots about?
+🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+▶SUBSCRIBE - [   / @stenwickwalkthroughs  ] [...] ▶Check out my other channel 
+   / @stenwickdrives  
+
+▶Follow me on Steam Curator
+
+▶Join my Steam Group 
+
+▶ More No Commentary Walkthroughs: [   / @stenwickwalkthroughs  ]  
+▶ More SIMULATION Games Walkthroughs: [   • SIMULATION Games Gameplay Walkthroughs  ]  
+▶ More INDIE Games Walkthroughs: [   • INDIE Games Gameplay Walkthroughs  ]
+
+#cozygaming #cozygames #relaxinggames #indiegames #simulationgames #quadrillioncarrots
+#quadrillioncarrotsgameplay #longplay #chillgames #nocommentary #tidyup [...] - Author: stenwick
+- Channel: 
+- Published: 2026-10-20
+- View count: 15,100 views
+
+## Related
+
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+-",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+5152560,web_result,unknown_date,https://steamcommunity.com/app/5152560?curator_clanid=4777282,Steam Community :: Quadrillion Carrots,"collecting carrots. Carrot Selling Points: When opened, selling points now collect all nearby carrots for 30 seconds. New Pitchfork Upgrade: Replaced the Reach upgrade with Toss. Adjustable Crosshair: Added a new setting to lower the crosshair, giving you a better view of the surrounding world while harvesting. Easier Mandrake Catching: Mandrakes are now easier to catch. Explosive Carrots Rebalanced: They take longer to awaken, have a shorter lifespan, and are easier to kill. Improved Map: The [...] my condition... 9 EmilyOpal 6 hours ago General Discussions Quadrillion Carrots - Gameplay Improvements & Bug Fixes 29 Oct We've rolled out a new update for Quadrillion Carrots! This patch brings bug fixes, performance improvements, and several gameplay changes to make carrot harvesting smoother and more enjoyable. Patch Notes Bug Fixes & Optimization: Fixed various bugs and improved overall game performance. Improved Robot Behavior: Made robots behave more reliably while collecting carrots. [...] Việt (Vietnamese) Українська (Ukrainian) Report a translation problem Store Page Quadrillion Carrots All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews Quadrillion Carrots Store Page 0 in Group Chat 0 in Group Chat 🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and",,gameplay,40,medium,Exact title match (+20); Keywords ['gameplay'] (+20),general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=Fwzv8STBQjk,Quadrillion Carrots PS5 Gameplay,"Quadrillion Carrots, a first-person incremental farming game. You start with a field full of carrots and your bare hands. Explore six farming",,gameplay,40,medium,Exact title match (+20); Keywords ['gameplay'] (+20),general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=GOEN7qVSWl8,🥕 Quadrillion Carrots Demo Gameplay – Can We Harvest MILLIONS of Carrots?! | Let's Play,"🌱 WHAT TO EXPECT IN THIS LET'S PLAY:
+🥕 Harvest mountains of carrots and build up our earnings.
+🛠️ Discover tools and upgrades to make harvesting faster.
+💰 Sell our carrots and invest in improving our operation.
+🤖 Explore the possibilities of automation and helper robots.
+🌍 Discover new farming areas and expand our harvesting adventure.
+😂 Experience the wonderfully weird world of carrot farming! [...] # 🥕 Quadrillion Carrots Demo Gameplay – Can We Harvest MILLIONS of Carrots?! | Let's Play
+
+🥕 Welcome to Quadrillion Carrots Demo! Can we turn a humble carrot harvest into a ridiculously profitable farming operation?
+
+Today on Salty Seadog Gaming, we're jumping into Quadrillion Carrots Demo, a quirky and satisfying first-person farming simulator where the goal is simple: harvest as many carrots as possible, earn money, and upgrade our equipment to take carrot farming to a whole new level! [...] Starting with nothing but our bare hands, we'll work our way towards better tools, bigger harvests, and a more efficient carrot-collecting operation. With plenty of upgrades and increasingly chaotic harvesting methods to discover, how far can we progress in this addictive indie simulation game?",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+5152560,web_result,unknown_date,https://gameswithdemos.com/games/quadrillion-carrots,Quadrillion Carrots demo: players and release date,"Single-player game demosSimulation game demosAutomation game demos
+
+Steam tags: Incremental, Collectathon, First-Person, Cleaning, Relaxing, Simulation, Casual, Physics, Automation, Cozy.
+
+| Demo | Demo live |
+---|
+| Demo up since | Oct 16, 2026 |
+| In the demo now | 69 (Nov 25, 16:28 UTC) |
+| 7-day peak | 121 |
+| Full game | Dec 3, 2026 |
+| Play | Single-player |
+| Platforms | Windows, Linux |
+| Developer | TryMyGames |
+| Publisher | Own It Interactive | [...] Quadrillion Carrots has a free demo on Steam, up since Oct 16, 2026 (40 days ago). The full game is planned for Dec 3, 2026. The demo peaked at 91 players in the last 24 hours.
+
+Up 40 days agosince Oct 16, 2026
+
+9124-hour peak
+
+Dec 3, 2026in 7 days
+
+Single-player
+
+Quadrillion Carrots screenshot 1Quadrillion Carrots screenshot 2Quadrillion Carrots screenshot 3Quadrillion Carrots screenshot 4Quadrillion Carrots screenshot 5Quadrillion Carrots screenshot 6
+
+## Does Quadrillion Carrots have a demo? [...] Steam users tag Quadrillion Carrots as Incremental, Collectathon, First-Person, Cleaning and Relaxing. Its Steam page lists it as single-player only. Quadrillion Carrots is being made by TryMyGames.
+
+> 🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+Wishlist on Steam ▶ Play the demo
+
+## Browse related lists",,"demo, release date",40,medium,"Exact title match (+20); Keywords ['demo', 'release date'] (+20)",general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=tsApFHB0oys,This Game Is WAY More Addictive Than I Expected! 🥕 | Quadrillion Carrots Demo,"picking [music] the carrots. You can get tools. Apparently, some machinery. My inventory is full. Oh, what happened? Why did they do that? [laughter] Uh, sell your carrots. Do I sell the carrots here? Yes. Ooh. 1.25 carat money. Purchase a new upgrade. Press tab. Hold to pull. Hold the action button to keep pulling carrots for one carrot. Max level. Okay. Pull speed. So, loads of upgrades, a map. Oh god. Oh my god. Oh no. Okay, let's have a look. So, just hold. Yep. Just holding. Picking up the [...] Can I [music] Can I Can I Can I Wait. Wait. Wait. Wait. Wait. Wait. Wait. Wait. Wait. There was a pitchfork in the barn. The pitchfork is 333 and then the carrot vacuum. Oh, okay. Okay, we are back at the carrot field. Let's have a look [music] to what upgrades we can get on 90 carrot coins we have. We have do that one. Ooh, wait. How many? How many we gain? Three. Okay, let's um let's do the last upgrade for it as well. So, it' be fully maxed out. So, when we pick up the 50 carrots, we're [...] Hello everyone. Welcome to Quadrillion Carrots, a demo. I have seen it on well, it was recommended in my Steam and it's uh pretty much about picking carrots. [laughter] I don't know why. Oh, use to collect carrots. How do I use to collect carrots? Oh, you have to click on them. Oh gosh. Okay. Well, the objective at the moment is to pick five carrots. I'm clicking. I'm absolutely spamming to click on these carrots. Oh my gosh. I've read a little bit of the description of manually picking [music]",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=ta-2-mkPR5o,Diggy Diggy Carrot! - Quadrillion Carrots (Demo),"Hello everybody and welcome to Quadrillion Carrots. This is a game where like it says on the tin, we are going to just be harvesting absurd amounts of carrots. The developer for this one is Own it Interactive and apparently I need to stand up using E. So let's start with that. We were given a chair to sit in to start. How nice of them. Okay, so we are in level one skylit so skylight cave. I believe there are a few different farming zones and I probably expect that the demo will cover the first [...] you're given some massive carrot field. That's the last of my carrots there. All right, so let's increase the pull pull power to two. And then see how many pulls it takes to get a carrot out to the ground. Three now. Brilliant. Control to crouch. By the way, it's getting so much faster. Inventory is full. Let's go sell. Do I have enough money for anything much? No. Let's do another set of 15. Let's do it over here because, you know, it's closer to the Oh, my inventory is quite small. Might as [...] So, I'm just going to unlock everything at this point, I think. All right. Um, yeah, pitchfork. We'll go with the fork again. I'll just finish off all the all the harvesting stuff. The demo had way way not enough upgrades for the amount that you were able to take out of the fields, but I think that's okay. Again, it is a demo, not the proper game proper full release. So, I imagine in the full release there will be plenty more things to spend your hard earned carrot dollars on. I mean, what have",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://store.playstation.com/en-us/product/EB2797-PPSA41171_00-0369875855721074,Quadrillion Carrots Demo - PlayStation® Store,"Welcome to a giant field filled with more carrots than anyone could ever count. Release: 11/27/2026. Genres: Simulation, Casual Screen",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://gameswithdemos.com/games/quadrillion-carrots,Quadrillion Carrots demo: players and release date,"Yes. Quadrillion Carrots has a free demo on Steam; it went up on Oct 16, 2026, 40 days ago. Developers can take a demo down at any time, so it may not stay.
+
+## When does Quadrillion Carrots come out?
+
+Quadrillion Carrots is planned for Dec 3, 2026, according to its Steam store page. Release dates of unreleased games often move. Wishlisting it on Steam sends a notice when it releases.
+
+## How many people are playing the Quadrillion Carrots demo? [...] Single-player game demosSimulation game demosAutomation game demos
+
+Steam tags: Incremental, Collectathon, First-Person, Cleaning, Relaxing, Simulation, Casual, Physics, Automation, Cozy.
+
+| Demo | Demo live |
+---|
+| Demo up since | Oct 16, 2026 |
+| In the demo now | 69 (Nov 25, 16:28 UTC) |
+| 7-day peak | 121 |
+| Full game | Dec 3, 2026 |
+| Play | Single-player |
+| Platforms | Windows, Linux |
+| Developer | TryMyGames |
+| Publisher | Own It Interactive | [...] Quadrillion Carrots has a free demo on Steam, up since Oct 16, 2026 (40 days ago). The full game is planned for Dec 3, 2026. The demo peaked at 91 players in the last 24 hours.
+
+Up 40 days agosince Oct 16, 2026
+
+9124-hour peak
+
+Dec 3, 2026in 7 days
+
+Single-player
+
+Quadrillion Carrots screenshot 1Quadrillion Carrots screenshot 2Quadrillion Carrots screenshot 3Quadrillion Carrots screenshot 4Quadrillion Carrots screenshot 5Quadrillion Carrots screenshot 6
+
+## Does Quadrillion Carrots have a demo?",,"demo, release date",40,medium,"Exact title match (+20); Keywords ['demo', 'release date'] (+20)",general
+5152560,web_result,unknown_date,https://store.steampowered.com/app/5152560/Quadrillion_Carrots,Quadrillion Carrots on Steam,"Release Dec 3, 2026. This game is not yet available on Steam Planned Release Date: Dec 3, 2026 This game plans to unlock in approximately 2 hours",,release date,40,medium,Exact title match (+20); Keywords ['release date'] (+20),general
+5152560,web_result,unknown_date,https://steamcommunity.com/app/5152560?curator_clanid=4777282,Steam Community :: Quadrillion Carrots,"Improved Map: The map now shows which fields have been harvested and which still have carrots waiting to be collected. Thanks for playing Quadrillion Carrots and helping us improve the game! We appreciate your feedback and are always happy to hear your suggestions. Quadrillion Carrots 11 2 Quadrillion Carrots Launches December 3! 28 Oct Hey, carrot enjoyers! We've got some exciting news Quadrillion Carrots is officially launching on December 3 on Steam and PS5 ! 🎉 The response to our demo has [...] a taste of what's coming in the full game. We can't wait to show you what else we're working on! So mark your calendars for December 3 . The fields are getting bigger, the tools are getting crazier, and there are still plenty of carrots waiting to be pulled. Thanks for all the support so far. See you in the fields! 🥕 Quadrillion Carrots 32 7 Keybinding. Will full game have the ability to change the keybinds? I do like this game alot but keybinds would make it so much better. 3 Sleepyz 20 Nov @ [...] 3 Sleepyz 20 Nov @ 4:25pm General Discussions Demo continuation Please tell me that my progress in the demo will be carried over to the final release! Tell me I didn't just pick all those carrots up just to have to start all over again?!? 4 kristiofca 18 Nov @ 11:48am General Discussions Is progress in the game gated by catching mandrakes? Catching the mandrake is a real pain in the butt. It took me multiple tries and I almost gave up. It really stresses out the zen calm of simple carrot",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://steamcommunity.com/app/5152560/eventcomments/567049339876333220,"10,000 Wishlists — Thank You!🥕 :: Quadrillion Carrots Events & Announcements","Carrots - Gameplay Improvements & Bug Fixes 7 Quadrillion Carrots Launches December 3! 12 Quadrillion Carrots Demo Update 10 New Demo Update! Report this post REASON Note: This is ONLY to be used to report spam, advertising, and problematic (harassment, fighting, or rude) posts. [...] have done it without you! View full event information here:  &lt; &gt; Showing 1 - 5 of 5 comments kjell View Profile View Posts 25 Oct @ 11:39am Report this post Hey dev team! Do you have an estimated release date for Quadrillion Carrots? I’d love to know when the full game is planned to launch, since it’s currently only available as a demo. Thanks in advance! 😊 TrainingDummy View Profile View Posts 25 Oct @ 6:18pm Report this post My wife and I are both looking forward to the full release! [...] the full release! lao湿 View Profile View Posts 26 Oct @ 5:10am Report this post 什么时候上线 Elthyx View Profile View Posts 27 Oct @ 10:43am Report this post MOAR CARROTS AltFLars View Profile View Posts 30 Oct @ 1:28pm Report this post I am soooooo HYPED!!!!!!!!!!!! &lt; &gt; Showing 1 - 5 of 5 comments Per page: 15 30 50 Quadrillion Carrots &gt; Events & Announcements &gt; Topic Details Date Posted: 25 Oct @ 11:26am Posts: 5 Discussions Rules and Guidelines More discussions 2 Quadrillion Carrots -",,"gameplay, demo, announcement, release date",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo', 'announcement', 'release date'] (+20)",general
+5152560,web_result,unknown_date,https://steamcommunity.com/app/5152560?curator_clanid=4777282,Steam Community :: Quadrillion Carrots,"Improved Map: The map now shows which fields have been harvested and which still have carrots waiting to be collected. Thanks for playing Quadrillion Carrots and helping us improve the game! We appreciate your feedback and are always happy to hear your suggestions. Quadrillion Carrots 11 2 Quadrillion Carrots Launches December 3! 28 Oct Hey, carrot enjoyers! We've got some exciting news Quadrillion Carrots is officially launching on December 3 on Steam and PS5 ! 🎉 The response to our demo has [...] my condition... 9 EmilyOpal 6 hours ago General Discussions Quadrillion Carrots - Gameplay Improvements & Bug Fixes 29 Oct We've rolled out a new update for Quadrillion Carrots! This patch brings bug fixes, performance improvements, and several gameplay changes to make carrot harvesting smoother and more enjoyable. Patch Notes Bug Fixes & Optimization: Fixed various bugs and improved overall game performance. Improved Robot Behavior: Made robots behave more reliably while collecting carrots. [...] a taste of what's coming in the full game. We can't wait to show you what else we're working on! So mark your calendars for December 3 . The fields are getting bigger, the tools are getting crazier, and there are still plenty of carrots waiting to be pulled. Thanks for all the support so far. See you in the fields! 🥕 Quadrillion Carrots 32 7 Keybinding. Will full game have the ability to change the keybinds? I do like this game alot but keybinds would make it so much better. 3 Sleepyz 20 Nov @",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+5152560,web_result,unknown_date,https://www.keymailer.co/g/games/a12a4f9e?e=collection,Quadrillion Carrots,"Quadrillion Carrots, a first-person incremental farming game. Launch: Thursday, December 3, 2026 · 16:00 UTC on PC (Steam) and PlayStation 5. Release Date 3rd",,release date,40,medium,Exact title match (+20); Keywords ['release date'] (+20),general
+5152560,web_result,unknown_date,https://steamcommunity.com/app/5152560/eventcomments/567049339876333220,"10,000 Wishlists — Thank You!🥕 :: Quadrillion Carrots Events & Announcements","Carrots - Gameplay Improvements & Bug Fixes 7 Quadrillion Carrots Launches December 3! 12 Quadrillion Carrots Demo Update 10 New Demo Update! Report this post REASON Note: This is ONLY to be used to report spam, advertising, and problematic (harassment, fighting, or rude) posts. [...] have done it without you! View full event information here:  &lt; &gt; Showing 1 - 5 of 5 comments kjell View Profile View Posts 25 Oct @ 11:39am Report this post Hey dev team! Do you have an estimated release date for Quadrillion Carrots? I’d love to know when the full game is planned to launch, since it’s currently only available as a demo. Thanks in advance! 😊 TrainingDummy View Profile View Posts 25 Oct @ 6:18pm Report this post My wife and I are both looking forward to the full release! [...] Việt (Vietnamese) Українська (Ukrainian) Report a translation problem Store Page Quadrillion Carrots All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews All Discussions Screenshots Artwork Broadcasts Videos News Guides Reviews Quadrillion Carrots Store Page Quadrillion Carrots &gt; Events & Announcements &gt; Topic Details 25 Oct @ 11:26am Report this post 10,000 Wishlists — Thank You!🥕 Quadrillion Carrots has reached 10,000 wishlists on Steam, and we couldn’t have done it",,"gameplay, demo, announcement, release date",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo', 'announcement', 'release date'] (+20)",general
+5152560,web_result,unknown_date,https://gameswithdemos.com/games/quadrillion-carrots,Quadrillion Carrots demo: players and release date,"Yes. Quadrillion Carrots has a free demo on Steam; it went up on Oct 16, 2026, 40 days ago. Developers can take a demo down at any time, so it may not stay.
+
+## When does Quadrillion Carrots come out?
+
+Quadrillion Carrots is planned for Dec 3, 2026, according to its Steam store page. Release dates of unreleased games often move. Wishlisting it on Steam sends a notice when it releases.
+
+## How many people are playing the Quadrillion Carrots demo? [...] Single-player game demosSimulation game demosAutomation game demos
+
+Steam tags: Incremental, Collectathon, First-Person, Cleaning, Relaxing, Simulation, Casual, Physics, Automation, Cozy.
+
+| Demo | Demo live |
+---|
+| Demo up since | Oct 16, 2026 |
+| In the demo now | 69 (Nov 25, 16:28 UTC) |
+| 7-day peak | 121 |
+| Full game | Dec 3, 2026 |
+| Play | Single-player |
+| Platforms | Windows, Linux |
+| Developer | TryMyGames |
+| Publisher | Own It Interactive | [...] Steam users tag Quadrillion Carrots as Incremental, Collectathon, First-Person, Cleaning and Relaxing. Its Steam page lists it as single-player only. Quadrillion Carrots is being made by TryMyGames.
+
+> 🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+Wishlist on Steam ▶ Play the demo
+
+## Browse related lists",,"demo, release date",40,medium,"Exact title match (+20); Keywords ['demo', 'release date'] (+20)",general
+5152560,web_result,unknown_date,https://gameswithdemos.com/games/quadrillion-carrots,Quadrillion Carrots demo: players and release date,"Steam users tag Quadrillion Carrots as Incremental, Collectathon, First-Person, Cleaning and Relaxing. Its Steam page lists it as single-player only. Quadrillion Carrots is being made by TryMyGames.
+
+> 🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+Wishlist on Steam ▶ Play the demo
+
+## Browse related lists [...] Single-player game demosSimulation game demosAutomation game demos
+
+Steam tags: Incremental, Collectathon, First-Person, Cleaning, Relaxing, Simulation, Casual, Physics, Automation, Cozy.
+
+| Demo | Demo live |
+---|
+| Demo up since | Oct 16, 2026 |
+| In the demo now | 69 (Nov 25, 16:28 UTC) |
+| 7-day peak | 121 |
+| Full game | Dec 3, 2026 |
+| Play | Single-player |
+| Platforms | Windows, Linux |
+| Developer | TryMyGames |
+| Publisher | Own It Interactive | [...] Yes. Quadrillion Carrots has a free demo on Steam; it went up on Oct 16, 2026, 40 days ago. Developers can take a demo down at any time, so it may not stay.
+
+## When does Quadrillion Carrots come out?
+
+Quadrillion Carrots is planned for Dec 3, 2026, according to its Steam store page. Release dates of unreleased games often move. Wishlisting it on Steam sends a notice when it releases.
+
+## How many people are playing the Quadrillion Carrots demo?",,"demo, release date",40,medium,"Exact title match (+20); Keywords ['demo', 'release date'] (+20)",general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=pL4RbObuLeg,Quadrillion Carrots 🥕 FIRST LOOK Demo Long Gameplay - No Commentary,"# Quadrillion Carrots 🥕 FIRST LOOK Demo Long Gameplay - No Commentary
+
+It is Quadrillion Carrots day!
+⁠Don't forget to subscribe for more⁠ 🫶🏻🥹
+
+Check it out on Steam: 
+
+▶What is Quadrillion Carrots about?
+🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+▶SUBSCRIBE - [   / @stenwickwalkthroughs  ] [...] ▶Check out my other channel 
+   / @stenwickdrives  
+
+▶Follow me on Steam Curator
+
+▶Join my Steam Group 
+
+▶ More No Commentary Walkthroughs: [   / @stenwickwalkthroughs  ]  
+▶ More SIMULATION Games Walkthroughs: [   • SIMULATION Games Gameplay Walkthroughs  ]  
+▶ More INDIE Games Walkthroughs: [   • INDIE Games Gameplay Walkthroughs  ]
+
+#cozygaming #cozygames #relaxinggames #indiegames #simulationgames #quadrillioncarrots
+#quadrillioncarrotsgameplay #longplay #chillgames #nocommentary #tidyup [...] - Author: stenwick
+- Channel: 
+- Published: 2026-10-20
+- View count: 15,100 views
+
+## Related
+
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+-",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+5152560,web_result,unknown_date,https://steamcommunity.com/app/5152560?curator_clanid=4777282,Steam Community :: Quadrillion Carrots,"collecting carrots. Carrot Selling Points: When opened, selling points now collect all nearby carrots for 30 seconds. New Pitchfork Upgrade: Replaced the Reach upgrade with Toss. Adjustable Crosshair: Added a new setting to lower the crosshair, giving you a better view of the surrounding world while harvesting. Easier Mandrake Catching: Mandrakes are now easier to catch. Explosive Carrots Rebalanced: They take longer to awaken, have a shorter lifespan, and are easier to kill. Improved Map: The [...] to our demo has been incredible! Seeing you play, share your feedback, and get completely carried away harvesting carrots means a lot to us. And with over 15,000 Steam wishlists, it's clear that we're not the only ones excited about this ridiculous carrot adventure! Your support is pushing us to make the full game even better. We're adding more tools, more upgrades, and even more ways to harvest ridiculous amounts of carrots. The demo is still available to play, and it's just a taste of what's [...] a taste of what's coming in the full game. We can't wait to show you what else we're working on! So mark your calendars for December 3 . The fields are getting bigger, the tools are getting crazier, and there are still plenty of carrots waiting to be pulled. Thanks for all the support so far. See you in the fields! 🥕 Quadrillion Carrots 32 7 Keybinding. Will full game have the ability to change the keybinds? I do like this game alot but keybinds would make it so much better. 3 Sleepyz 20 Nov @",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=tsApFHB0oys,This Game Is WAY More Addictive Than I Expected! 🥕 | Quadrillion Carrots Demo,"Hello everyone. Welcome to Quadrillion Carrots, a demo. I have seen it on well, it was recommended in my Steam and it's uh pretty much about picking carrots. [laughter] I don't know why. Oh, use to collect carrots. How do I use to collect carrots? Oh, you have to click on them. Oh gosh. Okay. Well, the objective at the moment is to pick five carrots. I'm clicking. I'm absolutely spamming to click on these carrots. Oh my gosh. I've read a little bit of the description of manually picking [music] [...] you go. uh pull markers from the ground at once. Okay. Question is, is it just going to be two? Yes. It's only going to be two carrots at the moment. What? This is fast. Now, when it says quadrillion carrots and when we look on the map and this is where we are, I wonder what it's going to be like on full release. I assume this is the only area that they're going to allow us to look at. Uh, and when the game fully comes out, uh, I wonder if once you complete the area, you find the key or you get [...] ✨ Just a little note: Quadrillion Carrots isn’t fully released yet, so today we’re playing the demo! If you enjoy the video and would like to see more, let me know in the comments below. 💚 If you’d like me to return, I’d love to play the full game when it officially releases!
+
+So grab your favourite drink, get comfy, sit back, relax, and get Cozy with me! ☕
+And, as always, thank you so much for watching and spending a little bit of your day with me. It really means the world to me! 🥹💚",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://steamcommunity.com/app/5152560?curator_clanid=4777282,Steam Community :: Quadrillion Carrots,"collecting carrots. Carrot Selling Points: When opened, selling points now collect all nearby carrots for 30 seconds. New Pitchfork Upgrade: Replaced the Reach upgrade with Toss. Adjustable Crosshair: Added a new setting to lower the crosshair, giving you a better view of the surrounding world while harvesting. Easier Mandrake Catching: Mandrakes are now easier to catch. Explosive Carrots Rebalanced: They take longer to awaken, have a shorter lifespan, and are easier to kill. Improved Map: The [...] to our demo has been incredible! Seeing you play, share your feedback, and get completely carried away harvesting carrots means a lot to us. And with over 15,000 Steam wishlists, it's clear that we're not the only ones excited about this ridiculous carrot adventure! Your support is pushing us to make the full game even better. We're adding more tools, more upgrades, and even more ways to harvest ridiculous amounts of carrots. The demo is still available to play, and it's just a taste of what's [...] a taste of what's coming in the full game. We can't wait to show you what else we're working on! So mark your calendars for December 3 . The fields are getting bigger, the tools are getting crazier, and there are still plenty of carrots waiting to be pulled. Thanks for all the support so far. See you in the fields! 🥕 Quadrillion Carrots 32 7 Keybinding. Will full game have the ability to change the keybinds? I do like this game alot but keybinds would make it so much better. 3 Sleepyz 20 Nov @",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=tsApFHB0oys,This Game Is WAY More Addictive Than I Expected! 🥕 | Quadrillion Carrots Demo,"Uh, those weird self-exloding carrots are just coming at you and then they blow up everywhere. And then I like how it just makes you fly across the map. The only thing I don't like is that the carrots go everywhere. But that's fine. Absolutely fine. I have been playing this for a while and I didn't even realize that. Seeing so many orange and green in such vibrant. What was I going to say? Oh, yeah. Seeing uh so much of Oh, catch the mandre. Where did it go? Where did it go? Get it. Get it. Get [...] # This Game Is WAY More Addictive Than I Expected! 🥕 | Quadrillion Carrots Demo
+
+Hellooo Youtube! Welcome to Quadrillion Carrots 🥕 
+
+I’ve absolutely fallen in love with this game, and I can’t wait to take you along on this little carrot-picking adventure! We’re only going to pick a carrot or two… maybe a few more… Okay, who knows how many we’ll end up with! Hahaha! 😂🥕 [...] will be amazing. It was 777 I'm pretty sure inventory full to sell for the speed for the Let's just pick up the rest of these. Pick up the rest of these. Yes, it's perfect. Drink that. Sell that and get to work on these carrots. That is so fast. Get all these carrots up. This is phenomenal. Get that carrot pushed in. Go. Carrots. Go in. And there's going to be like a massive pile of carrots. How much was it for? 125. 125. Put more carrots. Let's pick them up. Getting these out. This is going so",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://gameswithdemos.com/games/quadrillion-carrots,Quadrillion Carrots demo: players and release date,"Steam users tag Quadrillion Carrots as Incremental, Collectathon, First-Person, Cleaning and Relaxing. Its Steam page lists it as single-player only. Quadrillion Carrots is being made by TryMyGames.
+
+> 🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+Wishlist on Steam ▶ Play the demo
+
+## Browse related lists [...] Single-player game demosSimulation game demosAutomation game demos
+
+Steam tags: Incremental, Collectathon, First-Person, Cleaning, Relaxing, Simulation, Casual, Physics, Automation, Cozy.
+
+| Demo | Demo live |
+---|
+| Demo up since | Oct 16, 2026 |
+| In the demo now | 69 (Nov 25, 16:28 UTC) |
+| 7-day peak | 121 |
+| Full game | Dec 3, 2026 |
+| Play | Single-player |
+| Platforms | Windows, Linux |
+| Developer | TryMyGames |
+| Publisher | Own It Interactive |",,"demo, release date",40,medium,"Exact title match (+20); Keywords ['demo', 'release date'] (+20)",general
+5152560,web_result,unknown_date,https://www.facebook.com/61589677057313/videos/quadrillion-carrots-is-a-farming-incremental-with-a-grenade-launcherin-the-game-/2137667800956671,"Sonoket Gaming on Facebook: ""Quadrillion Carrots is a farming incremental with a grenade launcher in the game quadrillion carrots…""","in the game quadrillion carrots you have to pick up carrots out of the farm and then deposit them for money. it's your typical incremental game except it's on a farm and they have a grenade launcher for some reason. if you're into incremental games you may want to give this one a check as it's a free demo right now.
+
+#viral #indiegames #gaming #sonoket #incremental #fyp [...] - Jason Carter: Rabbits can only eat the green part of the carrot. The orange part is not good for them
+- Koby Hoffman: CPS (Chili Powder Silicone)
+- Ethan Thompson: Where do find these games lol
+- Trent Reddington: Love your content
+  - Rebecca Contreras: Jason Carter explain bugs bunny smart guy
+    - Jason Carter: Rebecca Contreras it's a cartoon. It's fake
+    - Rebecca Contreras: Jason Carter so is the game 🥳😆 [...] - Author: Sonoket Gaming
+- Posted: 2026-10-22T01:05:55+00:00
+- Reactions: 415
+- Comment count: 11
+- Hashtags: #viral, #indiegames, #gaming, #sonoket, #incremental, #fyp
+- Privacy: Public
+
+## Comments",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://store.steampowered.com/app/5152560/Quadrillion_Carrots,Quadrillion Carrots on Steam,"Release Date: Dec 3, 2026 ; Developer: TryMyGames ; Publisher: Own It Interactive.",,release date,40,medium,Exact title match (+20); Keywords ['release date'] (+20),general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=ta-2-mkPR5o,Diggy Diggy Carrot! - Quadrillion Carrots (Demo),"Hello everybody and welcome to Quadrillion Carrots. This is a game where like it says on the tin, we are going to just be harvesting absurd amounts of carrots. The developer for this one is Own it Interactive and apparently I need to stand up using E. So let's start with that. We were given a chair to sit in to start. How nice of them. Okay, so we are in level one skylit so skylight cave. I believe there are a few different farming zones and I probably expect that the demo will cover the first [...] know like you're so far away from the cell shoot that you have to sort of like build things to transport the carrots and stuff. That'd be amazing. I really enjoyed that in um Find the Needle, like the whole automation side of it, building conveyor belts and things. This could totally have something like that. Like I said, I don't know what the the dev's plans are for it, so I don't want to tell them what to do, but there's all sorts of things that could be done. Game is absolutely fun enough as [...] Okay, let's do another row. Two or three rows of this and I'll have the carrot vacuum. I did wonder whether there would be machinery. So, I think it would be absolutely fair of the devs if they only gave us this field and the starter tutorial field. I was a bit concerned they might just give me a tutorial feel. Even [snorts] so, that would still be fair. Oh, look up here. There's more carrots up the top. And there's more carrots up there as well. Oh, goodness me. Okay, we got a lot of carrots",,demo,40,medium,Exact title match (+20); Keywords ['demo'] (+20),general
+5152560,web_result,unknown_date,https://gameswithdemos.com/games/quadrillion-carrots,Quadrillion Carrots demo: players and release date,"Single-player game demosSimulation game demosAutomation game demos
+
+Steam tags: Incremental, Collectathon, First-Person, Cleaning, Relaxing, Simulation, Casual, Physics, Automation, Cozy.
+
+| Demo | Demo live |
+---|
+| Demo up since | Oct 16, 2026 |
+| In the demo now | 69 (Nov 25, 16:28 UTC) |
+| 7-day peak | 121 |
+| Full game | Dec 3, 2026 |
+| Play | Single-player |
+| Platforms | Windows, Linux |
+| Developer | TryMyGames |
+| Publisher | Own It Interactive | [...] Steam users tag Quadrillion Carrots as Incremental, Collectathon, First-Person, Cleaning and Relaxing. Its Steam page lists it as single-player only. Quadrillion Carrots is being made by TryMyGames.
+
+> 🥕Harvest an absurd number of carrots! Start with your bare hands, unlock powerful tools and helper robots, explore six farming zones, catch living carrots, survive explosive ones, and turn manual labor into harvesting chaos. 🤖
+
+Wishlist on Steam ▶ Play the demo
+
+## Browse related lists [...] Yes. Quadrillion Carrots has a free demo on Steam; it went up on Oct 16, 2026, 40 days ago. Developers can take a demo down at any time, so it may not stay.
+
+## When does Quadrillion Carrots come out?
+
+Quadrillion Carrots is planned for Dec 3, 2026, according to its Steam store page. Release dates of unreleased games often move. Wishlisting it on Steam sends a notice when it releases.
+
+## How many people are playing the Quadrillion Carrots demo?",,"demo, release date",40,medium,"Exact title match (+20); Keywords ['demo', 'release date'] (+20)",general
+5152560,web_result,unknown_date,https://www.youtube.com/watch?v=GOEN7qVSWl8,🥕 Quadrillion Carrots Demo Gameplay – Can We Harvest MILLIONS of Carrots?! | Let's Play,"Not all of them are getting uh getting full play time. Does remind me I do need to uh get a play through of Cave Oasis at Shy Lake. The [clears throat] developer Bruce Blue Spruce has been very kind to reach out to me about that. That's coming out in early access soon. I might even get a video start getting a play through out for that tomorrow. I think on my list of things to do. Then I saw the next fest was on. I was like, ""Oh, demo time."" So, I need to make sure I get the videos out that uh [...] 🏴‍☠️ MORE FROM SALTY SEADOG GAMING
+Discover more indie games, simulator gameplay, demos, and full playthroughs as we explore the latest and most interesting games on Steam.
+
+#QuadrillionCarrots #QuadrillionCarrotsDemo #FarmingSimulator #SimulationGames #IndieGames #Gameplay #LetsPlay #SaltySeadogGaming
+
+- Author: Salty SeaDog Gaming
+- Channel: 
+- Published: 2026-10-23
+- View count: 197 views
+
+## Transcript [...] 🎮 ABOUT QUADRILLION CARROTS
+Quadrillion Carrots is a casual indie farming and simulation game featuring incremental progression, equipment upgrades, exploration, and satisfying harvesting gameplay. Start small, improve your tools, and work towards harvesting an absolutely ridiculous number of carrots!
+
+🕹️ TRY THE DEMO YOURSELF!
+Check out Quadrillion Carrots on Steam:",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+5152560,reddit_discussion,unknown_date,https://www.reddit.com/r/IndieGaming/comments/1x903wd/a_cozy_indie_game_quadrillion_carrots_ive_been,A cozy indie game Quadrillion Carrots I've been working on ... - Reddit,I'm a solo indie developer working on Quadrillion Carrots - a cozy carrot-harvesting adventure where you start with your bare hands and unlock,,,30,weak,Reddit (+10); Exact title match (+20),general
+5152560,reddit_discussion,unknown_date,https://www.reddit.com/r/CryptoCurrency/comments/1trtms2/dtccs_47_quadrillion_tokenization_plan_shows,DTCC’s $4.7 quadrillion tokenization plan shows where RWAs may actually be heading : r/CryptoCurrency,"Title: DTCC’s $4.7 quadrillion tokenization plan shows where RWAs may actually be heading : r/CryptoCurrency
+# DTCC’s $4.7 quadrillion tokenization plan shows where RWAs may actually be heading : r/CryptoCurrency. Skip to main contentDTCC’s $4.7 quadrillion tokenization plan shows where RWAs may actually be heading : r/CryptoCurrency. Sign UpSign up for RedditLog InLog in to Reddit. Image 1 Go to CryptoCurrency. # DTCC’s $4.7 quadrillion tokenization plan shows where RWAs may actually be heading. Image 2: r/CryptoCurrency - DTCC’s $4.7 quadrillion tokenization plan shows where RWAs may actually be headingImage 3: r/CryptoCurrency - DTCC’s $4.7 quadrillion tokenization plan shows where RWAs may actually be heading. Image 4: r/CryptoCurrency - DTCC’s $4.7 quadrillion tokenization plan shows where RWAs may actually be heading. DTCC’s tokenization plans might be one of the more interesting RWA developments to watch over the next few years. For anyone unfamiliar, DTCC is not a crypto company. It is a major part of the existing financial market infrastructure behind securities settlement, custody, asset servicing, corporate actions, and post-trade processing. According to DTCC, its subsidiaries processed around**$4.7 quadrillion**in securities transactions in 2025. DTCC has said its tokenization service is planning to connect with a public blockchain, with DTC-tokenized assets expected to become available in the**first half of 2027**. The chain named in the announcement is**Stellar**. The stated goal is to support tokenized versions of DTC-custodied assets while maintaining the investor protections and safeguards that apply to traditional securities. In other words, this is not about wrapping random assets in a DeFi casino. This seems different in the sense that the discussion is now moving from “can crypto create synthetic versions of these assets?” to “can existing financial infrastructure use public blockchains to improve how these assets move?”. But if tokenized securities are going to become a serious part of the market, this is probably the kind of infrastructure-level work that needs to happen first. What do people think: are public blockchains actually ready to support regulated securities infrastructure, or is this still mostly a long-term experiment? People may not like the quiet nature of Stellar, but everyone is coming around to the fact that they’ve built an impressive reputation and that is what is needed in order to scale real world use cases in blockchain.",,announcement,30,weak,Reddit (+10); Keywords ['announcement'] (+20),social
+5152560,social_post,unknown_date,https://www.instagram.com/reel/DgS9O5JhFwJ,"You start pulling carrots by hand. Eventually, you're harvesting them ...",Quadrillion Carrots is a farming incremental with a grenade launcher in the game quadrillion carrots you have to pick up carrots out of the,,,25,weak,Social Index (+5); Exact title match (+20),social
+5152560,social_post,unknown_date,https://www.instagram.com/reel/DfPzAcYqyKw,full vid on youtube: harryponderslive - Instagram,Quadrillion Carrots is a farming incremental with a grenade launcher in the game quadrillion carrots you have to pick up carrots out of the,,,25,weak,Social Index (+5); Exact title match (+20),social
+5152560,social_post,unknown_date,https://www.instagram.com/reel/Dgdk8eWymfR,What if you had to harvest a quadrillion carrots… starting ... - Instagram,Quadrillion Carrots is a farming incremental with a grenade launcher in the game quadrillion carrots you have to pick up carrots out of the,,,25,weak,Social Index (+5); Exact title match (+20),social
+5152560,social_post,unknown_date,https://www.instagram.com/reel/De1So6ZhdIz,#QuadrillionCarrotsDemo #Quadrillion #Carrots #Demo ... - Instagram,"A carrot a day keeps the boredom away. But what happens when you have a QUADRILLION of them? Harvest, upgrade your tools, discover strange",,demo,25,weak,Social Index (+5); Keywords ['demo'] (+20),social
+5152560,social_post,unknown_date,https://x.com/Keymailer/status/2128478328709337529,Keymailer - X,Quadrillion Carrots - Harvest endless carrots and automate the process with tools and robots in this first-person incremental game!,,,25,weak,Social Index (+5); Exact title match (+20),social
+5152560,social_post,unknown_date,https://x.com/gamesasylum/status/2127914237142114642/photo/2,Games Asylum - X,"Quadrillion Carrots is out later this week on PS5 and PC. True to its name, it involves harvesting copious carrots, using robots and a",,,25,weak,Social Index (+5); Exact title match (+20),social
+5152560,social_post,unknown_date,https://x.com/OwnItStudio,Own It Interactive (@OwnItStudio) / X,Quadrillion Carrots takes carrot harvesting to a whole new level. And things can get pretty explosive! Add it to your Steam Wishlist! Link in bio,,,25,weak,Social Index (+5); Exact title match (+20),social
+5152560,social_post,unknown_date,https://x.com/gamesasylum/status/2127914237142114642,Games Asylum on X,"Quadrillion Carrots is out later this week on PS5 and PC. True to its name, it involves harvesting copious carrots, using robots and a",,,25,weak,Social Index (+5); Exact title match (+20),social
+5152560,social_post,unknown_date,https://x.com/RPlushTimeline/status/2128032867812782591,"The Ralsei Plush Timeline on X: ""Quadrillion Carrots releases ...",Quadrillion Carrots releases tomorrow~,,,25,weak,Social Index (+5); Exact title match (+20),social
+5152560,social_post,unknown_date,https://www.youtube.com/watch?v=_ivVVwwOENw,This is a Cozy Incremental About Pulling Quadrillions of Carrots! | Quadrillion Carrots,"# This is a Cozy Incremental About Pulling Quadrillions of Carrots! | Quadrillion Carrots
+
+Quadrillion Carrots is a cozy incremental farming game where you pull an absurd number of carrots—starting with your bare hands and escalating into total automated chaos. [...] In this playthrough, we unlock helper robots, grab wild upgrade tools, explore different farming zones, and try not to get blown up by explosive carrots along the way. If you love satisfying idle games, progression loops, or cozy indie incrementals, this one is an absolute blast.
+
+🎮 Quadrillion Carrots on Steam:
+
+► DISCORD
+🎤 Discord:   / discord  
+
+► ROGUELIKE CHANNEL
+▶️ Ash Descends:    / @ashdescends  
+
+► COOP CHANNEL
+▶️ Ash & Unicorn Plays!:    / @ashunicornplays [...] Hello friends. This is Ash and this is a game called Quadrillan Carrots. It's a game about getting a lot of carrots. Let's go and Oh, you have to pull the carrots a few times to be able to get it out of the thing. Can you just hold it down? No, you have to actually collect the carrots. So, I need to collect five carrots to start with. This is obviously like an incremental collection game with a kind of cozy vibe and that's pretty cool with me. Skyfield carrots. We have 283 carrots here. And I'm",,,25,weak,Social Index (+5); Exact title match (+20),social
+5152560,social_post,unknown_date,https://store.steampowered.com/app/5152560/Quadrillion_Carrots,Quadrillion Carrots on Steam,"Harvest an absurd number of carrots in a first-person incremental game. Start with hands, unlock tools and buy robots. Explore huge carrot fields,",,,25,weak,Social Index (+5); Exact title match (+20),social
+5152560,web_result,unknown_date,https://store.steampowered.com/app/5152560/Quadrillion_Carrots,Quadrillion Carrots on Steam,"Harvest an absurd number of carrots in a first-person incremental game. Start with hands, unlock tools and buy robots. Explore huge carrot fields,",,,20,weak,Exact title match (+20),general
+5152560,web_result,unknown_date,https://gamingbuddy.eu/game/415288/quadrillion-carrots,Quadrillion Carrots - GamingBuddy,"Quadrillion Carrots is scheduled to release on Dec 3, 2026. Quadrillion Carrots is listed on PC (Microsoft Windows).",,,20,weak,Exact title match (+20),general
+5152560,web_result,unknown_date,https://steamcommunity.com/app/5152560/eventcomments/562546073917264304,Quadrillion Carrots Launches December 3!,"Thanks to your amazing support, Quadrillion Carrots is launching December 3 on Steam and PS5! View full event information here:",,,20,weak,Exact title match (+20),general
+5152560,web_result,unknown_date,https://store.steampowered.com/app/5152560/Quadrillion_Carrots,Quadrillion Carrots on Steam,"Harvest an absurd number of carrots in a first-person incremental game. Start with hands, unlock tools and buy robots. Release Dec 3, 2026. Explore huge carrot",,,20,weak,Exact title match (+20),general
+5152560,web_result,unknown_date,https://store.playstation.com/en-us/concept/10020593,Quadrillion Carrots,"Harvest, sell, upgrade, and find faster ways to clear the field. What begins with a single carrot soon becomes a huge and satisfying production system.  
+Key Features  
+\- Pull, collect, and sell huge amounts of carrots  
+\- Upgrade your hands, rake, and vacuum  
+\- Build a larger inventory and automatically pack extra carrots into boxes  
+\- Use and upgrade a helper robot to transport your harvest  
+\- Explore six zones and unlock them in any order [...] Welcome to a giant field filled with more carrots than anyone could ever count.  
+Start with nothing but your hands. Pull carrots from the ground one by one, carry them to the selling point, and use your earnings to buy better tools and upgrades. At first, every carrot takes effort. Soon, you will clear large parts of the field in seconds. [...] \- Earn permanent bonuses by fully clearing each area  
+\- Catch rare Living Carrots and open fast-travel tunnels  
+\- Watch out for explosive Kamikaze Carrots  
+\- Turn slow manual work into fast and powerful harvesting",,,20,weak,Exact title match (+20),general
+5152560,web_result,unknown_date,https://gorillasguild.com/games/quadrillion-carrots,Quadrillion Carrots,"Publisher: Own It Interactive. Genre: Simulation. Released: SOONDec 3, 2026. Active guilds: 0. Platforms. LANGUAGES · 13. EnglishFrenchItalianGermanSpanish",,,20,weak,Exact title match (+20),general
+5152560,web_result,unknown_date,https://gamefaqs.gamespot.com/pc/703898-quadrillion-carrots/data,Quadrillion Carrots Release Information for PC - GameFAQs,"Platform: PC ; Developer/Publisher: Own It Interactive ; Release: December 3, 2026.",,,20,weak,Exact title match (+20),general
+5152560,web_result,unknown_date,https://store.playstation.com/en-us/concept/10020593,Quadrillion Carrots,"Turn slow manual work into fast and powerful harvesting chaos. Release: 12/3/2026; Publisher: OWN IT SOLUTIONS SA; Genres: Simulation, Casual. Game Privacy",,,20,weak,Exact title match (+20),general
+5152560,web_result,unknown_date,https://steamdb.info/app/5152560/info,Quadrillion Carrots,"App Type, Game ; Developer, TryMyGames ; Publisher, Own It Interactive ; Supported Systems, Windows Linux ; Technologies, Unity Engine.",,,20,weak,Exact title match (+20),general
+5152560,web_result,unknown_date,https://store.steampowered.com/app/5152560/Quadrillion_Carrots,Quadrillion Carrots on Steam,"Quadrillion Carrots. Developer. TryMyGames. Publisher. Own It Interactive. Release. Dec 3, 2026. Harvest an absurd number of carrots in a first-person",,,20,weak,Exact title match (+20),general
+5152560,reddit_discussion,unknown_date,https://www.reddit.com/r/ENGLISH/comments/1o0au4c/a_quadrillion_is_the_lowest_number_in_the_english,"A quadrillion is the lowest number in the English language that contains the letter ""A"". : r/ENGLISH","Title: A quadrillion is the lowest number in the English language that contains the letter ""A"". : r/ENGLISH
+Skip to main contentA quadrillion is the lowest number in the English language that contains the letter ""A"". Open menu Open navigationGo to Reddit Home. Sign UpSign up for RedditLog InLog in to Reddit. Expand user menu Open settings menu. # A quadrillion is the lowest number in the English language that contains the letter ""A"". This occurred to me while playing Spelling Bee in the Times. Image 1: u/zurich_insurance avatarzurich_insurance•Ad. Ask me anything about financial markets and my job. Image 2: Thumbnail image: Hi Reddit, I’m Ross Hutchison, macro & market strategist for Zurich Insurance. AMA about financial markets, our view of the global economy, or the $trillion+ AI question mark. Ask me anything, answers on Nov 18! Hi Reddit, I’m Ross Hutchison, macro & market strategist for Zurich Insurance. Image 3: u/Polyglotion-langs avataru/Polyglotion-langs•Ad. Accurate pronunciation in any text you read in your target language. *   Image 5: Accurate pronunciation in any text you read in your target language. *   Image 4: See IPA on selected text. *   Image 7: Choose your source language. I’m one thousand percent sure you’re wrong. Image 10: Profile Badge for the Achievement Top 1% CommenterTop 1% Commenter. I’m a hundred and one per cent sure you’re wrong. Image 11: u/staffell avatar. No, but five thousand is the lowest (whole) with all the vowels. One hundred and five also fits the bill, if that’s how you say your numbers (which I do). Image 13: u/freekmonnickenbach avatar. One hundred and one, Thousand, Miljard, Biljard, Triljard. You're a lot more than a thousandth away from being correct. Image 14: u/aer0a avatar. I'm a hundred percent sure you're wrong. Image 15: u/joined_under_duress avatar. What if I'm a Brit who calls them minus numbers, though? # People also ask about section. A quadrillion is the lowest number with 'A'. How much is one quadrillion. *   Reddit reReddit: Top posts of October 7, 2025 * * *. *   Reddit reReddit: Top posts of 2025 * * *. *   Best of Reddit in Portuguese. *   Best of Reddit in German. Join the most real place on the internet. By continuing, you agree to our User Agreement and acknowledge that you understand the Privacy Policy.",,,10,weak,Reddit (+10),social
+5152560,reddit_discussion,unknown_date,https://www.reddit.com/r/Bard/comments/1o3ex1v/gemini_is_processing_13_quadrillion_tokens_a,Gemini is processing 1.3 Quadrillion tokens a month,"Title: Gemini is processing 1.3 Quadrillion tokens a month
+Skip to main contentGemini is processing 1.3 Quadrillion tokens a month - might the most among all the other model providers. Open menu Open navigationGo to Reddit Home. Sign UpSign up for RedditLog InLog in to Reddit. Image 1 Go to Bard. # Gemini is processing 1.3 Quadrillion tokens a month - might the most among all the other model providers. Image 2: r/Bard - Gemini is processing 1.3 Quadrillion tokens a month - might the most among all the other model providers. This is insane tbh.Image 3: r/Bard - Gemini is processing 1.3 Quadrillion tokens a month - might the most among all the other model providers. Image 5: u/AdobeDocumentCloud avatarAdobeDocumentCloud•Ad. Fast and secure e-signing — no paper required. Image 6: Clickable image which will reveal the video player: Fast and secure e-signing — no paper required. Well they are adding it to like every Google search so that makes sense. They are making their own requests and using it as a brag. Yes. They all are the same. There are 400 billion Google searches a month. If each consumers 100 tokens, then 40 trillion of these tokens are from this alone. They have also added Gemini to YouTube videos, and automated Google meet summaries, a lot of product surfaces. It’s say to assume that out of 1.3 quadrillion tokens, the .3 part is their own consumption, and that’s excluding people using AI studio or the Gemini app. Image 13: u/Christosconst avatar. Image 14: u/Just_Lingonberry_352 avatar. honestly gemini is the best. Image 16: u/Ggoddkkiller avatar. I don't know if all other providers combined is passing that.. It is not impressive given that 2 Billion people are using ai overviews. Even without the searches and whatever the gemini and gemini studio alone are the cheapest while being very useful. Now imagine an AI tax paid by the owning business to be used to fund UBI or Medicare for all… Just $0.00001 would be 13 Billion a month just from Google alone. Best applications of Gemini AI in business. *   Reddit reReddit: Top posts of 2025 * * *. *   Best of Reddit in Portuguese. *   Best of Reddit in German.",,,10,weak,Reddit (+10),social
+5152560,reddit_discussion,unknown_date,https://www.reddit.com/r/interestingasfuck/comments/1l8ib1j/psyche_16_the_asteroid_holding_100000_quadrillion,"The Asteroid Holding $100,000 Quadrillion in Gold : r/interestingasfuck","Title: The Asteroid Holding $100,000 Quadrillion in Gold : r/interestingasfuck
+# Psyche 16: The Asteroid Holding $100,000 Quadrillion in Gold : r/interestingasfuck. Skip to main contentPsyche 16: The Asteroid Holding $100,000 Quadrillion in Gold : r/interestingasfuck. Open menu Open navigationGo to Reddit Home. Sign UpSign up for RedditLog InLog in to Reddit. Image 1 Go to interestingasfuck. # Psyche 16: The Asteroid Holding $100,000 Quadrillion in Gold. Image 2: r/interestingasfuck - this is a closeup of the planet.Image 3: r/interestingasfuck - this is a closeup of the planet. Image 4: r/interestingasfuck - this is a closeup of the planet. Image 5: u/OpenAI avatarOpenAI•Promoted. Built to scale with you from the start. Image 6: Thumbnail image: Built to scale with you from the start. NASA has identified asteroid Psyche 16 as containing metal-rich resources—primarily nickel and iron—with an estimated value of around $100,000 quadrillion. If mined, its worth could theoretically make everyone on Earth a millionaire. Psyche is currently the target of NASA’s Psyche mission to study its composition. Image 9: u/Narcan9 avatar. Except it will devalue gold until it’s pointless, so it’ll make everyone nothing. Image 10: u/Chemical_Nervous avatar. I mean, you don't even have to guess - diamond industry is exactly like that. And they can be produced in lab. But they still sell for more than gold - something that is both scarcer and impossible to artificially manufacture while having a lot more use. A group of thieves steal a bunch of gold and then place themselves in hibernation. The plot twist is that by that time, gold is easily synthesized, making the aging crook's haul worthless. if it's that much worth of gold, then it isn't that much worth of gold. Rich people wont like it coz everybody will have access to it and the illusion of value will disappear... Image 14: u/Pizza_Guy8084 avatar. If it made its way to earth gold will be worth $1 a kg. ""someone"" will find a way to bring it back to earth and the price of gold will drop through the floor. If it turns out to be fools gold, then this asteroid will have truly earned its name. Overview of Psyche 16 and its gold content.",,,10,weak,Reddit (+10),social
+5152560,reddit_discussion,unknown_date,https://www.reddit.com/r/ArtificialInteligence/comments/159rx3s/14_quadrillion_in_ai_wealth_in_20_years_8,"$14 quadrillion in AI wealth in 20 years, $8 quadrillion going to the top five AI companies, their tax rate down from 35% to 21% and the three to five million Americans expected to lose their jobs to AI. A matter of alignment. : r/ArtificialInteligence","Title: $14 quadrillion in AI wealth in 20 years, $8 quadrillion going to the top five AI companies, their tax rate down from 35% to 21% and the three to five million Americans expected to lose their jobs to AI. A matter of alignment. : r/ArtificialInteligence
+# $14 quadrillion in AI wealth in 20 years, $8 quadrillion going to the top five AI companies, their tax rate down from 35% to 21% and the three to five million Americans expected to lose their jobs to AI. Skip to main content$14 quadrillion in AI wealth in 20 years, $8 quadrillion going to the top five AI companies, their tax rate down from 35% to 21% and the three to five million Americans expected to lose their jobs to AI. Image 1 Go to ArtificialInteligence. He also co-authored the authoritative AI textbook: Artificial Intelligence: A Modern Approach that is used by over 1,500 universities. He calculates that in 20 years AI will generate about $14 quadrillion in wealth. Much of that will of course be made long before the 20-year mark. Of this $14 quadrillion, it is estimated that the top five AI companies will earn the following wealth:. That totals almost $8 quadrillion for the five. These five companies are estimated to pay the following percentages of their annual revenue in taxes:. The AI top five are indeed doing well on taxes. Let's consider the above relative to the predicted loss of 3 million to 5 million jobs in the United States during the next 20 years. Re-employing those Americans has been estimated to cost from $60 billion (3 million people) to $100 billion (5 million people). Do our values align more with those three to five million people who will lose their jobs to AI, do they align more with the five top AI companies continuing to pay about 21% in taxes rather than the 35% they paid in 2016, or is there some fair and caring middle ground? We may want to have those top five AI companies pay the full cost re-employing those three to five million Americans. AI will generate revenue between 10-20 times more than everything else every purchased or paid for on the planet and more than all of the disposable income of every person AND that the US budget will generate THIRTY FIVE times the amount they currently do on taxes the next 20 years and is suggesting somehow this windfall is not good enough.",,,10,weak,Reddit (+10),social
+5152560,social_post,unknown_date,https://www.tiktok.com/@user20220494979603/video/7591544691275975958,How to Make Honey: 10 Quadrillion Honey Recipe | TikTok,"#### Company. #### Program. #### Terms & Policies. We're having trouble playing this video. Please refresh and try again. I got it a while ago but decided to post now that everyone else is completing spirit bears quest #fyp #viral #beeswarm #roblox #beesmas. How to Make Honey: 10 Quadrillion Honey Recipe. Discover how to make 10 quadrillion honey for Honeyday! Learn about baking with honey and the process of honey production. Keywords: How to make honey at home,Steps to make honey,Understanding bee honey production,How honey is made by bees,Easy honey baking recipes,Bee swarm simulator tips,Making honey for baking,Beekeeping for beginners,How bees produce honey,Creative uses for honey. This is an AI-generated summary of the content, and is not intended to provide factual context. If you think it may contain an error, please report at: Feedback and help - TikTok. I got it a while ago but decided to post now that everyone else is completing spirit bears quest #fyp #viral #beeswarm #roblox #beesmas. that was hard #fyp #viral #beeswarm #roblox #beeswarmsimulator. Bee Swarm Simulator, But Item Drops Are Random! 1 Quadrillion -HONEYDAY- CHALLENGE (Can I Do It-) - Beesmas Update (1). New Top 1 Honey Soon! NEW WORLD RECORD HONEY IN A DAY! 114 QUADRILLION HONEY BETTER THAN FRAGILESILENCE (Bee Swarm Simulator) #roblox #beeswarmsim #beesmas #bananabss. It took me hours of grinding #bss #beeswarm #roblox #fyp #beeswarmsimulator. Killing Mondo Chick in 4 seconds! #beesmas #honey #onett #leaderboard #bee #swarm #record #honeyday#4 #Mondo #Chick #x10 #blessing #op. You make SO much honey during honeyday it’s actually insane #bss #fyp #viral #xyzcba #bluehive. bee #beeswarmsimulatorroblox #bss #roblox #beesmas #beeswarm @〰️ Nathan-Garbien 〰️. 10 Second Vs. 10 HOUR Attack Hive - (Bee Swarm Simulator) (3). 10 Second Vs. 10 HOUR Attack Hive - (Bee Swarm Simulator) (1). I Have 24 HOURS To Complete GUMMY BEARS Quest (3). UPDATED Blue Hive GUIDE [2024] - Bee Swarm Simulator (1). The Ultimate Early Game Guide - Roblox Bee Swarm Simulator (2). I Hit 10 Quadrillion Honey In Teh Bank! 61.6 QUADRILLION Honey All Time Total! (Bee Swarm Simulator Roblox) #bananabss #robloxx #beeswarmsimulator #beesmas. You WON'T Believe How Onett Ended Beesmas... (it destroyed the universe) (3).",,,5,weak,Social Index (+5),social
+5152560,social_post,unknown_date,https://www.tiktok.com/discover/millionaire-billionaire-trillionaire-quadrillion-zellionaire,Millionaire Billionaire Trillionaire Quadrillion Zellionaire | TikTok,"Title: Millionaire Billionaire Trillionaire Quadrillion Zellionaire | TikTok
+# Millionaire Billionaire Trillionaire Quadrillion Zellionaire. Discover videos related to Millionaire Billionaire Trillionaire Quadrillion Zellionaire on TikTok. ## Discover videos related to Millionaire Billionaire Trillionaire Quadrillion Zellionaire on TikTok. Last updated 2026-09-28. TikTok video from Elite Mindset (@elitemindsett01): ""I will be rich."" **505**. TikTok video from Crazy Maths (@crazy.maths): ""#maths #mathematics #fyp #unitedstates #trending"" **26K**. #maths #mathematics #fyp #unitedstates #trending. TikTok video from Unreal Mechanics (@unreal.mechanics): Explore Quintinionaire's unique collection where engagement rings defy physics. Quintinionaire is Breaking the physics. #engagementrings #mechanics #collection #ring Quintinionaire: Breaking Physics with Engagement Rings. Explore Quintinionaire's unique collection where engagement rings defy physics. TikTok video from shedrach jolly (@shedrach.jolly): Descubre la cantidad de ceros en miles, millones, y más. TikTok video from Aesthetic videos (@aestheticvideos0.1): ""Replying to @kparamount #generalknowledge #shanidanna #entertainment #fypage #fypシ゚viral #fyp #generalknowledgefacts #tiktokpakistan #unfreezemyacount #funfacts #nowyouknow #nationalanthem #viral #viralvideo #viraltiktok #pti #ptiofficial #imrankhanpti #doyouknow #quiz #quizchallenge #test #preparation #usefulinformation#uk #usa_tiktok #usa #dubai🇦🇪 #viewsproblem #donotunderreviewmyvideos"" **2258**. TikTok video from ⛄️ (@sothichtiktok): Tìm hiểu về khái niệm '1 đến Vô Cực', số lớn nhất thế giới, và 'Tuyệt Đối Vô Cực' (Absolute Infinity). TikTok video from NinjaofEnglish (@ninjaofenglish7): Master counting from one to one quintillion! How to Say Numbers in English – One to one Quintillion! TikTok video from Zig Zerox_💰 (@zig.zerox_1): Explore my ambition for a wealthy family lifestyle and what it means to me. Explore my ambition for a wealthy family lifestyle and what it means to me. TikTok video from Success Mentality (@successmentality_): Explore the mindset and paths aiming for quintillionaire-level wealth—strategies, ambition, and long-term focus. Explore the mindset and paths aiming for quintillionaire-level wealth—strategies, ambition, and long-term focus. TikTok video from CatchCultureYukon (@catchcultureyukon): Compare millionaire, billionaire and smaller 'thousandaire' yachts—key differences in size, features, and price to help you identify what each level of yacht ownership means. Compare millionaire, billionaire and smaller 'thousandaire' yachts—key differences in size, features, and price to help you identify what each level of yacht ownership means. TikTok video from Phadee Boy 🧸 (@phadee_boy): Short Amapiano dance clip with on-screen sticker text asking “Which one do you want to become?” and millionaire/billionaire/trillionaire lines. Which one do you want to become?",,,5,weak,Social Index (+5),social
+5152560,social_post,unknown_date,https://www.tiktok.com/discover/the-grey-pope-pepe-orsini-worth-26-quadrillion-decendant-of-ceaser?lang=en,The Grey Pope Pepe Orsini Worth 26 Quadrillion Decendant of Ceaser,"# The Grey Pope Pepe Orsini Worth 26 Quadrillion Decendant of Ceaser. Pepe Orsini's 26 Quadrillion Secrets! Explore the Grey Pope's legacy. TikTok video from 1nVINCEable (@heminow5): ""WHO DO YOU WORK FOR? #gothicaboki2 #runtheworld #elite #quiet #work 03/23/26"". 28.7K Likes, 383 Comments. TikTok video from ⚜️Alucard⚜️ (@supernova.187): ""Orsini #orsini  #vetican #jesuits  #freemasons"". TikTok video from David Zamora (@david.zamora4): """". TikTok video from Taylor T (@tay.tom24): ""Have you ever heard of the grey pope? #greypope #pepeorsini #orsini #conspiracy #blacknobility"".",,,5,weak,Social Index (+5),social
+5152560,social_post,unknown_date,https://www.tiktok.com/discover/i-have-nine-quadrillion-simple-gold-coins?lang=en,I Have Nine Quadrillion Simple Gold Coins | TikTok,"I Have Nine Quadrillion Simple Gold Coins | TikTok. I Have Nine Quadrillion Simple Gold Coins. Dive into the fantastical world of 'I Have Nine Quadrillion Simple Gold Coins'! I have nine quadrillion simple gold coins, nine quadrillion simp gold coins ending, manhua fantasy gold coins. Dive into the fantastical world of 'I Have Nine Quadrillion Simple Gold Coins'! I have nine quadrillion simple gold coins, nine quadrillion simp gold coins ending, manhua fantasy gold coins. Regret in manhua stories, manhua recommendations, manhwa exploration, journey of redemption, impactful manhua narratives, emotional themes in manhua, character arcs in manhua, best manhua to read, manhua with deep themes, manhua reviews. #ihave90billionlickinggoldcoins #manhua #manhwa #manhwareccomendation #fyp Manhua Recommendations: Licking Gold Coins. Explore compelling manhua recommendations featuring licking gold coins! manhua recommendations licking gold coins, best manhua stories, manhwa with gold coins, unique manhua characters, engaging manhua series, trending manhua titles, must-read manhwa, popular manhua genres, manhwa with fantasy elements, gold coins in manhua. #gold #money #millions #goldcoin What Would You Do with $300,000 in Gold Coins?. Imagine having $300,000 in gold coins! #asmr #goldcoins #krügerrand #philamoniker #gold #fy #letzebuerg #luxembourg #luxemburg Exploring the World of Gold Coins: ASMR Edition. Immerse yourself in the soothing sounds of gold coins with this ASMR video. gold coins, ASMR gold coins, Krügerrand, Philamoniker, Luxembourg gold coins, Letzebuerg gold, soothing ASMR, gold coin collection, numismatic ASMR. #coins #coin #coinrollhunting #coinrollhunt #fyp #treasure #coinhub #thecoinchannel #coincollecting #coinfamily #coinsworthmoney #checkyourchange #silver #diggindave #foryou #crh #coolcoins #money #gold #goldcoin. Hey tiktok #tiktok #gold #fyp #coincollecting #coins Exploring the Joy of Coin Collecting. valuable coin collection, saving money for years, coins worth money, dollar coins savings, silver coins investment, folding coin collection, money saving box ideas, worth of coins collected, how to save coins, savings reveal video. ### Related to I Have Nine Quadrillion Simple Gold Coins. نهاية مانهوا I Have Nine Quadrillion Simple Gold Coinsمانجا I Have Nine Quadrillion Simple Gold CoinsI Have 90 Billion Gold CoinsHave Nine Quadrillion Simple Gold Coins مانهوا مترجمهI Have 90 Billion Licking Gold CoinsI Have 90 Billion Gold Coins NovelThe One Who Coveted Gold Coins LordnineMillion Gold Pure DiamondsGold CoinChinese Gold Coin Lucky Wallpaper. ### Related to I Have Nine Quadrillion Simple Gold Coins.",,,5,weak,Social Index (+5),social

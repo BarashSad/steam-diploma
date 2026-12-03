@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-03T14:58:45.944501+00:00",
+    "timestamp": "20261203_145845",
+    "input_file": "data/spike_explainer/2026-12-03__appid_5152560__rank_1038_to_955__up_83/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-03__appid_5152560__rank_1038_to_955__up_83/llm_outputs/gemini_20261203_145845.md",
+    "game_title": "Quadrillion Carrots",
+    "appid": "5152560",
+    "duration_sec": 8.31,
+    "response_length": 4113,
+    "error": null
+}
