@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-04T13:25:12.343421+00:00",
+    "timestamp": "20261204_132512",
+    "input_file": "data/spike_explainer/2026-12-04__appid_3384600__rank_743_to_688__up_55/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-04__appid_3384600__rank_743_to_688__up_55/llm_outputs/gemini_20261204_132512.md",
+    "game_title": "Professor Layton and the New World of Steam",
+    "appid": "3384600",
+    "duration_sec": 5.14,
+    "response_length": 3001,
+    "error": null
+}

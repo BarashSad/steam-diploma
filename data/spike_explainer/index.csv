@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-03T14:58:19.653028+00:00,5152560,Quadrillion Carrots,data/spike_explainer/2026-12-03__appid_5152560__rank_1038_to_955__up_83,83,85,data/spike_explainer/2026-12-03__appid_5152560__rank_1038_to_955__up_83/llm_summary_input.md
+2026-12-04T13:24:50.185190+00:00,3384600,Professor Layton and the New World of Steam,data/spike_explainer/2026-12-04__appid_3384600__rank_743_to_688__up_55,55,85,data/spike_explainer/2026-12-04__appid_3384600__rank_743_to_688__up_55/llm_summary_input.md

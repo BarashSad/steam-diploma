@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-03T14:58:45.852567+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261203_145018/rank_changes.csv",
-    "selected_appid": "5152560",
-    "selected_game_title": "Quadrillion Carrots",
+    "started_at": "2026-12-04T13:25:12.242081+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261204_131632/rank_changes.csv",
+    "selected_appid": "3384600",
+    "selected_game_title": "Professor Layton and the New World of Steam",
     "top_n": 1,
-    "old_snapshot_date": "2026-11-30",
-    "new_snapshot_date": "2026-12-03",
+    "old_snapshot_date": "2026-12-01",
+    "new_snapshot_date": "2026-12-04",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-03T14:58:45.852586+00:00",
+    "finished_at": "2026-12-04T13:25:12.242096+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
