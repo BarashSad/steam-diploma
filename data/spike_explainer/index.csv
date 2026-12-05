@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-05T07:07:19.793247+00:00,3309550,Skarven,data/spike_explainer/2026-12-05__appid_3309550__rank_899_to_744__up_155,155,85,data/spike_explainer/2026-12-05__appid_3309550__rank_899_to_744__up_155/llm_summary_input.md
+2026-12-05T20:19:43.120139+00:00,3309550,Skarven,data/spike_explainer/2026-12-05__appid_3309550__rank_744_to_675__up_69,69,85,data/spike_explainer/2026-12-05__appid_3309550__rank_744_to_675__up_69/llm_summary_input.md

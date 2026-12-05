@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-05T20:20:01.099588+00:00",
+    "timestamp": "20261205_202001",
+    "input_file": "data/spike_explainer/2026-12-05__appid_3309550__rank_744_to_675__up_69/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-05__appid_3309550__rank_744_to_675__up_69/llm_outputs/gemini_20261205_202001.md",
+    "game_title": "Skarven",
+    "appid": "3309550",
+    "duration_sec": 3.72,
+    "response_length": 3354,
+    "error": null
+}

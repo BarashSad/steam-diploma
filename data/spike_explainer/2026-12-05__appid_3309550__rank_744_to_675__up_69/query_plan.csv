@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+3309550,Skarven,"""Skarven"" Steam",general,1,tavily,True,,5
+3309550,Skarven,"""Skarven"" trailer",general,1,tavily,True,,5
+3309550,Skarven,"""Skarven"" gameplay",general,1,tavily,True,,5
+3309550,Skarven,"""Skarven"" demo",general,1,tavily,True,,5
+3309550,Skarven,"""Skarven"" release date",general,1,tavily,True,,5
+3309550,Skarven,"""Skarven"" announcement",general,1,tavily,True,,5
+3309550,Skarven,"""Skarven"" preview",general,1,tavily,True,,5
+3309550,Skarven,"""Skarven"" review",general,1,tavily,True,,5
+3309550,Skarven,"""Skarven"" publisher",general,1,tavily,True,,5
+3309550,Skarven,"""Skarven"" developer",general,1,tavily,True,,5
+3309550,Skarven,"site:pcgamer.com ""Skarven""",press,2,tavily,False,General budget exhausted,0
+3309550,Skarven,"site:rockpapershotgun.com ""Skarven""",press,2,tavily,False,General budget exhausted,0
+3309550,Skarven,"site:ign.com ""Skarven""",press,2,tavily,False,General budget exhausted,0
+3309550,Skarven,"site:gamespot.com ""Skarven""",press,2,tavily,False,General budget exhausted,0
+3309550,Skarven,"site:game8.co ""Skarven""",press,2,tavily,False,General budget exhausted,0
+3309550,Skarven,"site:reddit.com ""Skarven""",social,3,tavily,True,,5
+3309550,Skarven,"site:tiktok.com ""Skarven""",social,4,tavily,True,,5
+3309550,Skarven,"site:instagram.com ""Skarven""",social,4,tavily,True,,5
+3309550,Skarven,"site:x.com ""Skarven""",social,4,tavily,True,,5
+3309550,Skarven,"site: ""Skarven""",social,4,tavily,True,,5
