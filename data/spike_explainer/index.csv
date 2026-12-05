@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-04T13:24:50.185190+00:00,3384600,Professor Layton and the New World of Steam,data/spike_explainer/2026-12-04__appid_3384600__rank_743_to_688__up_55,55,85,data/spike_explainer/2026-12-04__appid_3384600__rank_743_to_688__up_55/llm_summary_input.md
+2026-12-05T07:07:19.793247+00:00,3309550,Skarven,data/spike_explainer/2026-12-05__appid_3309550__rank_899_to_744__up_155,155,85,data/spike_explainer/2026-12-05__appid_3309550__rank_899_to_744__up_155/llm_summary_input.md

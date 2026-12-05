@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-04T13:25:12.242081+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261204_131632/rank_changes.csv",
-    "selected_appid": "3384600",
-    "selected_game_title": "Professor Layton and the New World of Steam",
+    "started_at": "2026-12-05T07:07:38.729499+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261205_065932/rank_changes.csv",
+    "selected_appid": "3309550",
+    "selected_game_title": "Skarven",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-01",
-    "new_snapshot_date": "2026-12-04",
+    "old_snapshot_date": "2026-12-02",
+    "new_snapshot_date": "2026-12-05",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-04T13:25:12.242096+00:00",
+    "finished_at": "2026-12-05T07:07:38.729514+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
