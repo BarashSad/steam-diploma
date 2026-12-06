@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+3585490,Standard Procedures,"""Standard Procedures"" Steam",general,1,tavily,True,,5
+3585490,Standard Procedures,"""Standard Procedures"" trailer",general,1,tavily,True,,5
+3585490,Standard Procedures,"""Standard Procedures"" gameplay",general,1,tavily,True,,5
+3585490,Standard Procedures,"""Standard Procedures"" demo",general,1,tavily,True,,5
+3585490,Standard Procedures,"""Standard Procedures"" release date",general,1,tavily,True,,5
+3585490,Standard Procedures,"""Standard Procedures"" announcement",general,1,tavily,True,,5
+3585490,Standard Procedures,"""Standard Procedures"" preview",general,1,tavily,True,,5
+3585490,Standard Procedures,"""Standard Procedures"" review",general,1,tavily,True,,5
+3585490,Standard Procedures,"""Standard Procedures"" publisher",general,1,tavily,True,,5
+3585490,Standard Procedures,"""Standard Procedures"" developer",general,1,tavily,True,,5
+3585490,Standard Procedures,"site:pcgamer.com ""Standard Procedures""",press,2,tavily,False,General budget exhausted,0
+3585490,Standard Procedures,"site:rockpapershotgun.com ""Standard Procedures""",press,2,tavily,False,General budget exhausted,0
+3585490,Standard Procedures,"site:ign.com ""Standard Procedures""",press,2,tavily,False,General budget exhausted,0
+3585490,Standard Procedures,"site:gamespot.com ""Standard Procedures""",press,2,tavily,False,General budget exhausted,0
+3585490,Standard Procedures,"site:game8.co ""Standard Procedures""",press,2,tavily,False,General budget exhausted,0
+3585490,Standard Procedures,"site:reddit.com ""Standard Procedures""",social,3,tavily,True,,5
+3585490,Standard Procedures,"site:tiktok.com ""Standard Procedures""",social,4,tavily,True,,5
+3585490,Standard Procedures,"site:instagram.com ""Standard Procedures""",social,4,tavily,True,,5
+3585490,Standard Procedures,"site:x.com ""Standard Procedures""",social,4,tavily,True,,5
+3585490,Standard Procedures,"site: ""Standard Procedures""",social,4,tavily,True,,5
