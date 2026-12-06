@@ -1,0 +1,21 @@
+{
+    "appnews": {
+        "appid": 3585490,
+        "newsitems": [
+            {
+                "gid": "1851095567569807",
+                "title": "NEW TRAILER",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569807",
+                "is_external_url": true,
+                "author": "Hipton",
+                "contents": "If you haven't seen... the game is releasing December 14th! Here's a new trailer. The store page has also been updated.Hope you guys like it.",
+                "feedlabel": "Community Announcements",
+                "date": 1796236921,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 3585490
+            }
+        ],
+        "count": 1
+    }
+}
