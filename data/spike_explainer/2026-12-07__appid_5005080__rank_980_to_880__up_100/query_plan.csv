@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5005080,Echoranch,"""Echoranch"" Steam",general,1,tavily,True,,5
+5005080,Echoranch,"""Echoranch"" trailer",general,1,tavily,True,,5
+5005080,Echoranch,"""Echoranch"" gameplay",general,1,tavily,True,,5
+5005080,Echoranch,"""Echoranch"" demo",general,1,tavily,True,,5
+5005080,Echoranch,"""Echoranch"" release date",general,1,tavily,True,,5
+5005080,Echoranch,"""Echoranch"" announcement",general,1,tavily,True,,5
+5005080,Echoranch,"""Echoranch"" preview",general,1,tavily,True,,5
+5005080,Echoranch,"""Echoranch"" review",general,1,tavily,True,,5
+5005080,Echoranch,"""Echoranch"" publisher",general,1,tavily,True,,5
+5005080,Echoranch,"""Echoranch"" developer",general,1,tavily,True,,5
+5005080,Echoranch,"site:pcgamer.com ""Echoranch""",press,2,tavily,False,General budget exhausted,0
+5005080,Echoranch,"site:rockpapershotgun.com ""Echoranch""",press,2,tavily,False,General budget exhausted,0
+5005080,Echoranch,"site:ign.com ""Echoranch""",press,2,tavily,False,General budget exhausted,0
+5005080,Echoranch,"site:gamespot.com ""Echoranch""",press,2,tavily,False,General budget exhausted,0
+5005080,Echoranch,"site:game8.co ""Echoranch""",press,2,tavily,False,General budget exhausted,0
+5005080,Echoranch,"site:reddit.com ""Echoranch""",social,3,tavily,True,,5
+5005080,Echoranch,"site:tiktok.com ""Echoranch""",social,4,tavily,True,,5
+5005080,Echoranch,"site:instagram.com ""Echoranch""",social,4,tavily,True,,5
+5005080,Echoranch,"site:x.com ""Echoranch""",social,4,tavily,True,,5
+5005080,Echoranch,"site: ""Echoranch""",social,4,tavily,True,,5

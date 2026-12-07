@@ -1,4 +1,4 @@
 # Daily Spike Run
-Analyzed: Standard Procedures
+Analyzed: Echoranch
 Tavily Budget Used: 15
 Errors: 0
