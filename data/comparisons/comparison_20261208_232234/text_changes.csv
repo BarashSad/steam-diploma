@@ -1,0 +1,7 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+1445880,ROCKBEASTS,ROCKBEASTS,656,650,6,6,up,none,Free,Free,False,"Jan 29, 2027","Jan 27, 2027",True
+3591510,Frutiger Space,Frutiger Space,468,463,5,5,up,none,Free,Free,False,Coming soon,"Mar 11, 2027",True
+3225880,Lenin Street Geek Shop,Lenin Street Geek Shop,552,549,3,3,up,none,Free,Free,False,Coming soon,"Jan 22, 2027",True
+2420570,Portal BAGLEY,Portal BAGLEY,868,871,-3,3,down,none,Free,Unpriced (Coming Soon),True,To be announced,To be announced,False
+3439880,Contraband Police - Crimson Fall,Contraband Police - Crimson Fall,487,489,-2,2,down,none,Unpriced (Coming Soon),Free,True,2026,Coming soon,True
+3305930,Panzer Strike,Panzer Strike,542,541,1,1,up,none,Unpriced (Coming Soon),Free,True,Q4 2026,2027,True

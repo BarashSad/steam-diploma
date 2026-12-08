@@ -1,8 +1,8 @@
 {
-    "started_at": "2026-12-08T01:50:33.079066+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261208_014035/rank_changes.csv",
-    "selected_appid": "5272700",
-    "selected_game_title": "PAWSHOT",
+    "started_at": "2026-12-08T23:31:53.100599+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261208_232234/rank_changes.csv",
+    "selected_appid": "5496250",
+    "selected_game_title": "D1AL+ogue : Hardwire",
     "top_n": 1,
     "old_snapshot_date": "2026-12-05",
     "new_snapshot_date": "2026-12-08",
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-08T01:50:33.079083+00:00",
+    "finished_at": "2026-12-08T23:31:53.100614+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }

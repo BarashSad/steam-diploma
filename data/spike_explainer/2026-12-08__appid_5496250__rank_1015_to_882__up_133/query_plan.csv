@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5496250,D1AL+ogue : Hardwire,"""D1AL+ogue : Hardwire"" Steam",general,1,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"""D1AL+ogue : Hardwire"" trailer",general,1,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"""D1AL+ogue : Hardwire"" gameplay",general,1,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"""D1AL+ogue : Hardwire"" demo",general,1,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"""D1AL+ogue : Hardwire"" release date",general,1,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"""D1AL+ogue : Hardwire"" announcement",general,1,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"""D1AL+ogue : Hardwire"" preview",general,1,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"""D1AL+ogue : Hardwire"" review",general,1,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"""D1AL+ogue : Hardwire"" publisher",general,1,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"""D1AL+ogue : Hardwire"" developer",general,1,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"site:pcgamer.com ""D1AL+ogue : Hardwire""",press,2,tavily,False,General budget exhausted,0
+5496250,D1AL+ogue : Hardwire,"site:rockpapershotgun.com ""D1AL+ogue : Hardwire""",press,2,tavily,False,General budget exhausted,0
+5496250,D1AL+ogue : Hardwire,"site:ign.com ""D1AL+ogue : Hardwire""",press,2,tavily,False,General budget exhausted,0
+5496250,D1AL+ogue : Hardwire,"site:gamespot.com ""D1AL+ogue : Hardwire""",press,2,tavily,False,General budget exhausted,0
+5496250,D1AL+ogue : Hardwire,"site:game8.co ""D1AL+ogue : Hardwire""",press,2,tavily,False,General budget exhausted,0
+5496250,D1AL+ogue : Hardwire,"site:reddit.com ""D1AL+ogue : Hardwire""",social,3,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"site:tiktok.com ""D1AL+ogue : Hardwire""",social,4,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"site:instagram.com ""D1AL+ogue : Hardwire""",social,4,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"site:x.com ""D1AL+ogue : Hardwire""",social,4,tavily,True,,5
+5496250,D1AL+ogue : Hardwire,"site: ""D1AL+ogue : Hardwire""",social,4,tavily,True,,5
