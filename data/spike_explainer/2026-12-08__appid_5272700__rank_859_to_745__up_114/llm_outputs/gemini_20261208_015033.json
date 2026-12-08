@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-08T01:50:33.191530+00:00",
+    "timestamp": "20261208_015033",
+    "input_file": "data/spike_explainer/2026-12-08__appid_5272700__rank_859_to_745__up_114/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-08__appid_5272700__rank_859_to_745__up_114/llm_outputs/gemini_20261208_015033.md",
+    "game_title": "PAWSHOT",
+    "appid": "5272700",
+    "duration_sec": 5.5,
+    "response_length": 3771,
+    "error": null
+}

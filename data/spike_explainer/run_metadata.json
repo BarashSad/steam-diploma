@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-07T07:29:48.324019+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261207_072119/rank_changes.csv",
-    "selected_appid": "5005080",
-    "selected_game_title": "Echoranch",
+    "started_at": "2026-12-08T01:50:33.079066+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261208_014035/rank_changes.csv",
+    "selected_appid": "5272700",
+    "selected_game_title": "PAWSHOT",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-04",
-    "new_snapshot_date": "2026-12-07",
+    "old_snapshot_date": "2026-12-05",
+    "new_snapshot_date": "2026-12-08",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-07T07:29:48.324041+00:00",
+    "finished_at": "2026-12-08T01:50:33.079083+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }

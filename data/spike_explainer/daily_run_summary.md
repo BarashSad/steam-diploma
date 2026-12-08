@@ -1,4 +1,4 @@
 # Daily Spike Run
-Analyzed: Echoranch
+Analyzed: PAWSHOT
 Tavily Budget Used: 15
 Errors: 0

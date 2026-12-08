@@ -1,6 +1,6 @@
 appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
-5005080,Echoranch,"site:pcgamer.com ""Echoranch""",press,2,tavily,False,General budget exhausted,0
-5005080,Echoranch,"site:rockpapershotgun.com ""Echoranch""",press,2,tavily,False,General budget exhausted,0
-5005080,Echoranch,"site:ign.com ""Echoranch""",press,2,tavily,False,General budget exhausted,0
-5005080,Echoranch,"site:gamespot.com ""Echoranch""",press,2,tavily,False,General budget exhausted,0
-5005080,Echoranch,"site:game8.co ""Echoranch""",press,2,tavily,False,General budget exhausted,0
+5272700,PAWSHOT,"site:pcgamer.com ""PAWSHOT""",press,2,tavily,False,General budget exhausted,0
+5272700,PAWSHOT,"site:rockpapershotgun.com ""PAWSHOT""",press,2,tavily,False,General budget exhausted,0
+5272700,PAWSHOT,"site:ign.com ""PAWSHOT""",press,2,tavily,False,General budget exhausted,0
+5272700,PAWSHOT,"site:gamespot.com ""PAWSHOT""",press,2,tavily,False,General budget exhausted,0
+5272700,PAWSHOT,"site:game8.co ""PAWSHOT""",press,2,tavily,False,General budget exhausted,0

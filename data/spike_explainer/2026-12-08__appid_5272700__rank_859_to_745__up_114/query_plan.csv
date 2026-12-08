@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5272700,PAWSHOT,"""PAWSHOT"" Steam",general,1,tavily,True,,5
+5272700,PAWSHOT,"""PAWSHOT"" trailer",general,1,tavily,True,,5
+5272700,PAWSHOT,"""PAWSHOT"" gameplay",general,1,tavily,True,,5
+5272700,PAWSHOT,"""PAWSHOT"" demo",general,1,tavily,True,,5
+5272700,PAWSHOT,"""PAWSHOT"" release date",general,1,tavily,True,,5
+5272700,PAWSHOT,"""PAWSHOT"" announcement",general,1,tavily,True,,5
+5272700,PAWSHOT,"""PAWSHOT"" preview",general,1,tavily,True,,5
+5272700,PAWSHOT,"""PAWSHOT"" review",general,1,tavily,True,,5
+5272700,PAWSHOT,"""PAWSHOT"" publisher",general,1,tavily,True,,5
+5272700,PAWSHOT,"""PAWSHOT"" developer",general,1,tavily,True,,5
+5272700,PAWSHOT,"site:pcgamer.com ""PAWSHOT""",press,2,tavily,False,General budget exhausted,0
+5272700,PAWSHOT,"site:rockpapershotgun.com ""PAWSHOT""",press,2,tavily,False,General budget exhausted,0
+5272700,PAWSHOT,"site:ign.com ""PAWSHOT""",press,2,tavily,False,General budget exhausted,0
+5272700,PAWSHOT,"site:gamespot.com ""PAWSHOT""",press,2,tavily,False,General budget exhausted,0
+5272700,PAWSHOT,"site:game8.co ""PAWSHOT""",press,2,tavily,False,General budget exhausted,0
+5272700,PAWSHOT,"site:reddit.com ""PAWSHOT""",social,3,tavily,True,,5
+5272700,PAWSHOT,"site:tiktok.com ""PAWSHOT""",social,4,tavily,True,,5
+5272700,PAWSHOT,"site:instagram.com ""PAWSHOT""",social,4,tavily,True,,0
+5272700,PAWSHOT,"site:x.com ""PAWSHOT""",social,4,tavily,True,,5
+5272700,PAWSHOT,"site: ""PAWSHOT""",social,4,tavily,True,,5
