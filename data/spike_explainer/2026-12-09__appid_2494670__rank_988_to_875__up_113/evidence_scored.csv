@@ -1,0 +1,778 @@
+appid,evidence_type,date_classification,url,title,snippet,contents_preview,matched_keywords,evidence_score,confidence_label,reason_for_score,query_group
+2494670,steam_news,inside_spike_window,https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567590349,Marvel's Iron Man is up on Steam / Epic with a confusing AI statement,,"Marvel's Iron Man from Motive and Electronic Arts gave us its first look recently, and now store pages are up - with a confusing AI notice. Read the full article here: https://www.gamingonlinux.com/2026/12/marvels-iron-man-is-up-on-steam-epic-with-a-confusing-ai-statement/ ",,70,strong,Inside spike window (+30); Official Steam News (+20); Exact title match (+20),
+2494670,steam_news,inside_spike_window,https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567588664,EA удалила предупреждение об использовании генеративного ИИ со страницы Marvel's Iron Man в Steam после критики игроков,,Electronic Arts и Motive Studio оказались в центре внимания игрового сообщества после появления страницы Marvel's Iron Man в Steam. Пользователи обнаружили в описании предстоящей игры весьма неоднозначное предупреждение о возможном использовании генеративного искусственного интеллекта при её разрабо,,70,strong,Inside spike window (+30); Official Steam News (+20); Exact title match (+20),
+2494670,steam_news,inside_spike_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567588183,Forge. Fly. Fight. Marvel's Iron Man is coming soon,,"In Marvel’s Iron Man, play as Tony Stark and pilot his greatest invention, the Iron Man armor, in a single-player action-adventure game that brings this iconic Super Hero to life. Developed by award-winning Motive Studio in collaboration with Marvel Games, Marvel’s Iron Man lets players harness the ",,70,strong,Inside spike window (+30); Official Steam News (+20); Exact title match (+20),
+2494670,steam_news,inside_spike_window,https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567588063,Страница экшена Marvel's Iron Man появилась в Steam - пропало упоминание русского языка в игре,,"В цифровом магазине Valve открылась официальная страница приключенческого экшена Marvel's Iron Man, разработкой которого занимается студия Motive при поддержке Electronic Arts и Marvel Games. Согласно информации на странице проекта в Steam, игра получит официальный перевод на русский язык в виде суб",,70,strong,Inside spike window (+30); Official Steam News (+20); Exact title match (+20),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=sUSTvtIm3Tk,Marvel&#39;s Iron Man - Official Reveal Teaser Trailer,,"Take a look at the Reveal Teaser Trailer for Marvel's Iron Man, an upcoming third-person action game developed by EA Motive.",trailer,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=kb8ilXzFAhY,MARVEL&#39;S IRON MAN Official Trailer (2027),,First movie trailer for Marvel's Iron Man.,trailer,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=2StdNgP5oWU,Marvel&#39;s Iron Man™ Game First Gameplay...,,We finally received our first gameplay reveal and big details for the new Marvel's Iron Man game from Motive Studios and it is ...,gameplay,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['gameplay'] (+20),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=sUSTvtIm3Tk,Marvel&#39;s Iron Man - Official Reveal Teaser Trailer,,"Take a look at the Reveal Teaser Trailer for Marvel's Iron Man, an upcoming third-person action game developed by EA Motive.",trailer,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=wtVI5q1sXCM,Tony Stark Iron Man Suit Up in Game vs in Movie 😱🤯 Detailed Comparison,,Tony Stark Iron Man Suit Up in Game vs in Movie Detailed Comparison Game clip from: Marvel's Iron Man (Trailer) Movie clip ...,trailer,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=qb2ngsLuFd8,Marvel’s Iron Man | Official Reveal Trailer,,"Forge. Fly. Fight. Unlock Tony Stark's genius, step into the armor, and harness the power of Iron Man. Soar around the globe in the ...",trailer,50,medium,Inside extended window (+15); YouTube (+15); Keywords ['trailer'] (+20),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=QHUU4C0vSns,My Thoughts On Marvel’s Iron Man Gameplay Trailer #shorts #meme,,,"trailer, gameplay",50,medium,"Inside extended window (+15); YouTube (+15); Keywords ['trailer', 'gameplay'] (+20)",
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=jHyhsnjXM08,Marvel&#39;s Iron Man - Reveal Trailer | PS5 Games,,"Forge. Fly. Fight. Unlock Tony Stark's genius, step into the armor, and harness the power of Iron Man. Soar around the globe in the ...",trailer,50,medium,Inside extended window (+15); YouTube (+15); Keywords ['trailer'] (+20),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=jHyhsnjXM08,Marvel&#39;s Iron Man - Reveal Trailer | PS5 Games,,"Forge. Fly. Fight. Unlock Tony Stark's genius, step into the armor, and harness the power of Iron Man. Soar around the globe in the ...",trailer,50,medium,Inside extended window (+15); YouTube (+15); Keywords ['trailer'] (+20),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=JA7ba--j4WY,EA&#39;s NEW Gameplay Showcase For Iron Man Game Is Crazier Than We Thought,,Support me here if you enjoyed the content: https://www.patreon.com/c/SadotTheGamer ❤️ Donate Directly: ...,"gameplay, showcase",50,medium,"Inside extended window (+15); YouTube (+15); Keywords ['gameplay', 'showcase'] (+20)",
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=qb2ngsLuFd8,Marvel’s Iron Man | Official Reveal Trailer,,"Forge. Fly. Fight. Unlock Tony Stark's genius, step into the armor, and harness the power of Iron Man. Soar around the globe in the ...",trailer,50,medium,Inside extended window (+15); YouTube (+15); Keywords ['trailer'] (+20),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=jHyhsnjXM08,Marvel&#39;s Iron Man - Reveal Trailer | PS5 Games,,"Forge. Fly. Fight. Unlock Tony Stark's genius, step into the armor, and harness the power of Iron Man. Soar around the globe in the ...",trailer,50,medium,Inside extended window (+15); YouTube (+15); Keywords ['trailer'] (+20),
+2494670,web_result,unknown_date,https://www.gamingonlinux.com/2026/12/marvels-iron-man-is-up-on-steam-epic-with-a-confusing-ai-statement,Marvel's Iron Man is up on Steam / Epic with a confusing AI statement | GamingOnLinux,"Marvel's Iron Man from Motive and Electronic Arts gave us its first look recently, and now store pages are up - with a confusing AI notice.
+
+A bit of a mini saga too. It arrived on Steam (and Epic) with the required AI disclosure on Steam. Then it was removed, and now it's back again. Weird. Just as weird and confusing as the actual AI notice itself: [...] > "" Generative AI may have been used in creating pre-rendered or live-generated content for this game. All such content is the result of a human-led artistic and creative process.""
+
+So it may have been used, it may not have been. And they're not even clear on where it may or may not have been used either. Very helpful, thanks EA. Clear as mud. At this point though - it's highly likely most major publishers are using generative AI in some form.
+
+The trailer is below if you missed it previously: [...] Of course, AI is used, it'd honestly be strange not to at this point for some parts of the development process.
+
+The question isn't IF, but FOR WHAT. That's what the disclaimer should answer.
+
+""Maybe something hehe idk kthxbye"" isn't really the way to do that...
+
+Last edited by TheSHEEEP on 8 Dec 2026 at 8:30 am UTC",,trailer,45,medium,Social Index (+5); Exact title match (+20); Keywords ['trailer'] (+20),general
+2494670,web_result,unknown_date,https://www.instagram.com/reel/Dgfv__fonxb,"Marvel Vault on Instagram: ""Marvel's Iron Man (2027) ​Release Date: 2027 (for PC, PlayStation 5, and Xbox Series X|S; its first …""","# Marvel Vault on Instagram: ""Marvel's Iron Man (2027) ​Release Date: 2027 (for PC, PlayStation 5, and Xbox Series X|S; its first …""
+
+Marvel's Iron Man (2027)
+
+​Release Date: 2027 (for PC, PlayStation 5, and Xbox Series X|S; its first trailer debuted on December 3, 2026, with an ""Iron Man Direct"" showcase announced for January 20, 2027)
+​Developer / Publisher: Developed by Motive Studio and published by Electronic Arts (EA) (in collaboration with Marvel Games) [...] 📝 ​Gameplay, Story & Context:
+​It is a single-player action-adventure game focused on repulsor-powered flight, aerial attacks, hovering, high-speed dodging, hand-to-hand combat, and armor/weapon customization.
+​The game tells an original story set early in Tony Stark's career as he evolves from a brilliant innovator into the iconic superhero (the trailer also teased appearances by characters like Black Panther and Madame Masque). [...] [Image: Video by Marvel Vault on December 03, 2026. May be a cartoon of helicopter and text.]
+- Author: @marvel_vault_ (Marvel Vault)
+- Posted: 2026-12-03T18:15:50+00:00
+- Type: clips
+- Audio: Outro — M83
+- Likes: 422
+- Comments: 4",,"trailer, gameplay, release date, showcase",45,medium,"Social Index (+5); Exact title match (+20); Keywords ['trailer', 'gameplay', 'release date', 'showcase'] (+20)",general
+2494670,social_post,unknown_date,https://www.tiktok.com/@espada.magazine/video/7716341974487387423,TikTok - Make Your Day,"# TikTok - Make Your Day
+No exact date, price, or voice cast was announced BUT details on Marvel'sIron Man' game below • Story-driven single-player action-adventure set early in Tony Stark's career as Iron Man - Takes place in Chicago - Full suit customization including weapons and armor - No microtransactions • Will have a physical disc release • Villains include Ultron, Crimson Dynamo, Madame Masque, and Blizzard Follow espada magazine for more gaming news. #ironman #videogames #gamingnews #gamingclips #marvel [...] Video 1
+
+Espada Magazine · 13h ago 
+
+Marvel's Iron Man reveal trailer went up this morning, right when EA said it would, and it finally puts a year on the game: 2027, on PS5, Xbox Series XIS, and PC. The three-minute-four-second spot, posted by @ironmangame and Marvel Entertainment, follows an early-career Tony Stark through Chicago and beyond, with J.A.R.V.I.S. in the Lab and Obadiah called out by name. [...] Motive is holding the deeper gameplay look for a Marvel's Iron Man Direct on January 20, streaming on YouTube and Disney+. No exact date, price, or voice cast was announced BUT details on Marvel'sIron Man' game below  
+• Story-driven single-player action-adventure set early in Tony Stark's career as Iron Man
+- Takes place in Chicago  
+- Full suit customization including weapons and armor  
+- No microtransactions  ",,"trailer, gameplay",45,medium,"Social Index (+5); Exact title match (+20); Keywords ['trailer', 'gameplay'] (+20)",social
+2494670,social_post,unknown_date,https://x.com/TheRealZephryss/status/2128167705228525652,"Zephryss⛩️ on X: ""Marvel's Iron Man all details so far: 🔸 Single player, third person action adventure game. 🔸 Built u…""","# Zephryss⛩️ on X: ""Marvel's Iron Man all details so far: 🔸 Single player, third person action adventure game. 🔸 Built u…""
+Marvel's Iron Man all details so far:
+
+🔸 Single player, third person action adventure game.
+🔸 Built using Unreal Engine 5 (reported).
+🔸 Original standalone story focused on Tony Stark's genius, personality and journey.
+🔸 Comic-inspired mechanical armour
+🔸 Multiple Iron Man suits with workshop-based customization. [...] 🔸 High-speed aerial flight, hovering, aerial combat and seamless ground combat.
+🔸 Combat includes melee attacks, repulsors, lasers and micro-missiles.
+🔸 Environments include a major city, a S.H.I.E.L.D. Helicarrier and a Japan-inspired bamboo forest.
+🔸 Reported villains include Iron Monger, Justin Hammer, Crimson Dynamo and Madame Masque.
+🔸 Pepper Potts and James Rhodes (War Machine) reportedly appear.
+🔸 The city environment reportedly contains Chicago-inspired elements. [...] 🔸 Tony Stark reportedly has a comic-inspired appearance rather than being modelled after Robert Downey Jr.
+🔸 Multiple Iron Man suits appear in the leaked footage.
+🔸 Expected on PS5 and Xbox Series X/S, but no confirmed release date or window yet.
+🔸 Official reveal trailer reportedly drops tomorrow, December 3, at 8 AM PT / 11 AM ET.
+
+Note: Several gameplay and story details are based on previously leaked footage. Not everything has been officially confirmed by EA.
+
+[Image 1]",,"trailer, gameplay, release date",45,medium,"Social Index (+5); Exact title match (+20); Keywords ['trailer', 'gameplay', 'release date'] (+20)",social
+2494670,social_post,unknown_date,https://x.com/elvenmaidinn/status/2129199114315518109,"Elven Maid Inn on X: ""Marvel's Iron Man has its first reveal trailer. When can you actually suit up? EA and Motive Studio …""","# Elven Maid Inn on X: ""Marvel's Iron Man has its first reveal trailer. When can you actually suit up? EA and Motive Studio …""
+
+Marvel's Iron Man has its first reveal trailer. When can you actually suit up?
+
+EA and Motive Studio showed it on 3 December. According to  it's a single-player action-adventure about an early-career Tony Stark, set around Chicago. [...] There's flight, and armour you customise with J.A.R.V.I.S. It's coming in 2027 to PlayStation 5, Xbox Series X and S, and PC, and there's an Iron Man Direct on 20 January 2027.
+
+The full story is in today's Up, Up, Down, Down Saturday News, at its premiere.
+
+Premiere today at 6pm GMT / 1pm EST / 10am PST.
+#IronMan #Marvel
+
+[Video 1]",,trailer,45,medium,Social Index (+5); Exact title match (+20); Keywords ['trailer'] (+20),social
+2494670,social_post,unknown_date,https://www.marvel.com/games/marvels-iron-man,Marvel's Iron Man Game (2027) | Characters & Release Date | Marvel,"Overview
+
+In 'Marvel’s Iron Man', harness the power of the armored Super Hero in an all-new original story as he soars across the city of Chicago and beyond, unleashing high-tech weaponry against his enemies and using Tony Stark’s creative genius to forge a huge arsenal of highly customized armor.
+
+Developer
+
+Motive Studio in collaboration with Marvel Games
+
+Publisher
+
+Electronic Arts Inc.
+
+Available On
+
+PlayStation®5, XBOX Series and PC
+
+Release Date
+
+2027
+
+Marvel Unlimited",,release date,45,medium,Social Index (+5); Exact title match (+20); Keywords ['release date'] (+20),social
+2494670,social_post,unknown_date,https://www.invenglobal.com/articles/29519/eas-marvels-iron-man-finally-revealed-standing-alongside-star-wars-as-key-title,"'Marvel's Iron Man' Finally Revealed, Standing Alongside Star Wars as Key EA Title - Inven Global","Electronic Arts (EA) has unveiled the first official trailer for its upcoming game, 'Marvel's Iron Man.' This marks the first official video released in nearly four years since its initial announcement in September 2022. As EA has declared it a flagship title alongside Star Wars,
+
+EA and Marvel released the trailer on official channels on December 3, local time. Development is being led by Motive Studio in Montreal in collaboration with Marvel Games. [...] Players will experience an early-career story of Tony Stark transforming into Iron Man, with a variety of narratives unfolding across a global stage. Haluk Mentes, General Manager of Marvel Games, stated that Iron Man is central to modern Marvel storytelling, adding that they wanted to create the definitive game that spotlights the flawed, human heart of Tony Stark alongside the power fantasy of the Armored Avenger.
+
+마블 아이언맨 Marvel's Iron Man [...] The game was first announced in September 2022. At the time, EA described it as a single-player, third-person action-adventure featuring an original story that captures Tony Stark's personality, charisma, and creative genius. That same year, a deal with Marvel to develop at least three console and PC action-adventure games was announced, with Iron Man introduced as the first title in the partnership.",,"trailer, announcement",45,medium,"Social Index (+5); Exact title match (+20); Keywords ['trailer', 'announcement'] (+20)",social
+2494670,web_result,unknown_date,https://steamdeckhq.com/news/marvels-iron-man-coming-2027,"Marvel's Iron Man Coming 2027, Big Ask for Steam Deck - SDHQ","Marvel today announced that an Iron Man game is in the works in collaboration with Electronic Arts and Motive Studio (Star Wars: Squadrons, Dead Space (2023)). It’s a single-player adventure game, likely similar to Insomniac’s offerings of the Spider-Man and Wolverine franchises.
+
+Rather than following from the recent film trilogy, Marvel’s Iron Man will be an original story, inspired by the Iron Man lore that has built up over the last 6 decades from comics and movies alike. [...] Marvel’s Iron Man will take place primarily in Chicago, but your adventures will take you across the globe on his next adventure. More will be revealed during an “Iron Man Direct” on January 20th, which will be streamed on YouTube and Disney+, and will feature a combat overview as well as a look at the customization on offer. [...] Not much has been revealed about it yet, but given the open-world nature of the game and the fact that it’s quite graphically impressive, I think this one will be a big ask for the Steam Deck to run. We haven’t even had confirmation that the game will be released on Steam, as the trailer just shows a “PC” logo, but we can likely assume it will be a Steam release.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+2494670,web_result,unknown_date,https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav,"Marvel's Iron Man Steam page reportedly sees EA disclosure that ""generative AI may have been used"" fly in, out, and back again like Tony Stark with a broken sat-nav | Rock Paper Shotgun","A boilerplate disclosure that ""generative AI may have been used"" in the making of Motive Studio's Iron Man game has reportedly flown off its Steam page only to return unchanged. The disclosure, which is vague to the point of near uselessness, looks to be one publishers EA have wheeled out for a number of their games on the storefront. [...] ""Generative AI may have been used in creating pre-rendered or live-generated content for this game,"" reads the disclosure currently slapped across the Steam page of Marvel's Iron Man, which was handed a 2027 release date last week. ""All such content is the result of a human-led artistic and creative process."" [...] Ok, that's hardly specific and won't even commit to declaring outright that genAI's been used in development. It'd seem a strange choice to do any sort of disclosure like this if the tech wasn't. But, whatever, it's there. Well, it is now, as the likes of Kotaku and Eurogamer have reported that the disclosure briefly disappeared from the page yesterday before making a return. SteamDB's update history for the game looks to back this up.",,release date,40,medium,Exact title match (+20); Keywords ['release date'] (+20),general
+2494670,web_result,unknown_date,https://vaagame.com/en-US/guides/marvels-iron-man-full-trailer-2027-gameplay,"Marvel's Iron Man Gets Its First Full Trailer, Confirms 2027 Release Window - Vaagame","# The trailer shows real gameplay after four years of silence
+EA announced the Iron Man game in September 2022, and the four years since brought almost no footage. The December 3 trailer ends that wait: it shows Tony Stark flying across Chicago and around the world in the suit, cutting between combat and story scenes. Motive executive producer Olivier Proulx said the studio set out to build the ultimate Iron Man experience, staying true to Tony Stark and to what makes Iron Man unlike any other superhero in gameplay.",,"trailer, gameplay",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay'] (+20)",general
+2494670,web_result,unknown_date,https://wccftech.com/marvels-iron-man-first-trailer-january-20-direct-2027-launch,"Marvel's Iron Man First Trailer Pairs Flight and Melee Combat With Armor Customization, Ahead of a January 20 Direct and 2027 Launch","The first trailer for Marvel's Iron Man is finally here, showcasing the game that Motive Studio has been building since 2022 and confirming its release for next year on PC, PlayStation 5, and Xbox Series S and X.
+
+The footage shows Tony Stark flying around Chicago (interestingly, instead of New York) and fighting various foes, with a mix of melee, firepower, and Iron Man's signature energy blast. [...] We can also see some iconic villains, including Obadiah Stane (the villain of the first MCU movie, played on that occasion by Jeff Bridges), and, just around the two-minute mark, what appears to be Ultron with its trademark deep voice.
+
+The scene then switches to a laboratory where Stark customizes the titular armor through what appears to be a mini-game of sorts. There are, in fact, many different armors, hinting at a deep gameplay system. [...] Finally, the trailer ends by telling fans that more information will be revealed on January 20, 2027, in a dedicated Direct-style Gameplay Showcase that will air on both YouTube and Disney+.
+
+The YouTube video's description adds the following overview of Marvel's Iron Man.",,"trailer, gameplay, showcase",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay', 'showcase'] (+20)",general
+2494670,web_result,unknown_date,https://gameinformer.com/2026/12/02/marvels-iron-man-locks-in-2027-release-with-first-trailer,Marvel's Iron Man Locks In 2027 Release With First Trailer,"# Marvel's Iron Man Locks In 2027 Release With First Trailer
+## Share
+The trailer, which clocks in at just over three minutes, shows Tony Stark suiting up in his Iron Man suit as he monologues about chasing the future versus building it. After a brief flight sequence, Iron Man soars out over Chicago, the setting for this title. We catch various glimpses of combat, including melee, ranged, seamless air-to-ground transitions, and, of course, myriad gadgets.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+2494670,web_result,unknown_date,https://newgamewatch.com/game/marvels-iron-man/guide,"Marvel's Iron Man Gameplay: Combat, Flight, Armor","# Marvel's Iron Man Guide
+## The three systems feed one loop
+EA splits the game into forging, flying and fighting, and the trailer is built around those three in that order. Tony works in the lab, suits up, and takes the result into the air.
+
+The loop matters more than any single system. Armor built in the lab changes what you can do in flight, and flight is where combat happens. If the loop holds, the game is a build-crafting game wearing a superhero suit. [...] 
+## What four-quadrant combat means for Marvel's Iron Man
+EA's phrase is ""four-quadrant combat and flight controls"", and its own description lists four actions that flow into each other: aerial attacks, hovering strikes, rapid dodges, and hand-to-hand combat.
+
+The claim being made is that you do not switch modes. You hover, strike, dodge and throw a punch inside the same encounter without the game taking control away. [...] 
+## Flight is a tactical layer, not a taxi
+In the trailer, Iron Man uses altitude to break line of sight, drops into melee from above, and uses boost to close distance. Hovering is how he holds a position midair instead of falling.
+
+Tactically that suggests range control is the skill being tested: stay high to avoid ground units, drop low to hit things that cannot track you.",,"trailer, gameplay",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay'] (+20)",general
+2494670,web_result,unknown_date,https://www.youtube.com/watch?v=a2fv9l_Sjnw,Marvel's Iron Man™ Official Reveal & INSANE Gameplay Details…,"# Marvel's Iron Man™ Official Reveal & INSANE Gameplay Details…
+## Transcript
+Marvel's Iron Man is finally official. And honestly, this game has everything it needs to be insane. You build your own armors in Tony's lab, fly between Chicago's skyscrapers, and fight in the air, hovering, dodging, and punching up close. It's single player. It's all about the story of how Tony becomes Iron Man. And it's coming in 2027 to PS5, [music] Xbox, and PC. [...] You chain aerial attacks, hover and strike, dodge fast, and get up close with your fists. They're saving the full breakdown of that four quadrant system for the direct, which [music] is smart because now everybody wants to know what it means, including me. But we actually saw a lot of this before EA wanted us to. And the way they handled that says a lot about this team. Back in August, an unfinished trailer for the game leaked online.",,"trailer, gameplay",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay'] (+20)",general
+2494670,web_result,unknown_date,https://en.wikipedia.org/wiki/Iron_Man_VR,Marvel's Iron Man VR - Wikipedia,"# Marvel's Iron Man VR
+Gameplay is presented from a first-person perspective, calling on the player to navigate the game's virtual space by using the flying mechanics and weapon systems of the Iron Man armor to attack enemies primarily in aerial combat across several environments. [...] 
+## Gameplay
+Environments can be navigated freely as opposed to employing elements of rail shooting, with the player in total control of roaming each game map by use of the Iron Man armor. The player uses the weapon systems of the armor including the repulsors and various auxiliary weapons (such as small missiles or larger-scale explosives) to defeat enemies, and can also employ melee attacks that are given additional power through the use of the armor's jet propulsion systems. [...] Cutscenes which progress the story are also presented from the first-person perspective, allowing the player to interact with objects and look around freely while story material is taking place around them. Challenge modes consist of racing and combat-based exercises taking place through the game's pre-existing environments, giving the player an additional opportunity to earn research points they can use to upgrade the armor.
+
+## Synopsis
+
+[edit]
+
+### Characters and setting
+
+[edit]",,gameplay,40,medium,Exact title match (+20); Keywords ['gameplay'] (+20),general
+2494670,web_result,unknown_date,https://en.wikipedia.org/wiki/Marvel%27s_Iron_Man_VR,Marvel's Iron Man VR,"# Marvel's Iron Man VR
+Gameplay is presented from a first-person perspective, calling on the player to navigate the game's virtual space by using the flying mechanics and weapon systems of the Iron Man armor to attack enemies primarily in aerial combat across several environments. [...] 
+## Gameplay
+Environments can be navigated freely as opposed to employing elements of rail shooting, with the player in total control of roaming each game map by use of the Iron Man armor. The player uses the weapon systems of the armor including the repulsors and various auxiliary weapons (such as small missiles or larger-scale explosives) to defeat enemies, and can also employ melee attacks that are given additional power through the use of the armor's jet propulsion systems. [...] Cutscenes which progress the story are also presented from the first-person perspective, allowing the player to interact with objects and look around freely while story material is taking place around them. Challenge modes consist of racing and combat-based exercises taking place through the game's pre-existing environments, giving the player an additional opportunity to earn research points they can use to upgrade the armor.",,gameplay,40,medium,Exact title match (+20); Keywords ['gameplay'] (+20),general
+2494670,web_result,unknown_date,https://www.techeblog.com/marvel-iron-man-vr-demo,Marvel's Iron Man VR Demo Shows How the Game Will Work - TechEBlog,"# Marvel’s Iron Man VR Demo Shows How the Game Will Work
+Marvel Iron Man VR Demo  
+ Marvel’s Iron Man VR lets you use two PlayStation Move controllers to fire up the superhero’s Repulsor Jets and blast into the skies with an arsenal of high-tech gear at your fingertips. You’ll be able to upgrade tech in Tony Stark’s garage to customize Iron Man’s sleek armor and awesome abilities, and go up against enemies in high stakes, action-packed battles. Pre-order page. [...] Fans can actually download a free demo of Marvel’s Iron Man VR that includes: the Malibu tutorial mission, an interactive Stark Jet cinematic scene, an “Out of the Blue” Stark Jet gameplay mission, an optional Flight Challenge mission and an Advanced Combat Challenge optional mission. Plus, anyone who downloads and plays the demo will be able to unlock the exclusive Molten Lava Armor Deco when you purchase the full game.",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+2494670,web_result,unknown_date,https://www.player.one/demo-now-available-marvels-iron-man-vr-psvr-bundle-also-announced-134723,Demo Now Available For Marvel's Iron Man VR; PSVR Bundle Also Announced,"# Demo Now Available For Marvel's Iron Man VR; PSVR Bundle Also Announced
+Developer Camoufla has announced a demo for Marvel's Iron Man VR, set to release exclusively for the PlayStation VR on July 3. Sony Interactive Entertainment
+
+Publisher Sony Interactive Entertainment and developer Camouflaj have just announced that a demo for the upcoming PlayStation VR title Marvel’s Iron Man VR is now available for the PlayStation VR via the PlayStation Store. The news comes from a PlayStation Blog post that details the contents of the upcoming demo. [...] A one-minute demo trailer has also been released coinciding with the announcement, showing snippets of in-game action such as the player flying through cliffs, apprehending jets, and shooting enemies out of the skies with the hero’s iconic repulsors, all with the interface we’ve grown used to from the Iron Man movies. [...] All in all, the demo will include the game’s “Malibu” tutorial mission, cinematics involving the Interactive Stark Jet that also includes Tony, Friday, and Pepper Potts, a Stark Jet gameplay mission titled “Out of the Blue”, and two more challenge missions for both Flight and Advanced Combat. It also informed prospective downloaders of the demo that a “Molten Lava” Armor Deco will be granted to owners of the full game for free.",,"trailer, gameplay, demo, announcement",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay', 'demo', 'announcement'] (+20)",general
+2494670,web_result,unknown_date,https://nordic.ign.com/shooter/23944/preview/marvels-iron-man-vr-hands-on-preview,Marvel's Iron Man VR Hands-On Preview,"# Marvel's Iron Man VR Hands-On Preview
+## I am Iron Man...in VR, at least.
+All of these moves do take some time to nail down — I imagine if you spent only five minutes with Iron Man, you might come away dissatisfied. But my 20-minute long demo, showing off a training course near Stark’s seaside mansion, an in-flight cutscene, and a mid-air chase sequence demonstrated to me the clever and engaging gameplay mechanics.",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+2494670,web_result,unknown_date,https://www.youtube.com/watch?v=SkUsMaaVExU,Marvel’s Iron Man VR – Demo Trailer | PS VR,"# Marvel’s Iron Man VR – Demo Trailer / PS VR
+Marvel's Iron Man VR Demo available starting today! 
+Experience the game before it arrives on July 3, 2020! 
+
+Soar through the skies as Iron Man in this exhilarating VR experience, available on PlayStation™Store. Get a taste of game missions in this demo and learn how to fly around in Malibu, while taking command of Iron Man’s iconic armor and abilities. [...] After mastering the art of flight, suit up mid-flight and take down the hacked Stark drones that stand between you and Pepper. 
+
+Download and play the Marvel's Iron Man VR demo and you will unlock the Molten Lava Armor Deco when you purchase the full game!
+
+More info:
+Don the PlayStation VR headset to suit up as the Armored Avenger in an original Iron Man adventure! [...] Key Features:
+Using two PlayStation®Move motion controllers, fire up Iron Man’s Repulsor Jets and blast into the skies with an arsenal of iconic Iron Man gear at your fingertips. 
+Face off against one of Iron Man’s greatest foes in high stakes, action-packed battles. 
+Upgrade tech in Tony Stark’s garage to customize Iron Man’s sleek armor and awesome abilities.",,"trailer, demo",40,medium,"Exact title match (+20); Keywords ['trailer', 'demo'] (+20)",general
+2494670,web_result,unknown_date,https://game8.co/articles/release-dates/marvels-iron-man-release-date-and-time,Marvel's Iron Man Release Date and Time｜Game8,"# Marvel's Iron Man Release Date and Time
+## Releasing in 2027
+Marvel’s Iron Man _ Official Reveal Trailer 2-55 screenshot.png
+
+Marvel's Iron Man is set to launch sometime in 2027 on PlayStation 5, Xbox Series X|S, and PC. We'll be sure to update this page as more information becomes available.",,"trailer, release date",40,medium,"Exact title match (+20); Keywords ['trailer', 'release date'] (+20)",general
+2494670,web_result,unknown_date,https://ironmangame.org/marvels-iron-man,"Marvel's Iron Man (2027): Release Date, Platforms, Gameplay","# Key facts
+| Fact | Value | Status |
+|---|---|---|
+| Platforms | PS5, Xbox Series X\|S, Windows PC | Confirmed · 3 sources |
+| Release | 2027 | Year confirmed · date Not announced |
+| Setting | Chicago as the hub, plus other locations worldwide | Confirmed · 3 sources |
+| Story | Original, early-career Tony Stark | Confirmed · 2 sources | [...] 
+# Latest status
+| Date | What happened | Status |
+|---|---|---|
+| Apr 2024 | Motive helps on Battlefield but calls Iron Man an “important priority” | Confirmed |
+| 28 Aug 2026 | Unfinished footage leaks; Motive confirms it | Confirmed · 2 sources |
+| 2 Dec 2026 | Teaser and key art confirm PS5, Xbox Series X\|S and PC | Confirmed |
+| 3 Dec 2026 | Reveal trailer (3:04) confirms 2027 | Confirmed · 3 sources |
+| 20 Jan 2027 | Iron Man Direct gameplay showcase, YouTube and Disney+ | Scheduled · 2 sources | [...] 
+# FAQ
+## Is there an EA Iron Man game? +
+Yes. EA publishes Marvel's Iron Man, developed by Motive Studio in Montreal with Marvel Games. It was announced in September 2022 and fully revealed in December 2026.
+
+### Is the Iron Man game cancelled? +
+
+No cancellation has been announced. EA and Motive have repeatedly called it a priority, and the December 2026 trailer shows it is active.",,"trailer, gameplay, release date, showcase",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay', 'release date', 'showcase'] (+20)",general
+2494670,web_result,unknown_date,https://en.wikipedia.org/wiki/Marvel%27s_Iron_Man,Marvel's Iron Man - Wikipedia,"# Marvel's Iron Man
+| Iron Man |  |
+|---|---|
+| Developer | Motive Studio |
+| Publisher | Electronic Arts |
+| Director | Ian Frazier |
+| Producer | JF Poirier |
+| Writers |  |
+| Engine | Unreal Engine 5 |
+| Platforms |  |
+| Release | 2027 |
+| Genre | Action-adventure |
+| Mode | Single-player | [...] 
+Marvel's Iron Man is scheduled to release in 2027 for PlayStation 5, Windows and Xbox Series X/S.
+
+## Gameplay
+
+[edit]
+
+Marvel's Iron Man will be a third-person, open world action-adventure game.[\[1\]](#cite_note-1)
+
+## Development
+
+[edit] [...] 
+## Release
+Marvel's Iron Man is scheduled to release in 2027 for PlayStation 5, Windows and Xbox Series X/S.[\[18\]](#cite_note-Bonthuys2026-1-18)[\[19\]](#cite_note-Carter2026-1-19)
+
+## References
+
+[edit]",,gameplay,40,medium,Exact title match (+20); Keywords ['gameplay'] (+20),general
+2494670,web_result,unknown_date,https://umgamer.com/en-us/references/game-marvels-iron-man,Game Marvel's Iron Man | Um Gamer,"# Marvel's Iron Man
+Marvel’s Iron Man is an announced single-player, third-person action-adventure game being developed by Motive Studio, the Electronic Arts team based in Montreal. Electronic Arts and Marvel announced the project on September 20, 2022, describing it as an original, single-player experience built around Tony Stark’s armored superhero identity. At the time of the announcement, the game was in pre-production, so no release date, platforms, final title details, or complete story had been confirmed. [...] The announcement presented Tony Stark as a complex character whose personality, creativity, and technological expertise are central to the experience. It also stated that players would experience an original story that explores Iron Man’s history. However, the studio has not publicly revealed the game’s villains, supporting cast, setting, voice actors, mission structure, or relationship to the Marvel Cinematic Universe.",,"announcement, release date",40,medium,"Exact title match (+20); Keywords ['announcement', 'release date'] (+20)",general
+2494670,web_result,unknown_date,https://qz.com/marvel-iron-man-the-long-road-from-ea-first-announcement-to-a-2027-release,Marvel's Iron Man game took EA from a 2022 reveal to a 2027 release,"# Marvel's Iron Man: the long road from EA's first announcement to a 2027 release
+## EA announces an Iron Man game
+Electronic Arts $EA announced in September 2022 that its first game based on a Marvel character would star Iron Man. The company said its own studio, Motive, would develop the game, which became known as Marvel's Iron Man.
+
+After that announcement, EA shared few details about the project, according to The Hollywood Reporter. [...] 
+## Reveal trailer sets a 2027 release
+EA, its Motive Studio and Marvel Games released the first official trailer for Marvel's Iron Man on Thursday. The single-player action-adventure game will launch in 2027 on PC, PS5 and Xbox Series X $TWTR/S. [...] According to IGN, the trailer featured The Wasp, Crimson Dynamo, Madame Masque and Ultron. IGN also reported that EA said the game will have no microtransactions and will be sold in a physical edition with a disc.
+
+Marvel Games said the game tells an original story about Stark's early career. The company announced a Marvel's Iron Man Direct showcase. It will stream on YouTube and Disney $DIS+ on Jan. 20, 2027, and will show the game's combat, flight and customization in depth.",,"trailer, announcement, showcase",40,medium,"Exact title match (+20); Keywords ['trailer', 'announcement', 'showcase'] (+20)",general
+2494670,web_result,unknown_date,https://vaagame.com/en-US/guides/marvels-iron-man-first-teaser-full-trailer-december-3,"Marvel's Iron Man First Teaser, Full Trailer December 3 - Vaagame","# Marvel's Iron Man Gets Its First Teaser, Full Trailer Arrives December 3
+## Guide details
+- First teaser: 10 seconds of Tony Stark suiting up, posted December 2, 2026, by the official @ironmangame account.
+- Full trailer: December 3, 2026, at 8:00 AM PT / 11:00 AM ET (16:00 UTC).
+- Platforms: PlayStation 5, Xbox Series X|S and PC. No Switch 2.
+- New key art revealed alongside the teaser: the red-and-gold helmet.
+- Announced September 20, 2022; developed by EA Motive with Marvel Games, in Unreal Engine 5.
+- No release date or window has been announced. [...] 
+## FAQ
+- When is the full Marvel's Iron Man trailer? December 3, 2026, at 8:00 AM PT / 11:00 AM ET (16:00 UTC).
+- What platforms is Marvel's Iron Man coming to? PlayStation 5, Xbox Series X|S and PC. No Switch 2 version has been announced.
+- What did the teaser show? 10 seconds of Tony Stark suiting up, plus new key art of the red-and-gold helmet.
+- Is there a release date? No. EA has not announced a release date or window. [...] 
+
+## What happens next
+The next thing to watch is the full trailer on December 3 at 8:00 AM PT. After that, the open question is whether EA gives the game a release window.
+
+EA Motive has released the first teaser for Marvel's Iron Man, 10 seconds of Tony Stark suiting up, with new key art. The full trailer premieres December 3, 2026, at 8:00 AM PT / 11:00 AM ET. The single-player action-adventure is coming to PS5, Xbox Series X|S and PC, with no release date yet.",,"trailer, release date",40,medium,"Exact title match (+20); Keywords ['trailer', 'release date'] (+20)",general
+2494670,web_result,unknown_date,https://www.youtube.com/watch?v=WcdjAE7igz4,Marvel's Iron Man Teaser Trailer Breakdown! Details You Missed!,"# Marvel's Iron Man Teaser Trailer Breakdown! Details You Missed!
+After years of waiting, we're finally getting our first official look at Marvel's Iron Man from EA and Motive Studio. But before the full trailer arrives, there's quite a bit to break down in this new teaser!
+
+In today's video, we're taking a closer look at Tony Stark's new Iron Man armor, the possible soundtrack, the Arc Reactor design, and several hidden details that you might have missed. [...] ⚡ MARVEL'S IRON MAN GAME – EVERYTHING REVEALED
+
+• Official reveal trailer arrives December 3, 2026.
+• Trailer premiere: 8 AM Pacific / 11 AM Eastern.
+• Developed by Motive Studio in collaboration with Marvel Games.
+• Confirmed platforms: PC, PlayStation 5 and Xbox Series X|S.
+• New look at Tony Stark's Iron Man armor.
+• Possible clues about the Arc Reactor and health indicators.
+• Potential soundtrack and armor design inspirations.
+• Mysterious dates and possible hidden Easter eggs. [...] The upcoming single-player Marvel game is being developed by Motive Studio in collaboration with Marvel Games. Confirmed platforms include PC, PlayStation 5 and Xbox Series X|S.
+
+This video examines the teaser's armor design, potential Dead Space-inspired health indicator, mysterious date sequences, soundtrack clues, and a possible 2027 release hint. However, a release date has not yet been officially confirmed.
+- Author: Blitzwinger
+- Channel: 
+- Published: 2026-12-02
+- View count: 3,841 views",,"trailer, release date",40,medium,"Exact title match (+20); Keywords ['trailer', 'release date'] (+20)",general
+2494670,web_result,unknown_date,https://www.omelete.com.br/games/marvels-iron-man-recebe-primeiro-trailer-assista,Marvel's Iron Man recebe primeiro trailer; assista,"# Marvel's Iron Man recebe primeiro trailer; assista
+## Prévia já havia sido prometida pelas contas oficiais do game
+Marvel's Iron Man finalmente recebeu seu primeiro trailer. Conforme já havia sido prometido pelas contas oficiais do game, a prévia foi revelada nesta quinta-feira (3), mostrando um pouco da jogabilidade e o visual completo da armadura do Homem de Ferro, que será altamente customizável. Ainda houve a confirmação de que o título será lançado em 2027.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+2494670,web_result,unknown_date,https://www.gosugamers.net/entertainment/news/79559-marvel-s-iron-man-teased-ahead-of-trailer-reveal-launching-on-ps5-xbox-series-x-s-and-pc,"Marvel's Iron Man teased ahead of trailer reveal, launching on PS5, Xbox Series X|S, and PC | GosuGamers","# Jarvis, release the trailer.
+Publisher Electronic Arts and developer Motive have officially confirmed an imminent reveal for their latest superhero game: Marvel’s Iron Man. The game was originally revealed back in 2022, and will finally get its first trailer later today (3 December). New key art and release platforms for the game have also been confirmed.
+
+### Marvel’s Iron Man
+
+Release date: TBA
+
+Platforms: Xbox Series X|S, PlayStation 5, PC
+
+Developer: Motive [...] 
+
+## What is Marvel’s Iron Man?
+
+Electronic Arts’ latest Marvel game is about to get its grand reveal. This week, EA and developer Motive confirmed that a reveal trailer for Marvel’s Iron Man is coming, following a short teaser video posted on the game’s social media accounts. The teaser shows a brief glimpse of Tony Stark putting on his iconic suit of red and gold armour. [...] EA’s Motive studio is behind the upcoming Marvel game, having previously helmed Star Wars Squadrons and the Dead Space remake. More details on the Iron Man game are currently unknown, but it looks like the game will at least star Tony Stark, and feature a new Iron Man suit design.
+
+Marvel’s Iron Man will launch on PlayStation 5, Xbox Series X|S, and PC.",,"trailer, release date",40,medium,"Exact title match (+20); Keywords ['trailer', 'release date'] (+20)",general
+2494670,web_result,unknown_date,https://www.psu.com/games/iron-man-ps5-news-videos-review,Marvel's Iron Man - PlayStation Universe,"| Platform | PC / PS5 / Xbox Series X/S |
+|---|---|
+| Publisher | EA |
+| Developer | Motive Studio |
+| US Release Date | Dec 31, 2027 |
+| UK Release Date | Dec 31, 2027 |
+| Genre | ActionAdventure |
+| Players | 1 |
+| Rating | RP | [...] 
+# Iron Man Has Entered Full Production At EA Motive
+Read more
+
+News
+
+### EA’s Marvel Deal Will Last For ‘At Least’ 3 Games
+
+The EA and Marvel collaboration will last for ‘at least’ 3 games, the publishing giant has said.
+
+Read more
+
+News
+
+### Iron Man Game Announced By EA And Motive Studio, Currently In Pre-Production
+
+Iron Man is officially happening! EA and Motive Studio have announced a new game based on Marvel’s much-loved character!
+
+Read more",,release date,40,medium,Exact title match (+20); Keywords ['release date'] (+20),general
+2494670,web_result,unknown_date,https://umgamer.com/en-us/references/game-marvels-iron-man,Game Marvel's Iron Man | Um Gamer,"Marvel's Iron Man
+
+# Marvel's Iron Man
+
+%
+
+0
+
+0
+
+Comment iconComment iconComment iconComment icon
+
+Marvel's Iron Man is an upcoming single-player, third-person action-adventure game being developed by Motive Studio and published by Electronic Arts.
+
+Edit reference [...] The project is being led by Olivier Proulx, who previously served as executive producer on Marvel’s Guardians of the Galaxy at Eidos-Montréal. That earlier game, released in 2021, was also a narrative-focused single-player Marvel title, but Marvel’s Iron Man is a separate production created by a different studio and publisher. Motive is known for Star Wars Battlefront II’s campaign support and for developing the 2023 remake of Dead Space. [...] Marvel’s Iron Man is part of a broader collaboration between Electronic Arts and Marvel. In 2022, the companies announced a partnership covering at least three new action-adventure games based on Marvel properties. Iron Man was identified as the first project from that agreement, while the other games were not specified in the announcement.",,announcement,40,medium,Exact title match (+20); Keywords ['announcement'] (+20),general
+2494670,web_result,unknown_date,https://umgamer.com/en-us/references/game-marvels-iron-man,Game Marvel's Iron Man | Um Gamer,"Marvel's Iron Man
+
+# Marvel's Iron Man
+
+%
+
+0
+
+0
+
+Comment iconComment iconComment iconComment icon
+
+Marvel's Iron Man is an upcoming single-player, third-person action-adventure game being developed by Motive Studio and published by Electronic Arts.
+
+Edit reference [...] Marvel’s Iron Man is an announced single-player, third-person action-adventure game being developed by Motive Studio, the Electronic Arts team based in Montreal. Electronic Arts and Marvel announced the project on September 20, 2022, describing it as an original, single-player experience built around Tony Stark’s armored superhero identity. At the time of the announcement, the game was in pre-production, so no release date, platforms, final title details, or complete story had been confirmed. [...] The project is being led by Olivier Proulx, who previously served as executive producer on Marvel’s Guardians of the Galaxy at Eidos-Montréal. That earlier game, released in 2021, was also a narrative-focused single-player Marvel title, but Marvel’s Iron Man is a separate production created by a different studio and publisher. Motive is known for Star Wars Battlefront II’s campaign support and for developing the 2023 remake of Dead Space.",,"announcement, release date",40,medium,"Exact title match (+20); Keywords ['announcement', 'release date'] (+20)",general
+2494670,web_result,unknown_date,https://www.gosugamers.net/entertainment/news/79559-marvel-s-iron-man-teased-ahead-of-trailer-reveal-launching-on-ps5-xbox-series-x-s-and-pc,"Marvel's Iron Man teased ahead of trailer reveal, launching on PS5, Xbox Series X|S, and PC | GosuGamers","# Jarvis, release the trailer.
+Publisher Electronic Arts and developer Motive have officially confirmed an imminent reveal for their latest superhero game: Marvel’s Iron Man. The game was originally revealed back in 2022, and will finally get its first trailer later today (3 December). New key art and release platforms for the game have also been confirmed.
+
+### Marvel’s Iron Man
+
+Release date: TBA
+
+Platforms: Xbox Series X|S, PlayStation 5, PC
+
+Developer: Motive [...] 
+
+## What is Marvel’s Iron Man?
+
+Electronic Arts’ latest Marvel game is about to get its grand reveal. This week, EA and developer Motive confirmed that a reveal trailer for Marvel’s Iron Man is coming, following a short teaser video posted on the game’s social media accounts. The teaser shows a brief glimpse of Tony Stark putting on his iconic suit of red and gold armour. [...] EA’s Motive studio is behind the upcoming Marvel game, having previously helmed Star Wars Squadrons and the Dead Space remake. More details on the Iron Man game are currently unknown, but it looks like the game will at least star Tony Stark, and feature a new Iron Man suit design.
+
+Marvel’s Iron Man will launch on PlayStation 5, Xbox Series X|S, and PC.",,"trailer, release date",40,medium,"Exact title match (+20); Keywords ['trailer', 'release date'] (+20)",general
+2494670,web_result,unknown_date,https://www.marvel.com/games/marvels-iron-man,Marvel's Iron Man Game (2027) | Characters & Release Date | Marvel,"Overview
+
+In 'Marvel’s Iron Man', harness the power of the armored Super Hero in an all-new original story as he soars across the city of Chicago and beyond, unleashing high-tech weaponry against his enemies and using Tony Stark’s creative genius to forge a huge arsenal of highly customized armor.
+
+Developer
+
+Motive Studio in collaboration with Marvel Games
+
+Publisher
+
+Electronic Arts Inc.
+
+Available On
+
+PlayStation®5, XBOX Series and PC
+
+Release Date
+
+2027
+
+Marvel Unlimited",,release date,40,medium,Exact title match (+20); Keywords ['release date'] (+20),general
+2494670,youtube_video,outside_window,https://www.youtube.com/watch?v=TLOP2mmR2_k,Iron Man VR Demo - The First 19 Minutes of Gameplay,,Check out the first 19 minutes of Iron Man VR's demo that covers the tutorial and opening mission of the game. #ign #gaming.,"gameplay, demo",35,medium,"YouTube (+15); Keywords ['gameplay', 'demo'] (+20)",
+2494670,reddit_discussion,unknown_date,https://www.reddit.com/r/MarvelatFox/comments/dzd34q/script_post_the_iron_man_by_jeff_vintar,"The Iron Man, by Jeff Vintar : r/MarvelatFox","Anyways, let's take a look at the screenplay.
+
+The Iron Man - Jeff Vintar - Second Draft - August 1997
+
+Let's start with a basic plot synopsis. When the script begins, Tony Stark has begun moving his company, Stark Industries, away from arms manufacturing after the end of the Cold War, and has started a new project: the Rescue Redeemer Armor, designed for search and rescue purposes. It's able to retrieve people from emergency situations and even provide a degree of medical care. [...] However, a not inconsiderable part of the company, spearheaded by executive Jeremy Bland, wants to use the Redeemer for military applications. When Stark refuses to go along with this, Bland facilitates an assassination attempt undertaken by the cybernetic minions of a mysterious group called AIM. The attempt leaves a bullet lodged in Stark's heart, forcing him to use the Redeemer to save himself. This leads to Stark investigating AIM and coming into conflict with them.
+
+Some observations: [...] This is demonstrated by how he ends up with his significant heart injury: the suit buys him time to get the needed medical attention for the bullet in his heart, but he delays this too long when he stops to help some people. He's already fairly heroic when it starts, but it leaves him stuck wearing the suit's chest plate indefinitely.
+
+-There are a few cool action scenes involving the Iron Man suits, especially the climax set at AIM headquarters.",,demo,30,weak,Reddit (+10); Keywords ['demo'] (+20),social
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=YqdTd3_9-g8,New Open World Iron Man Game Bigger Than Expected...,,"Iron man game revealed! This video includes: iron man game, iron man, ironman game, marvel iron man game, iron man game ...",,30,weak,Inside extended window (+15); YouTube (+15),
+2494670,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=z3h8e1pIZYg,Marvel&#39;s Iron Man game in action,,Subscribe to IGN for more! http://www.youtube.com/user/IGNentertainment?sub_confirmation=1 #IGN.,,30,weak,Inside extended window (+15); YouTube (+15),
+2494670,social_post,unknown_date,https://www.tiktok.com/@ironarchive.shop/video/7704037354935176478,ironarchive.shop on TikTok,"# ironarchive.shop on TikTok
+As enemies emerge from both outside and within his own company, Tony embraces his new identity as Iron Man, beginning a journey that not only transforms his life but also lays the foundation for the Marvel Cinematic Universe. #ironman #tonystark #avengersdoomsday #doomsday #fyp 
+
+Video 1
+
+ironarchive.shop · 11-3 [...] I don’t paint!! ❤️💛 Iron Man (2008) follows billionaire genius and weapons manufacturer Tony Stark, whose life changes forever after he is captured by terrorists while demonstrating his company’s weapons overseas. Forced to build a weapon for his captors, Tony instead secretly creates a powerful armored suit and uses it to escape. The experience opens his eyes to the destruction his technology has caused, leading him to question the legacy of Stark Industries. [...] Determined to make a difference, Tony builds an improved version of the Iron Man suit and sets out to stop his own weapons from falling into the wrong hands. As enemies emerge from both outside and within his own company, Tony embraces his new identity as Iron Man, beginning a journey that not only transforms his life but also lays the foundation for the Marvel Cinematic Universe.",,demo,25,weak,Social Index (+5); Keywords ['demo'] (+20),social
+2494670,social_post,unknown_date,https://www.instagram.com/reel/Dgf4tKWDx3m,"GameForce on Instagram: ""Marvel’s Iron Man – Official Reveal Trailer (2026) | Motive Studio / Electronic Arts Marvel’s Iron M…""","Set in an original narrative during the early days of Tony Stark's career, Marvel’s Iron Man follows his transformation from a brilliant innovator into the iconic Global Avenger. Operating out of Chicago and bound to no single location, Stark must defend the world against rising threats including Ultron, Iron Monger, Madame Masque, and Blizzard, alongside allies like Rhodey, The Wasp, and Black Panther.
+⠀
+=== KEY FEATURES & GAMEPLAY ===",,"trailer, gameplay",25,weak,"Social Index (+5); Keywords ['trailer', 'gameplay'] (+20)",social
+2494670,social_post,unknown_date,https://x.com/screentime/status/2128542281347092779,"ScreenTime on X: ""First official description for Marvel's Iron Man ""Igniting a new era, Marvel's Iron Man draws on mor…""","# ScreenTime on X: ""First official description for Marvel's Iron Man ""Igniting a new era, Marvel's Iron Man draws on mor…""
+""Igniting a new era, Marvel's Iron Man draws on more than 60 years of Iron Man comics and lore. Players will dive into an early career and original Iron Man story where Tony Stark transforms from a brilliant innovator into the iconic Super Hero. From taking to the skies to engineering in the Lab, fans will forge, fly, and fight like Tony Stark, becoming the star of their own Iron Man adventure"" [...] ""Players will harness the power of the armored Super Hero in an all-new original story as he soars across the city of Chicago and beyond, unleashing high-tech weaponry against his enemies and using Tony Stark's creative genius to forge a huge arsenal of highly customized armor""
+
+Releasing 2027
+
+[Image 1]
+
+[Image 2]
+- Author: @screentime (ScreenTime)
+- Posted: 2026-12-03T17:30:00+00:00
+- Views: 228092
+- Likes: 1825
+- Reposts: 135
+- Replies: 12
+- Quotes: 13
+- Bookmarks: 182",,,25,weak,Social Index (+5); Exact title match (+20),social
+2494670,social_post,unknown_date,https://x.com/charlieINTEL/status/2128520206364336553,"CharlieIntel on X: ""The official description for EA's - Marvel's Iron Man game: Igniting a new era, Marvel’s Iron Man dr…""","Igniting a new era, Marvel’s Iron Man draws on more than 60 years of Iron Man comics and lore. Players will dive into an early career and original Iron Man story where Tony Stark transforms from a brilliant innovator into the iconic Super Hero. From taking to the skies to engineering in the Lab, fans will forge, fly, and fight like Tony Stark, becoming the star of their own Iron Man adventure.
+
+[Image 1]
+
+[Image 2]",,,25,weak,Social Index (+5); Exact title match (+20),social
+2494670,social_post,unknown_date,https://en.wikipedia.org/wiki/Marvel%27s_Iron_Man,Marvel's Iron Man - Wikipedia,"# Marvel's Iron Man
+| Iron Man |  |
+|---|---|
+| Developer | Motive Studio |
+| Publisher | Electronic Arts |
+| Director | Ian Frazier |
+| Producer | JF Poirier |
+| Writers |  |
+| Engine | Unreal Engine 5 |
+| Platforms |  |
+| Release | 2027 |
+| Genre | Action-adventure |
+| Mode | Single-player | [...] 
+Marvel's Iron Man is an upcoming action-adventure game developed by Motive Studio and published by Electronic Arts. Based on the Marvel Comics character Iron Man, it will feature an original narrative inspired by the long-running comic book mythology, while additionally deriving from various adaptations in other media. [...] 
+## Development
+The game was described by the publisher as telling an original narrative that ""taps into the rich history of Iron Man, channeling the complexity, charisma, and creative genius of Tony Stark, and enabling players to feel what it’s like to truly play as Iron Man"". The press release further confirmed that the collaboration between the two companies was long-term, with the Iron Man game stated as ""being the first of several new games"" based on Marvel Comics characters. The game's development is",,,25,weak,Social Index (+5); Exact title match (+20),social
+2494670,social_post,unknown_date,https://marvelcomicsfanon.fandom.com/wiki/Marvel's_Iron_Man_(video_game),Marvel's Iron Man (video game) | Marvel Fanon | Fandom,"Marvels Iron man is a Upcoming Video game based on MCU hero, Iron Man, Developed by Insomniac games and Published by Sony. It was released worldwide on the 19th August 2022 For both Playstation 4 and Playstation 5 as the 3rd Entry into the Insomniac saga. The Game was Announced 2 Days after ""Spider-man: No way home"" Released in Theaters. [...] ""Marvels: Iron man"" is an open-world action title that allows the player to either play as Iron man, Peter spider-man or Miles spider-man in Manhattan, Queens or San Francisco. Iron man Can use his suits Various abilities to Fight against Villains or Fly around. At key Points in the story, You will play as Tony stark (Outside of his Iron Man identity), peter parker, Miles Morales or Mary-jane Watson.",,,25,weak,Social Index (+5); Exact title match (+20),social
+2494670,web_result,unknown_date,https://store.steampowered.com/app/2494670/Marvels_Iron_Man,Marvel's Iron Man on Steam,"Privacy Policy|
+
+Legal|
+
+Accessibility|
+
+Steam Subscriber Agreement|
+
+Refunds|
+
+Cookies
+
+Marvel's Iron Man
+
+Step into the armor, harness the power of Iron Man, and unlock Tony Stark’s charismatic genius. Soar around the globe in the world’s most advanced technology, and engage in pulse-pounding combat as the legendary superhero.
+
+Tags
+
+Sign in to add this item to your wishlist, follow it, or mark it as ignored
+
+This game is not yet available on Steam [...] 
+
+# Coming soon
+Interested?  
+Add to your wishlist and get notified when it becomes available.
+
+Developed by award-winning Motive Studio in collaboration with Marvel Games, Marvel’s Iron Man lets players harness the power of Iron Man and the charismatic genius of Tony Stark as they armor up in the world’s most advanced technology and soar around the globe engaging in pulse-pounding combat. [...] 
+- Requires a 64-bit processor and operating system
+- OS: TBD
+- Processor: TBD
+- Memory: TBD GB RAM
+- Graphics: TBD
+- Storage: TBD GB available space
+- Sound Card: TBD
+- VR Support: TBD
+- Additional Notes: TBD
+© 2027 MARVEL. All rights reserved. Game code and certain audio and/or visual materials © 2027 Electronic Arts Inc.",,,20,weak,Exact title match (+20),general
+2494670,web_result,unknown_date,https://www.keysforgames.kr/games/steam-games/marvels-iron-man-vr,Marvel's Iron Man VR 키 구매 | 가격 비교 - Keysforgames.kr,"# Marvel’s Iron Man VR 키를 구입하십시오. Marvel’s Iron Man VR Steam PC 가격 키 가격 비교
+## Marvel’s Iron Man VR Steam 키를 활성화하는 방법
+Steam 클라이언트에서 Steam 디지털 CD 키 코드를 활성화하세요. 로그인하고 왼쪽 하단 모서리에서 ""게임 추가...""를 클릭한 다음 ""Steam에서 제품 활성화""를 클릭합니다. Marvel’s Iron Man VR CD 키에 대한 코드를 입력하고 Steam 라이브러리에 보관하면 다운로드할 수 있습니다! <Https://store.steampowered.com/about/>여기를 클릭하면 Steam을 설치하여 Marvel’s Iron Man VR 키를 활성화할 수 있습니다.
+
+## Steam 키는 무엇입니까?
+
+Steam 키는 게임 개발자가 다른 온라인 스토어 및 소매점에서 게임을 판매하는 데 유용한 도구입니다. 고객은 Steam에서 Marvel’s Iron Man VR 라이선스를 받기 위해 Steam 키를 활성화할 수 있습니다.",,,20,weak,Exact title match (+20),general
+2494670,web_result,unknown_date,https://umgamer.com/en-nz/articles/marvels-iron-man-trailer-to-debut-december-3,Marvel’s Iron Man Trailer to Debut December 3,"The video shows Tony Stark suiting up as Iron Man, offering a brief look at his in-game character model. The official post shares the teaser alongside the message “Armor up. Power on. See you tomorrow.” The trailer is scheduled to premiere at 8 a.m. Pacific Time, 11 a.m. in the time zone listed by EA and 4 p.m. in the UK. This will be the first substantial official look at Marvel’s Iron Man since the project was announced in 2022.",,trailer,20,weak,Keywords ['trailer'] (+20),general
+2494670,web_result,unknown_date,https://screenrant.com/marvels-iron-man-trailer-tease-release-date,Marvel’s Iron Man Trailer Teased With Reveal Release Date,"In the trailer, we see Tony Stark suiting up for about five seconds, giving us a full look at one of the suits (potentially the default/main suit) featured in the game. Once that footage ends, it cuts to a title card that reads ""December 3, 2026 - Reveal Trailer.""
+
+Iron Man has a long history in gaming, with perhaps his most iconic run in the Marvel vs. Capcom series. But the character has also seen his fair share of starring roles, including 2020s Iron Man VR.",,"trailer, release date",20,weak,"Keywords ['trailer', 'release date'] (+20)",general
+2494670,web_result,unknown_date,https://respawn.outlookindia.com/amp/story/gaming/gaming-news/marvels-iron-man-reveals-gameplay-characters-and-more,"Marvel’s Iron Man Gameplay, Characters & All You Need to Know","# Highlights
+Released on Dec 3, 2026, at 8 am PT (9:30 pm IST), the trailer showcases aerial combat, armor upgrades, familiar Marvel characters, and more in-game places. EA has also scheduled an extended gameplay presentation, Marvel’s Iron Man Direct, for Jan 20, 2027, on YouTube and Disney+.
+
+## What Does the Trailer Reveal About Gameplay?
+
+The trailer features Iron Man flying above the Chicago River, fighting enemies aboard a S.H.I.E.L.D. Helicarrier, and exploring a mountainous region of Japan. [...] The Chicago setting offers a departure from familiar Marvel locations such as New York and San Francisco.
+
+Combat combines aerial attacks, missiles, lasers, hovering strikes, rapid dodges, and hand-to-hand encounters. Players can also control Stark's flight momentum rather than simply travelling between locations.
+
+### Suit Customization and Marvel Characters
+
+Tony Stark's laboratory features prominently in the footage, revealing an armor customization system. [...] Players can rebuild the suit and install components that influence damage types, reaction times, and other attributes. However, limited panel space means equipment selection will involve managing available slots.
+
+The trailer also features several Marvel characters and potential antagonists:",,"trailer, gameplay, showcase",20,weak,"Keywords ['trailer', 'gameplay', 'showcase'] (+20)",general
+2494670,web_result,unknown_date,https://elotrolado.net/noticias/juegos/marvels-iron-man-vr-demo-descarga,Descargar la demo de Marvel’s Iron Man VR para PlayStation VR,"# Disponible la demo de Marvel’s Iron Man VR para PlayStation VR
+Los jugadores de PlayStation 4 con un dispositivo PlayStation VR ya pueden dirigirse a la PlayStation Store para descargar una demo de Marvel’s Iron Man VR. El juego desarrollado por Camouflaj se pondrá a la venta el 3 de julio y los interesados lo podrán adquirir de forma individual o junto a un nuevo pack, que además de una copia del título en formato físico incluye dos PlayStation Move a cambio de 99,99 euros. Las reservas ya está abiertas. [...] La demo de Marvel’s Iron Man VR incluye la misión tutorial Malibú, una cinemática interactiva del avión Stark protagonizada por Tony, Friday y Pepper Potts, la misión jugable a bordo del avión Stark “De la nada” y dos desafíos opcionales de vuelo y combate avanzado. Además, todos los usuarios que jueguen a la demo desbloquearán la armadura decorativa de lava fundida para el juego completo. [...] “Con esta demo, podrás probar las misiones del juego y aprender a volar por Malibú al tiempo que tomas el mando de la icónica armadura y las habilidades de Iron Man”, dice la descripción oficial de la demo de Marvel’s Iron Man VR. “Una vez que domines el arte de volar, podrás ponerte la armadura en pleno vuelo y derribar a los drones Stark que se interponen entre Pepper y tú”.",,demo,20,weak,Keywords ['demo'] (+20),general
+2494670,web_result,unknown_date,https://thedroidguy.com/marvels-iron-man-release-date-1308160,Marvel’s Iron Man Release Date: Is It Really Coming in 2027?,"# Marvel’s Iron Man Release Date: Is It Really Coming in 2027?
+Short answer: Marvel’s Iron Man is set for a 2027 release window, and no exact day has been announced.
+
+That window came with the game’s debut trailer in December 2026.
+
+A window is a target, not a promise. It can move. [...] 
+
+## Marvel’s Iron Man Release Date at a Glance
+| Question | Answer |
+|---|---|
+| Release date | Not announced |
+| Release window | 2027 |
+| Developer | Motive Studio |
+| Publisher | Electronic Arts (EA) |
+| Price | Not announced |
+| Preorders | Not confirmed | [...] 
+## Summary
+Marvel’s Iron Man is aimed at a 2027 release window, and that is the only timing confirmed.
+
+There is no exact date, price or preorder information we can verify. Treat any specific day you see as a guess until EA or Motive says otherwise.
+
+## Still Can’t Find an Exact Date?
+
+Next step: that most likely means the date has not been announced yet.",,"trailer, release date",20,weak,"Keywords ['trailer', 'release date'] (+20)",general
+2494670,web_result,unknown_date,https://www.techpowerup.com/355454/ea-and-marvel-games-announce-marvels-iron-man-arriving-in-2027,EA and Marvel Games Announce Marvel's Iron Man Arriving in 2027 | TechPowerUp,"Friday, December 4th 2026
+
+# EA and Marvel Games Announce Marvel's Iron Man Arriving in 2027
+
+Today, Electronic Arts Inc. revealed that Marvel's Iron Man - the single-player action-adventure game, developed by the award-winning Motive Studio, in collaboration with Marvel Games - is coming to PlayStation 5, Xbox Series X|S and PC in 2027. [...] Tune in to the Marvel's Iron Man Direct on Wednesday, Jan. 20, to get an in-depth look at the game's ground-breaking four-quadrant combat, high-octane thrill of repulsor-powered flight, range of customization options and much more, streaming on YouTube and Disney+.
+
+Marvel's Iron Man will release in 2027 on PC, PlayStation 5 and Xbox Series X|S.
+
+Source: [...] > Haluk Mentes, General Manager, Marvel Games""Iron Man is central to modern Marvel storytelling, and at Marvel Games we've long aspired to make the definitive Iron Man game: one that spotlights the flawed, human heart of Tony Stark while delivering the full power fantasy of the Armored Avenger. We're thrilled to collaborate with Motive and EA, who have tapped into the arc reactor of Iron Man's legacy to build an all-original adventure we can't wait for players to experience.""",,,20,weak,Exact title match (+20),general
+2494670,web_result,unknown_date,https://www.dualshockers.com/marvel-s-iron-man-announced-for-a-multi-plat-release-full-reveal-tomorrow,"Marvel’s Iron Man Announced for a Multi-Plat Release, Full Reveal Tomorrow","Apparently, that’s finally coming to a close, as Marvel’s Iron Man is officially in development, and planned for release on PlayStation 5, XBOX Series X/S, and PC. When? No idea! All we have right now is a teaser of a trailer. Ask me again tomorrow. [...] 
+
+# It’s an Announcement of an Announcement
+The only bit of information we have to go on right now is a 10-second teaser for the game posted to the game’s official X, formerly Twitter account. Said teaser gives us a few seconds of in-engine footage of who I am assuming is Tony Stark going through one of his elaborate and, admittedly, very well-animated suit-up sequences, culminating with the Arc Reactor on his chest lighting up. [...] The teaser didn’t include a shot of the mask, but the game’s X page does show a still of it. It seems to be a wholly new design rather than based on any specific Iron Man suit, though there’s like, 200 of them, so don’t quote me on that.
+
+> The only bit of information we have to go on right now is a 10-second teaser.
+
+The teaser then concludes with an announcement of an announcement, specifically that the game’s genuine reveal trailer will be dropping tomorrow, December 3.",,"trailer, announcement",20,weak,"Keywords ['trailer', 'announcement'] (+20)",general
+2494670,web_result,unknown_date,https://en.wikipedia.org/wiki/Marvel%27s_Iron_Man,Marvel's Iron Man - Wikipedia,"# Marvel's Iron Man
+EA and Marvel Games jointly announced a partnership to develop multiple titles based on Marvel Comics characters in September 2022, confirming the project as the first game to be produced under the deal. The game entered full development in January 2023 after Motive concluded production on the remake of Dead Space (2023). Updates on the game remained scarce until it was officially unveiled in December 2026 following several leaks.",,,20,weak,Exact title match (+20),general
+2494670,web_result,unknown_date,http://news.17173.com/content/12042026/010830243.shtml,Marvel's Iron Man 游戏定档2027年，首支预告片公布，黑豹、面具夫人等角色现身_游戏新闻_17173.com中国游戏门户站,"Marvel's Iron Man 游戏发布了首支正式预告片，并确认将于 2027 年发售。同时，官方宣布将在 Disney+ 播出名为 Iron Man Direct 的特别直面会。
+
+EA 与 Motive Studio 这款备受期待的 Marvel's Iron Man 游戏最早于 2023 年公布。此后几年一直保持低调，直到 2026 年 8 月流出了早期开发画面。EA 随后确认了泄密内容的真实性，并承诺在不久的将来公布更多信息。
+
+这一时刻终于到来。2026 年 12 月 2 日，EA 发布了游戏首支正式预告片的先导预告，并配上了一段调侃夏天泄密事件的文字：“好了，让我们开始吧。这次是真的。”
+
+Marvel's Iron Man。2027 年推出。
+
+正式预告片于次日发布，让粉丝们一睹 Tony Stark 明年飞向蓝天时的移动机制、战斗系统、故事情节以及几位关键角色。 [...] 此外，预告片还展示了装甲自定义功能的冰山一角。在预告片的这一小段中，钢铁侠战甲的左肩弹出一枚导弹，玩家随后在独立的俯视模式下，通过电路板使用各种机械零件进行改装。从预告片来看，玩家似乎可以自定义每套战甲肩部和前臂的武器。在 Stark 的私人实验室里，一个巨大的立方体中存放着海量的装甲收藏，这暗示了玩家可以解锁并存储多套战甲。
+
+移动机制似乎是 Motive 工作室这款 Marvel's Iron Man 游戏的重要组成部分，这并不难理解，毕竟在 Insomniac 的《蜘蛛侠》系列中，在城市中穿梭是其核心乐趣所在。预告片的大部分内容都致力于展示 Tony Stark 在芝加哥上空飞行，他在建筑群中穿梭，并不时利用战甲强大的喷气引擎进行冲刺加力。
+
+战斗系统涵盖了地面和空中。预告片显示 Stark 在一架巨大的神盾局飞行器上使用多种手段击败敌人，包括近战攻击，以及从空中发射能量脉冲和导弹。在预告片末尾，Stark 双手齐发，从掌心释放出激光束，在旋转扫射中将敌人悉数击溃。 [...] Marvel's Iron Man 中似乎还会有大量漫威角色登场。根据预告片，我们看到了黑豹，此外还有一些难以完全确定的角色身影。这些角色看起来像是黄蜂女、苏联红坦克以及面具夫人，后者既是钢铁侠的情人，也是他的敌人。
+
+关于叙事方面，官方介绍称游戏将带领玩家进入 Tony Stark 职业生涯的早期阶段，讲述一段原创故事，见证他如何从一名“天才创新者转变为我们今天所熟知并喜爱的标志性超级英雄”。
+
+根据 EA 的声明，粉丝们将能够购买 Marvel's Iron Man 的实体版，包装盒内将包含真实的磁碟（实体媒体万岁！），这赶在了 PlayStation 计划于 2028 年最终停止光盘生产之前。此外，游戏将不会包含任何微交易。",,,20,weak,Exact title match (+20),general
+2494670,web_result,unknown_date,http://gamingtrend.com/reviews/marvels-iron-man-the-first-60-years-review,Marvel's Iron Man: The First 60 Years review,"# Marvel's Iron Man: The First 60 Years review
+Overall, Marvel's Iron Man: The First 60 Years is a fantastic summary of the armored Avenger's long history. It provides ample information of both the character's fictional history and the real-world circumstances affecting his story trajectory. Whether a long-time fan who's been following the comics for decades or someone who fell in love with the MCU version, it's a worthwhile addition to any superhero fan's shelf.
+
+Marvel's Iron Man: The First 60 Years is available now from Titan Comics. [...] Review Guidelines 
+
+80
+
+### Marvel's Iron Man: The First 60 Years
+
+#### Great
+
+With a detailed journey through the character's fictional history and breakdowns of the real-world happenings in the writer's room, Marvel's Iron Man: The First 60 Years is an excellent summary of the armored Avenger's time in comic books. It's neatly organized for easy reference, and provides ample information that even die-hard fans may not be familiar with. [...] 
+##### Pros
+* Detailed analysis of the character's history joined neatly by information about real-world decisions
+* Two page spread of various armors is a neat visual
+##### Cons
+* Small font size may be less enjoyable to read
+* Some sections could have benefited from additional information",,,20,weak,Exact title match (+20),general
+2494670,web_result,unknown_date,https://en.wikipedia.org/wiki/Marvel%27s_Iron_Man,Marvel's Iron Man - Wikipedia,"# Marvel's Iron Man
+| Iron Man |  |
+|---|---|
+| Developer | Motive Studio |
+| Publisher | Electronic Arts |
+| Director | Ian Frazier |
+| Producer | JF Poirier |
+| Writers |  |
+| Engine | Unreal Engine 5 |
+| Platforms |  |
+| Release | 2027 |
+| Genre | Action-adventure |
+| Mode | Single-player | [...] 
+Marvel's Iron Man is an upcoming action-adventure game developed by Motive Studio and published by Electronic Arts. Based on the Marvel Comics character Iron Man, it will feature an original narrative inspired by the long-running comic book mythology, while additionally deriving from various adaptations in other media. [...] 
+## Development
+In August 2022, video games journalist Jeff Grubb reported that Electronic Arts had begun development on a single-player, open world video game featuring the character Iron Man, following up on a report from earlier in the year that the publisher had also been in pre-production on a similar title starring Black Panther in collaboration with Marvel Games.",,,20,weak,Exact title match (+20),general
+2494670,web_result,unknown_date,https://en.wikipedia.org/wiki/Marvel%27s_Iron_Man,Marvel's Iron Man - Wikipedia,"# Marvel's Iron Man
+| Iron Man |  |
+|---|---|
+| Developer | Motive Studio |
+| Publisher | Electronic Arts |
+| Director | Ian Frazier |
+| Producer | JF Poirier |
+| Writers |  |
+| Engine | Unreal Engine 5 |
+| Platforms |  |
+| Release | 2027 |
+| Genre | Action-adventure |
+| Mode | Single-player | [...] 
+Marvel's Iron Man is an upcoming action-adventure game developed by Motive Studio and published by Electronic Arts. Based on the Marvel Comics character Iron Man, it will feature an original narrative inspired by the long-running comic book mythology, while additionally deriving from various adaptations in other media. [...] 
+## Development
+development is being led by executive producer Olivier Proulx, who had previously served as game director on Marvel's Guardians of the Galaxy (2021) from Eidos-Montréal.[\[3\]](#cite_note-3) Proulx expressed excitement towards working on the project, describing Marvel's supervision over the project as allowing the developers to ""have a lot of freedom"", while exclaiming that they were encouraged to ""create something fresh"".[\[4\]](#cite_note-4)[\[5\]](#cite_note-5)[\[6\]](#cite_note-6) Also",,,20,weak,Exact title match (+20),general
+2494670,reddit_discussion,unknown_date,https://www.reddit.com/r/todayilearned/comments/cqt5i1/til_iron_man_was_considered_such_a_minor,"TIL Iron Man was considered such a minor character when Marvel Studios began developing the 2008 movie that about 30 writers passed on writing the script, and Marvel produced three animated ""advertorials"" to introduce the character and show audiences that he wasn't simply a robot.","# Top Comments
+- Yeah Iron Man was decidedly B-Tier when I was a kid, his heyday being in the 60s. Marvel did keep trying to make him a thing in the 90s though, he certainly got way more of a push than the other Avengers (apart from maybe The Hulk). It's weird that the success of the MCU hasn't translated into big comic book sales. Someone will have to check the numbers on this for me but even with Marvels attempts to bury them the X-Men never stopped regularly selling more books than the Avengers. I've always [...] 
+- It's untrue to say Iron-Man was a minor character, granted sales couldn't compare to x-men books at the same time but overall total distribution was above 100.000 copies (except 1995 and 1996) but the character was still major in the marvel universe. Comics weren't as trendy then [...] 
+- When I was a kid, I watched Iron Man's movie, I think it's so cool. At that time, I set a goal: to invent the coolest combat armor like Iron Man. Later, I also worked hard in this direction, and I also chose mechanical engineering at the university. I am very proud, I am a mechanical engineer now.",,,10,weak,Reddit (+10),social
+2494670,reddit_discussion,unknown_date,https://www.reddit.com/r/respectthreads/comments/1600oyh/respect_iron_man_model_39_the_new_iron_man_marvel,"the New Iron Man (Marvel, 616) : r/respectthreads","# Respect Iron Man Model 39: the New Iron Man (Marvel, 616)
+## Model 39, the New Iron Man
+During one of Tony Stark’s short lived retirements, he needed a figure to act as Iron Man while he was seen operating in public to dispel any rumors that he was still active as the superhero. James Rhodes stepped into the limelight donning an armor with a radically new design and a number of unique capabilities compared to the old Iron Man armors. As the New Iron Man, Rhodey would fight off a number of the Mandarin’s hired criminals, like Chemistro, Vibro and Firepower.
+* [...] 
+
+## Physicals
+Strength
+*   Punches out Whirlwind, cracking his visor
+*   Breaks through an apartment’s wall
+*   Flies while carrying Tony Stark
+*   Lifts a large boat out of the water
+*   Gets Sasha Hammer’s whips wrapped around his neck, but he swings her to the side
+*   Pushes Firepower underwater, then tears open his armor to let him sink
+*   Tears open Vibro’s mechanical chestplate
+Durability
+*   Rams into a parked van while flying
+*   Takes a lightning bolt to the back from Chemistro’s gun [...] 
+## Capabilities
+Repulsors
+*   Flies above the armored pirate Firepower and blasts him into the ocean
+*   Fires on missiles, destroying them in the air
+*   Incaps Chemistro with a blast to the face
+*   Melts the back of the Titanium Man armor
+Other Weaponry
+*   Fries Firepower’s suit with an EMP blast
+*   Produces an EMP that wipes out the Rescue armor
+*   Blasts Chemistro with a cryogenic weapon, covering him in a pile of ice
+*   Releases exploding pellets while flying to deter Rescue
+Cloaking",,,10,weak,Reddit (+10),social
+2494670,reddit_discussion,unknown_date,https://www.reddit.com/r/marvelstudios/comments/brb8k4/iron_mans_character_growth_over_the_years,Iron Man's character growth over the years : r/marvelstudios,"# Iron Man's character growth over the years
+Looking back to Phase 1, they really concluded Iron Man's character arc there. He went grew from a selfish billionaire to a super hero in Iron Man. Then he faced his own mortality in Iron Man 2 and had to overcome his own fears in life (his father, his father's legacy). Then he finally made the selfless act to save the world in The Avengers when he took the bomb through the wormhole. He was a full-fledged superhero at that point. [...] But there was still Iron Man 3, so they decided to handle the aftermath of Avengers and his PTSD, as well as his old mistakes coming back to haunt him. They wrapped it up by having him realize he didn't need the suit to be a hero.
+
+That could have been the end of Iron Man and Robert Downey Jr.'s time in the role. But the MCU was just getting started and he signed on for more movies. But his arc is complete, right? He's done growing as a character. [...] Now Tony Stark is struggling to keep everything together. He's still a selfless hero, and doesn't want to hurt his friends, but will do what he believes is right in order to protect everyone. The great part is that the MCU didn't go backwards on Tony Stark's growth at all. They didn't make him have PTSD again, or make him selfish and not want to sacrifice himself. He was older and wiser, but still had enough faults to keep him a compelling character.",,,10,weak,Reddit (+10),social
+2494670,reddit_discussion,unknown_date,https://www.reddit.com/r/comicbooks/comments/18biehg/robert_downey_jr_wont_return_as_iron_man_in_the,"Robert Downey Jr. won't return as Iron Man in the Marvel Cinematic Universe, says Kevin Feige: ""We are going to keep that moment and not touch that moment again""","# Top Comments
+- So not as Iron Man, but possible as Tony Stark?
+- I think Marvel made a mistake in not replacing actors outside of Rhodey. Comic artists and writers have changed the way characters look and act for 60+ years and we as readers were never too confused to understand that it's the same character. I can see lots of actors replacing the core Avengers. They've done it with Rhodey and the Hulk. Frankly I'd love to see someone else's take on Iron Man, Thor, or Doctor Strange. [...] 
+avengers.
+- This is the right move. Tony Stark's story was the most consequential of the entire MCU. He got things started. And he was instrumental in undoing what Thanos did in Endgame. He ended up making the ultimate sacrifice. And it was one of the most powerful moments in cinematic history. Leave that moment untouched.",,,10,weak,Reddit (+10),social
+2494670,social_post,unknown_date,https://www.tiktok.com/discover/the-song-that-played-in-iron-man-during-%E2%80%9Cwake-up-daddy%E2%80%99s-home%E2%80%9D,The Song That Played in Iron Man During “wake Up Daddy’s Home” | TikTok,"# The Song That Played in Iron Man During “wake Up Daddy’s Home”
+I hear Iron Man. Marvel has a way of turning music into unforgettable memories, and every scene connected to Tony Stark carries so much emotion. From his confidence and humor to his intelligence and ultimate sacrifice, Tony became one of the most beloved heroes in cinematic history. Robert Downey Jr.‘s performance helped shape the Marvel Cinematic Universe and inspired millions of fans around the world. [...] WAKE UP DADDYS HOME Some people hear Should I Stay or Should I Go and immediately think of Stranger Things. I hear Iron Man. Marvel has a way of turning music into unforgettable memories, and every scene connected to Tony Stark carries so much emotion. From his confidence and humor to his intelligence and ultimate sacrifice, Tony became one of the most beloved heroes in cinematic history. [...] Robert Downey Jr.‘s performance helped shape the Marvel Cinematic Universe and inspired millions of fans around the world. Even years later, certain songs, quotes, and moments instantly bring us back to the Infinity Saga and everything the Avengers fought for. That’s the magic of Marvel—it creates memories that stay with fans forever.",,,5,weak,Social Index (+5),social
+2494670,social_post,unknown_date,https://www.tiktok.com/discover/iron-man-replacing-palladium,Iron Man Replacing Palladium | TikTok,"# Iron Man Replacing Palladium
+## Discover videos related to Iron Man Replacing Palladium on TikTok.
+The palladium in his arc reactor is poisoning him, pushing him to the brink of death. Armed with his father’s hidden blueprints, he builds a particle accelerator in his lab. This desperate, brilliant breakthrough replaces his toxic power core, upgrades his armor, and cements his genius as the ultimate futurist. #marvel #ironman #avengers #doomsday #fyp"" 799 [...] This scene from Iron Man 2 shows Tony Stark creating a new element to save his life. The palladium in his arc reactor is poisoning him, pushing him to the brink of death. Armed with his father’s hidden blueprints, he builds a particle accelerator in his lab. This desperate, brilliant breakthrough replaces his toxic power core, upgrades his armor, and cements his genius as the ultimate futurist. #marvel #ironman #avengers #doomsday #fyp 
+
+Image 16 Filmverse46.1K",,,5,weak,Social Index (+5),social
+2494670,social_post,unknown_date,https://www.tiktok.com/discover/iron-god-feats,Iron God Feats | TikTok,"# Iron God Feats
+## Discover videos related to Iron God Feats on TikTok.
+Image 2 Jh_Ra_215886
+
+Image 3: 132 Likes, 1 Comments. TikTok video from Jason's free time (@jasonsfreetime): ""IRON GOD- Tony Stark built countless armors, but none of them compare to what happened when he absorbed the Power Cosmic. For a brief moment, Iron Man wasn't just a hero—he became a god capable of reshaping reality itself. But with unlimited power came a terrifying question: who decides what's best for humanity? #IronMan #TheIronGod #MarvelComics #TonyStark #marveluniverse"" 132 [...] IRON GOD- Tony Stark built countless armors, but none of them compare to what happened when he absorbed the Power Cosmic. For a brief moment, Iron Man wasn't just a hero—he became a god capable of reshaping reality itself. But with unlimited power came a terrifying question: who decides what's best for humanity? #IronMan #TheIronGod #MarvelComics #TonyStark #marveluniverse 
+
+Image 4 Jason's free time4858",,,5,weak,Social Index (+5),social
+2494670,social_post,unknown_date,https://www.instagram.com/reel/DXLlEKFEaRt?hl=en,"Iron Man on Instagram: ""Iron Man is a superhero from Marvel Comics, first appearing in 1963. His real name is Tony Stark, a …""","After being captured and forced to build weapons, Stark instead creates a high-tech suit of armor to escape. He later refines this suit into the Iron Man armor, giving him abilities like flight, super strength, advanced weapons, and AI-assisted combat.
+
+Iron Man is a founding member of the Avengers and is known for his sharp wit, confidence, and complex personality—balancing heroism with personal flaws. In the Marvel movies, he’s famously portrayed by Robert Downey Jr..",,,5,weak,Social Index (+5),social
+2494670,social_post,unknown_date,https://www.instagram.com/popular/tony-stark-marvel-wiki,tony stark marvel wiki,"# tony stark marvel wiki
+## Posts
+### @comedy_memes_ka_14
+In the Marvel Cinematic Universe, Stark evolves from a self‑centered weapons maker into a selfless Avenger leader who sacrifices everything to save the universe. 🎞️ Title Info 🤖 Tony Stark/Iron Man: Genius billionaire, inventor, and core leader of the Avengers in the Marvel Cinematic Universe. 📅 First MCU appearance: Iron Man (2008). 🎬 Portrayed by: Robert Downey Jr. in the MCU. 👨‍🎓 Background: CEO of Stark Industries, inventor of the Iron Man armor. 🛡️ Superhero alias: Iron Man. [...] 
+### @phantomedits2026
+Iron Man is one of the most iconic superheroes in the Marvel Comics universe. Created by genius billionaire inventor Tony Stark, Iron Man is the perfect blend of intelligence, innovation, and courage. After a life-changing incident, Stark builds a powerful high-tech suit of armor that not only saves his life but transforms him into a hero dedicated to protecting the world. [...] With advanced weapons, flight capabilities, and an ever-evolving design, Iron Man’s suits represent the peak of human engineering. But beyond the armor, it's Tony Stark’s wit, determination, and willingness to sacrifice that truly define him. As a founding member of the Avengers, Iron Man plays a crucial role in defending Earth from its greatest threats.",,,5,weak,Social Index (+5),social
+2494670,social_post,unknown_date,https://www.instagram.com/popular/iron-man-character-marvel,Iron Man Character Marvel,"# Iron Man Character Marvel
+Created by Stan Lee, Larry Lieber, Don Heck, and Jack Kirby, Iron Man emerged during the Cold War era, when anxieties about weapons development and industrial power were deeply embedded in public consciousness. The character’s alter ego, Tony Stark, is a billionaire engineer and weapons manufacturer who survives captivity by building a mechanized suit of armor powered by advanced technology. [...] From the outset, Iron Man embodied a duality—representing both the dangers of militarization and the potential for innovation to serve a greater good.
+
+In the 21st century, Iron Man became a central figure in global pop culture through the Marvel Cinematic Universe, beginning with the 2008 film Iron Man starring Robert Downey Jr.. This portrayal redefined the character as a symbol of charisma, accountability, and technological ambition, while anchoring a broader interconnected film narrative. [...] In the 21st century, Iron Man became a central figure in global pop culture through the Marvel Cinematic Universe, beginning with the 2008 film Iron Man starring Robert Downey Jr.. This portrayal redefined the character as a symbol of charisma, accountability, and technological ambition, while anchoring a broader interconnected film narrative. Across comics and film, Iron Man’s story consistently explores themes of redemption, responsibility, and the ethical limits of innovation.",,,5,weak,Social Index (+5),social
+2494670,social_post,unknown_date,https://www.instagram.com/popular/wikipedia-iron-man-2,Wikipedia Iron Man 2,"# Wikipedia Iron Man 2
+1,940
+
+Tony Stark is a fictional genius inventor, billionaire, and superhero best known as Iron Man in the Marvel universe. Armed with unmatched engineering skills and sharp wit, he builds advanced suits of armor that give him superhuman strength, flight, and high-tech weaponry. What sets him apart isn’t just the technology — it’s his personality: confident, sarcastic, and constantly pushing the limits of what’s possible. [...] 3,691
+
+Tony Stark isn’t just a billionaire genius — he’s the mind behind the legendary Iron Man. In the Marvel universe, Stark stands out as a visionary inventor who turns pure intelligence and engineering brilliance into powerful armored suits capable of flight, superhuman strength, and cutting-edge weaponry. But what truly makes Tony Stark iconic isn’t only the technology he builds — it’s the man inside the suit. [...] Tony Stark, the mastermind behind Iron Man, is a brilliant inventor, billionaire, and superhero in the Marvel universe. With his exceptional engineering skills and sharp wit, he creates cutting-edge suits of armor that grant him superhuman strength, flight, and advanced weaponry. What makes him truly unique, however, is his charismatic personality: confident, sarcastic, and always pushing the boundaries of what's possible.",,,5,weak,Social Index (+5),social
+2494670,social_post,unknown_date,https://x.com/mediamanint/status/2127306599970820346,"Media Man Int on X: ""Entertainment/Pop Culture Marvel Entertainment Media Man Watercooler Iron-Man Past, Present And Futu…""","In May 2008, Iron Man hit cinemas. The result? Reportedly $585 million worldwide. The hero three studios couldn’t bring to the screen had just become a blockbuster. Just over a year later, Walt Disney reportedly agreed to buy Marvel for $4 billion. The company that once faced bankruptcy was now worth billions. By July 2024, Marvel’s cinematic universe had reportedly generated over $30 billion at the global box office.
+
+Here’s what makes this true tale worth telling. [...] Marvel bet on itself. The rest was a $30 billion history.
+
+News
+
+Profile
+
+Iron-Man
+
+Iron Man is a superhero appearing in American comic books published by Marvel Comics. Co-created by writer and editor Stan Lee, developed by scripter Larry Lieber, and designed by artists Don Heck and Jack Kirby, the character first appeared in Tales of Suspense #39 in 1962 (cover dated March 1963) and received his own title with Iron Man #1 in 1968. [...] Shortly after his creation, Iron Man became a founding member of the superhero team the Avengers, alongside Thor, Ant-Man, the Wasp, and the Hulk.
+
+Best Quotes Of The Day
+
+""The truth is... I am Iron Man."" — Iron Man (2008)
+
+""Genius, billionaire, playboy, philanthropist."" — The Avengers (2012)
+
+""If you're nothing without the suit, then you shouldn't have it."" — Spider-Man: Homecoming (2017)
+
+""I love you 3,000."" — Avengers: Endgame (2019)
+
+""And I... am Iron Man."" — Avengers: Endgame (2019)",,,5,weak,Social Index (+5),social
+2494670,social_post,unknown_date,https://www.marvel.com/articles/games/marvels-iron-man-reveal-trailer-announcement-2027,‘Marvel’s Iron Man’ Gets Ready for Take Off in 2027 | Marvel,"Get ready for take off. Marvel’s Iron Man, a single-player action-adventure game from Electronic Arts Inc., is coming to PlayStation®5, XBOX Series and PC in 2027. Developed by the award-winning Motive Studio in collaboration with Marvel Games, the game puts players in Tony Stark’s armored boots. [...] In Marvel’s Iron Man, harness the power of the armored Super Hero in an all-new original story as he soars across the city of Chicago and beyond, unleashing high-tech weaponry against his enemies and using Tony Stark’s creative genius to forge a huge arsenal of highly customized armor. [...] Igniting a new era, Marvel’s Iron Man draws on more than 60 years of Iron Man comics and lore. Players will dive into an early career and original Iron Man story where Tony Stark transforms from a brilliant innovator into the iconic Super Hero. From taking to the skies to engineering in the Lab, fans will forge, fly, and fight like Tony Stark, becoming the star of their own Iron Man adventure:",,,5,weak,Social Index (+5),social
+2494670,web_result,unknown_date,https://www.marvel.com/articles/comics/iron-man-1-preview-launches-the-arms-race-for-the-next-tony-stark,'Iron Man' #1 Preview Launches the Arms Race for the Next Tony Stark | Marvel,"# 'Iron Man' #1 Preview Launches the Arms Race for the Next Tony Stark
+Announced last month at NYCC's Next Big Thing Panel, IRON MAN (2026) by Joshua Williamson and Carmen Carnero is an arms race to shape the legacy of Tony Stark. The new ongoing series will see the return of familiar faces, as well as the rise of a new arch-nemesis. [...] The lettered preview for IRON MAN #1 opens with a man building a suit of armor in a cave with nothing but his wits and a box of scraps. As he makes his blazing escape, he confronts his captors with the arc reactor-powered weapon he assembled. But this is not the story you know, and this man is no Tony Stark — much to Madame Masque’s chagrin. Meanwhile, the actual Tony Stark tinkers away, not yet aware of A.I.M.’s search for his intellectual successor. [...] In addition to the preview pages below, the all-new Foreshadow Variant Cover by Annie Wu teases Melinda May’s return wearing an armor worthy of calling in the cavalry!
+
+IRON MAN #1 Foreshadow Variant Cover by Annie Wu
+
+IRON MAN #1 Foreshadow Variant Cover by Annie Wu
+
+Check out the preview for IRON MAN #1 below, as well as the main cover and variant cover for the second issue by Ryan Stegman. IRON MAN #1 lands on shelves January 28!",,,0,weak,,general
+2494670,web_result,unknown_date,https://www.youtube.com/watch?v=-J5fK03N_vs,Iron Man (2008) Review: Downey Jr. Shines in Marvel's Game-Changer,"# Iron Man (2008) Review: Downey Jr. Shines in Marvel's Game-Changer
+## Mindset Reviews
+### Transcript:
+Gwyneth Paltro shines as Pepper Potts, Stark's loyal assistant, adding a layer of sass and charm to the film. Jeff Bridges as the manipulative Obadia Stain provides a formidable antagonist, although some critics feel the villain could have been more developed. Iron Man is a visual spectacle with top-notch special effects that bring the Iron Man suit to life. The action sequences are well executed, particularly Stark's initial flight as Iron Man, which is both exhilarating and visually stunning. [...] However, some reviewers have noted that the film's pacing could have been tighter, with certain scenes feeling repetitive or overly long. Despite these minor criticisms, Iron Man stands out as a character-driven film. The script is tight and the dialogue is sharp, allowing the characters to shine. The chemistry between Downey Jr. and Paltro is particularly noteworthy with their improvised exchanges adding authenticity to their relationship. [...] It successfully balances humor, action, and character development, setting a high standard for future superhero films. The movie's impact on the genre is undeniable, paving the way for a new era of interconnected superhero stories. In summary, Iron Man is a remarkable start to the Marvel Cinematic Universe. It combines a compelling origin story with strong performances and impressive visuals, making it a mustwatch for both comic book enthusiasts and casual movie goers alike.",,,0,weak,,general
+2494670,web_result,unknown_date,https://www.imdb.com/title/tt0371746/reviews,Iron Man (2008) - User reviews - IMDb,"# User reviews
+## Iron Man
+### Still one of the best MCU-movies
+9/10
+
+### A Marvel superhero film done with class
+
+When it comes to ranking the Marvel superhero(live action) films, Iron Man is for me up there with the better ones. It looks fabulous, the whole film is very slickly made with top-notch special effects(which look like time and effort was really put into it), awesome-looking futuristic gadgets and Iron Man's suit will be a guaranteed delight to anybody who is familiar or loves anything to do with the superhero. [...] There is a pulsating soundtrack that adds much to the tension of the first half of the story and the enormously fun action sequences, which are exciting and tense with expertly choreography. The script crackles with smart humour that doesn't go overload, all of which is laugh-out-loud funny, yet the hostage plotting that takes up the first part of the film is intelligently written and somehow avoids being over-serious or over-familiar. [...] The story has enough to allow you to emotionally connect with Iron Man(who I've always considered one of Marvel's most interesting and multi-faceted characters) and has a clever mix of the comic's 1960s origins and the effects of contemporary war, which will provide plenty of nostalgia while also feeling relevant. Jon Favreau does a great job directing, he never loses control of the story and he doesn't do anything too fussy.",,,0,weak,,general
+2494670,web_result,unknown_date,https://www.useapotion.com/2020/07/marvels-iron-man-vr-review,Marvel’s Iron Man VR | REVIEW - Use a Potion!,"# Marvel’s Iron Man VR / REVIEW
+8.8/10
+
+Summary
+
+Marvel’s Iron Man VR delivers an excellent action-packed experience that really allows players to see how fricking brilliant it’d be to be Tony Stark. Besides the fact that the Iron Man suit itself is intuitively designed to feel satisfying to use whether you’re simply flying around or blasting away at enemies with its vast arsenal, the game also just so happens to offer an engaging storyline and genuinely enjoyable missions to complete too.",,,0,weak,,general
+2494670,web_result,unknown_date,https://www.ign.com/articles/iron-man-review-2,Iron Man Review - IGN,"# Iron Man Review
+## Downey Jr. makes a suitable Stark in this solid comic book adaptation.
+What that means is that Iron Man is more satisfying as a conventional drama and action film, albeit with little or none of the visual style that defined Lee's singular if somewhat inaccessible interpretation, much less the rest of comicdom's myriad auteur-driven film series. [...] This, presumably, is exactly what Marvel wants from their forthcoming adaptations no-frills, action-packed, straightforward depictions of their heroes which means that the faithful will likely be satisfied, but outsiders might find it... well, a little ""comic book-y."" (For the record, I actually liked Hulk, but recognize that Lee's flourishes were not for everyone.) [...] That said, it's this balance between real world stakes and superhero surrealism that makes Favreau's film such a success and which will likely translate to monster box office receipts. Folks who enjoy the heightened melodrama of comic book dialogue will thrill at Stark's supercharged conversations with Stane, and moviegoers who want to believe in the people that say them will watch in rapt attention as Downey and Bridges offer master-class exchanges.",,,0,weak,,general
+2494670,web_result,unknown_date,https://en.wikipedia.org/wiki/Iron_Man,Iron Man - Wikipedia,"# Iron Man
+Comics character
+| Tony Stark Iron Man |
+| --- |
+| Image 6: Iron Man flies as external pieces of armor fly off of him Iron Man as seen on the variant cover of _Tony Stark: Iron Man_ #2 (July 2018). Art by Mark Brooks. |
+| Publication information |
+| Publisher | Marvel Comics |
+| First appearance | _Tales of Suspense_ #39 (December 1962) |
+| Created by | Stan Lee (editor/concept)  Larry Lieber (writer)  Don Heck (artist/design)  Jack Kirby (design)  Steve Ditko()() |
+| In-story information | [...] 
+## Publication history
+### 2000s
+When the Ultimate Marvel imprint was created with reimagined versions of Marvel's characters, an alternate Iron Man appeared in 2002 with the Ultimates, the imprint's adaptation of the Avengers. Marvel released a five-issue limited series, _Ultimate Iron Man_, featuring this character in 2005. [...] 
+### 2010s and 2020s
+A simultaneous Iron Man series, _International Iron Man_, ran for seven issues in 2016 under Marvel's _All-New, All-Different Marvel_ branding, also by Bendis. This series was meant to ensure Iron Man's status as a major character as _All-New, All-Different_ developed. A second _Civil War_ event in 2016 portrayed Iron Man as an advocate of free will against Captain Marvel's determinism.",,,0,weak,,general
+2494670,web_result,unknown_date,https://www.marvel.com/articles/games/marvels-iron-man-reveal-trailer-announcement-2027,‘Marvel’s Iron Man’ Gets Ready for Take Off in 2027 | Marvel,"Get ready for take off. Marvel’s Iron Man, a single-player action-adventure game from Electronic Arts Inc., is coming to PlayStation®5, XBOX Series and PC in 2027. Developed by the award-winning Motive Studio in collaboration with Marvel Games, the game puts players in Tony Stark’s armored boots.",,,0,weak,,general

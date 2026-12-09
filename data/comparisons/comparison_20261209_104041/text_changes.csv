@@ -1,0 +1,4 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+2420570,Portal BAGLEY,Portal BAGLEY,871,874,-3,3,down,none,Unpriced (Coming Soon),Free,True,To be announced,To be announced,False
+2889030,MUDANG: Two Hearts,MUDANG: Two Hearts,348,350,-2,2,down,none,Unpriced (Coming Soon),Unpriced (Coming Soon),False,2026,To be announced,True
+1747470,Road Diner Simulator,Road Diner Simulator,395,395,0,0,stable,none,Free,Free,False,"Jan 27, 2027","Feb 4, 2027",True

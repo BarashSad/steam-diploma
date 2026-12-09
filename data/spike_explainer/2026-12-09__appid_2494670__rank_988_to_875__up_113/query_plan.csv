@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+2494670,Marvel's Iron Man,"""Marvel's Iron Man"" Steam",general,1,tavily,True,,5
+2494670,Marvel's Iron Man,"""Marvel's Iron Man"" trailer",general,1,tavily,True,,5
+2494670,Marvel's Iron Man,"""Marvel's Iron Man"" gameplay",general,1,tavily,True,,5
+2494670,Marvel's Iron Man,"""Marvel's Iron Man"" demo",general,1,tavily,True,,5
+2494670,Marvel's Iron Man,"""Marvel's Iron Man"" release date",general,1,tavily,True,,5
+2494670,Marvel's Iron Man,"""Marvel's Iron Man"" announcement",general,1,tavily,True,,5
+2494670,Marvel's Iron Man,"""Marvel's Iron Man"" preview",general,1,tavily,True,,5
+2494670,Marvel's Iron Man,"""Marvel's Iron Man"" review",general,1,tavily,True,,5
+2494670,Marvel's Iron Man,"""Marvel's Iron Man"" publisher",general,1,tavily,True,,5
+2494670,Marvel's Iron Man,"""Marvel's Iron Man"" developer",general,1,tavily,True,,5
+2494670,Marvel's Iron Man,"site:pcgamer.com ""Marvel's Iron Man""",press,2,tavily,False,General budget exhausted,0
+2494670,Marvel's Iron Man,"site:rockpapershotgun.com ""Marvel's Iron Man""",press,2,tavily,False,General budget exhausted,0
+2494670,Marvel's Iron Man,"site:ign.com ""Marvel's Iron Man""",press,2,tavily,False,General budget exhausted,0
+2494670,Marvel's Iron Man,"site:gamespot.com ""Marvel's Iron Man""",press,2,tavily,False,General budget exhausted,0
+2494670,Marvel's Iron Man,"site:game8.co ""Marvel's Iron Man""",press,2,tavily,False,General budget exhausted,0
+2494670,Marvel's Iron Man,"site:reddit.com ""Marvel's Iron Man""",social,3,tavily,True,,5
+2494670,Marvel's Iron Man,"site:tiktok.com ""Marvel's Iron Man""",social,4,tavily,True,,5
+2494670,Marvel's Iron Man,"site:instagram.com ""Marvel's Iron Man""",social,4,tavily,True,,5
+2494670,Marvel's Iron Man,"site:x.com ""Marvel's Iron Man""",social,4,tavily,True,,5
+2494670,Marvel's Iron Man,"site: ""Marvel's Iron Man""",social,4,tavily,True,,5

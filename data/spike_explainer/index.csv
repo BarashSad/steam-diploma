@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-08T23:31:20.309270+00:00,5496250,D1AL+ogue : Hardwire,data/spike_explainer/2026-12-08__appid_5496250__rank_1015_to_882__up_133,133,70,data/spike_explainer/2026-12-08__appid_5496250__rank_1015_to_882__up_133/llm_summary_input.md
+2026-12-09T10:49:11.023437+00:00,2494670,Marvel's Iron Man,data/spike_explainer/2026-12-09__appid_2494670__rank_988_to_875__up_113,113,70,data/spike_explainer/2026-12-09__appid_2494670__rank_988_to_875__up_113/llm_summary_input.md
