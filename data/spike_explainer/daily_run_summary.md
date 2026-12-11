@@ -1,4 +1,4 @@
 # Daily Spike Run
-Analyzed: Marvel's Iron Man
+Analyzed: NAUTUS
 Tavily Budget Used: 15
 Errors: 0

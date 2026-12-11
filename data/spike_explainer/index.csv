@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-10T02:50:45.518677+00:00,2494670,Marvel's Iron Man,data/spike_explainer/2026-12-10__appid_2494670__rank_875_to_754__up_121,121,70,data/spike_explainer/2026-12-10__appid_2494670__rank_875_to_754__up_121/llm_summary_input.md
+2026-12-11T05:46:34.962119+00:00,2917940,NAUTUS,data/spike_explainer/2026-12-11__appid_2917940__rank_1074_to_736__up_338,338,75,data/spike_explainer/2026-12-11__appid_2917940__rank_1074_to_736__up_338/llm_summary_input.md

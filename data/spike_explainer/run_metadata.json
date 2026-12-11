@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-10T02:51:02.345820+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261210_024247/rank_changes.csv",
-    "selected_appid": "2494670",
-    "selected_game_title": "Marvel's Iron Man",
+    "started_at": "2026-12-11T05:46:48.660927+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261211_053653/rank_changes.csv",
+    "selected_appid": "2917940",
+    "selected_game_title": "NAUTUS",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-07",
-    "new_snapshot_date": "2026-12-10",
+    "old_snapshot_date": "2026-12-08",
+    "new_snapshot_date": "2026-12-11",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-10T02:51:02.345835+00:00",
+    "finished_at": "2026-12-11T05:46:48.660946+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
