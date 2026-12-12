@@ -1,0 +1,6 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+4029400,BioShock,BioShock,250,69,181,181,up,upward_spike,Unpriced (Coming Soon),Free,True,To be announced,2028,True
+2581850,HUMANKIND™ 2,HUMANKIND™ 2,430,403,27,27,up,upward_spike,Free,Free,False,2027,"Mar 16, 2027",True
+3548810,Ritual Tides,Ritual Tides,660,671,-11,11,down,none,Unpriced (Coming Soon),Free,True,2026,2027,True
+2796220,Apogea,Apogea,496,505,-9,9,down,none,Free,Unpriced (Coming Soon),True,To be announced,To be announced,False
+3793190,American Truck Simulator - Road Trip: RAM & Dodge,American Truck Simulator - Road Trip: RAM & Dodge,312,318,-6,6,down,none,Unpriced (Coming Soon),Unpriced (Coming Soon),False,To be announced,"Dec 15, 2026",True

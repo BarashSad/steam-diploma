@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-11T05:46:48.660927+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261211_053653/rank_changes.csv",
-    "selected_appid": "2917940",
-    "selected_game_title": "NAUTUS",
+    "started_at": "2026-12-12T05:42:58.920543+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261212_053439/rank_changes.csv",
+    "selected_appid": "2574710",
+    "selected_game_title": "Tales of the Abyss Reprise",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-08",
-    "new_snapshot_date": "2026-12-11",
+    "old_snapshot_date": "2026-12-09",
+    "new_snapshot_date": "2026-12-12",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-11T05:46:48.660946+00:00",
+    "finished_at": "2026-12-12T05:42:58.920564+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }

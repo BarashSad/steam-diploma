@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-11T05:46:34.962119+00:00,2917940,NAUTUS,data/spike_explainer/2026-12-11__appid_2917940__rank_1074_to_736__up_338,338,75,data/spike_explainer/2026-12-11__appid_2917940__rank_1074_to_736__up_338/llm_summary_input.md
+2026-12-12T05:42:45.014340+00:00,2574710,Tales of the Abyss Reprise,data/spike_explainer/2026-12-12__appid_2574710__rank_983_to_393__up_590,590,90,data/spike_explainer/2026-12-12__appid_2574710__rank_983_to_393__up_590/llm_summary_input.md

@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+2574710,Tales of the Abyss Reprise,"""Tales of the Abyss Reprise"" Steam",general,1,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"""Tales of the Abyss Reprise"" trailer",general,1,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"""Tales of the Abyss Reprise"" gameplay",general,1,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"""Tales of the Abyss Reprise"" demo",general,1,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"""Tales of the Abyss Reprise"" release date",general,1,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"""Tales of the Abyss Reprise"" announcement",general,1,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"""Tales of the Abyss Reprise"" preview",general,1,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"""Tales of the Abyss Reprise"" review",general,1,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"""Tales of the Abyss Reprise"" publisher",general,1,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"""Tales of the Abyss Reprise"" developer",general,1,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"site:pcgamer.com ""Tales of the Abyss Reprise""",press,2,tavily,False,General budget exhausted,0
+2574710,Tales of the Abyss Reprise,"site:rockpapershotgun.com ""Tales of the Abyss Reprise""",press,2,tavily,False,General budget exhausted,0
+2574710,Tales of the Abyss Reprise,"site:ign.com ""Tales of the Abyss Reprise""",press,2,tavily,False,General budget exhausted,0
+2574710,Tales of the Abyss Reprise,"site:gamespot.com ""Tales of the Abyss Reprise""",press,2,tavily,False,General budget exhausted,0
+2574710,Tales of the Abyss Reprise,"site:game8.co ""Tales of the Abyss Reprise""",press,2,tavily,False,General budget exhausted,0
+2574710,Tales of the Abyss Reprise,"site:reddit.com ""Tales of the Abyss Reprise""",social,3,tavily,True,,0
+2574710,Tales of the Abyss Reprise,"site:tiktok.com ""Tales of the Abyss Reprise""",social,4,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"site:instagram.com ""Tales of the Abyss Reprise""",social,4,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"site:x.com ""Tales of the Abyss Reprise""",social,4,tavily,True,,5
+2574710,Tales of the Abyss Reprise,"site: ""Tales of the Abyss Reprise""",social,4,tavily,True,,5
