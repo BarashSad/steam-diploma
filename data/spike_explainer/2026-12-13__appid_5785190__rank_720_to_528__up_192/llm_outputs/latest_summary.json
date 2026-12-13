@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-13T04:17:11.615798+00:00",
+    "timestamp": "20261213_041711",
+    "input_file": "data/spike_explainer/2026-12-13__appid_5785190__rank_720_to_528__up_192/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-13__appid_5785190__rank_720_to_528__up_192/llm_outputs/gemini_20261213_041711.md",
+    "game_title": "Ace Attorney: Next Chapter",
+    "appid": "5785190",
+    "duration_sec": 4.06,
+    "response_length": 3355,
+    "error": null
+}

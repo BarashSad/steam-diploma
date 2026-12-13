@@ -1,4 +1,4 @@
 # Daily Spike Run
-Analyzed: Tales of the Abyss Reprise
+Analyzed: Ace Attorney: Next Chapter
 Tavily Budget Used: 15
 Errors: 0

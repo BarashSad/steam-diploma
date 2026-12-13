@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-12T05:42:45.014340+00:00,2574710,Tales of the Abyss Reprise,data/spike_explainer/2026-12-12__appid_2574710__rank_983_to_393__up_590,590,90,data/spike_explainer/2026-12-12__appid_2574710__rank_983_to_393__up_590/llm_summary_input.md
+2026-12-13T04:16:50.534707+00:00,5785190,Ace Attorney: Next Chapter,data/spike_explainer/2026-12-13__appid_5785190__rank_720_to_528__up_192,192,85,data/spike_explainer/2026-12-13__appid_5785190__rank_720_to_528__up_192/llm_summary_input.md

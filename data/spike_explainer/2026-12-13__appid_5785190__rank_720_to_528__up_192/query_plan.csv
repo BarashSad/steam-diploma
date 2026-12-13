@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5785190,Ace Attorney: Next Chapter,"""Ace Attorney: Next Chapter"" Steam",general,1,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"""Ace Attorney: Next Chapter"" trailer",general,1,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"""Ace Attorney: Next Chapter"" gameplay",general,1,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"""Ace Attorney: Next Chapter"" demo",general,1,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"""Ace Attorney: Next Chapter"" release date",general,1,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"""Ace Attorney: Next Chapter"" announcement",general,1,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"""Ace Attorney: Next Chapter"" preview",general,1,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"""Ace Attorney: Next Chapter"" review",general,1,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"""Ace Attorney: Next Chapter"" publisher",general,1,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"""Ace Attorney: Next Chapter"" developer",general,1,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"site:pcgamer.com ""Ace Attorney: Next Chapter""",press,2,tavily,False,General budget exhausted,0
+5785190,Ace Attorney: Next Chapter,"site:rockpapershotgun.com ""Ace Attorney: Next Chapter""",press,2,tavily,False,General budget exhausted,0
+5785190,Ace Attorney: Next Chapter,"site:ign.com ""Ace Attorney: Next Chapter""",press,2,tavily,False,General budget exhausted,0
+5785190,Ace Attorney: Next Chapter,"site:gamespot.com ""Ace Attorney: Next Chapter""",press,2,tavily,False,General budget exhausted,0
+5785190,Ace Attorney: Next Chapter,"site:game8.co ""Ace Attorney: Next Chapter""",press,2,tavily,False,General budget exhausted,0
+5785190,Ace Attorney: Next Chapter,"site:reddit.com ""Ace Attorney: Next Chapter""",social,3,tavily,True,,0
+5785190,Ace Attorney: Next Chapter,"site:tiktok.com ""Ace Attorney: Next Chapter""",social,4,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"site:instagram.com ""Ace Attorney: Next Chapter""",social,4,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"site:x.com ""Ace Attorney: Next Chapter""",social,4,tavily,True,,5
+5785190,Ace Attorney: Next Chapter,"site: ""Ace Attorney: Next Chapter""",social,4,tavily,True,,5
