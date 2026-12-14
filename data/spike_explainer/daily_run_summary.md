@@ -1,4 +1,4 @@
 # Daily Spike Run
-Analyzed: Ace Attorney: Next Chapter
+Analyzed: Galaxy Unwritten
 Tavily Budget Used: 15
 Errors: 0
