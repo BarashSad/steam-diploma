@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-14T03:43:11.713029+00:00,5489350,Galaxy Unwritten,data/spike_explainer/2026-12-14__appid_5489350__rank_950_to_792__up_158,158,70,data/spike_explainer/2026-12-14__appid_5489350__rank_950_to_792__up_158/llm_summary_input.md
+2026-12-15T10:01:22.914942+00:00,5489350,Galaxy Unwritten,data/spike_explainer/2026-12-15__appid_5489350__rank_792_to_677__up_115,115,70,data/spike_explainer/2026-12-15__appid_5489350__rank_792_to_677__up_115/llm_summary_input.md

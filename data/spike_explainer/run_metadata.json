@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-14T03:43:28.105018+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261214_033349/rank_changes.csv",
+    "started_at": "2026-12-15T10:01:37.640558+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261215_095152/rank_changes.csv",
     "selected_appid": "5489350",
     "selected_game_title": "Galaxy Unwritten",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-11",
-    "new_snapshot_date": "2026-12-14",
+    "old_snapshot_date": "2026-12-12",
+    "new_snapshot_date": "2026-12-15",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-14T03:43:28.105029+00:00",
+    "finished_at": "2026-12-15T10:01:37.640570+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
