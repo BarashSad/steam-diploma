@@ -1,0 +1,5 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+5489350,Galaxy Unwritten,Galaxy Unwritten,610,567,43,43,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Dec 18, 2026","Dec 18, 2026",False
+5496250,D1AL+ogue : Hardwire,D1AL+ogue : Hardwire,634,597,37,37,up,upward_spike,Free,Free,False,2027,2027,False
+5639770,PESTBOUND,PESTBOUND,915,879,36,36,up,upward_spike,Free,Free,False,Q2 2027,Q2 2027,False
+3399660,Ant Mill Inc,Ant Mill Inc,673,647,26,26,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,"Dec 18, 2026","Dec 18, 2026",False

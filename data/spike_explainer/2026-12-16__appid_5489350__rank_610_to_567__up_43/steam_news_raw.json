@@ -1,0 +1,99 @@
+{
+    "appnews": {
+        "appid": 5489350,
+        "newsitems": [
+            {
+                "gid": "1852363463723606",
+                "title": "Developer Diary #06 \u2014 From Prisoner to Captain",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723606",
+                "is_external_url": true,
+                "author": "GameGrindZone",
+                "contents": "We have 7 million credits. Felix Nakamura wants 5,793,000 of them to join our crew. A little later, we get a second offer. We\u2019ve just captured a Rhakhar corvette, and one of the crew who defended it wants to switch sides. His name is Rukhtar Kragmor. We\u2019re looking for someone to fly his old ship. What makes a Hero captain worth hiring? Open Lior Castellano\u2019s crew record at the start of the video and you\u2019ll see two numbers that don\u2019t usually go together. She\u2019s level 1 and already has 100 Piloting. Every Hero captain starts with that much flying skill. What sets them apart is their personal skill tree. The bonuses apply to the ship they command, so the first thing we want to know is where they\u2019ll be flying. Combat captains are more likely to learn skills like Shield Tuning, which gives their ship more shield capacity. Utility captains are more likely to pick up Prospecting for faster mining or Stowage for extra cargo space. On a mining run, those skills decide how quickly you fill the hold and how much ore you bring home. A call worth 5,793,000 credits You can find Hero captains for hire at stations. Sometimes they find you first. At 1:24, Felix calls us over the radio, and we get to look through his record before we spend a single credit. Captains range from Common to Legendary. Rarer Heroes get stronger bonuses and are more likely to start with extra skills. Felix is a Legendary Utility captain, and his skill tree shows why it pays to look past the job title. He can mine 10% faster. He also brings 9.1% more shield capacity and 10.5% faster shield recharge. We\u2019d happily put him in charge of a mining ship. That would leave us just 1,207,000 credits to buy one. The prisoner who knows the ship Many of you asked if you could recruit Rhakhar crew. Now you can. After you capture a Rhakhar ship, one of its crew may ask to join you. If you\u2019re lucky, you might even meet a Hero this way. Watch what happens at 2:40, just after our boarding party takes the Drazhak. Rukhtar makes his offer. The Rhakhar are particularly good at boarding, so we already have a place for him on the team that\u2019ll take our next ship. Instead, we give him the captain\u2019s chair on the one we just took. Would you trust Rukhtar with his old ship? Or would you want him on your side of the airlock next time? Tell us in the comments.",
+                "feedlabel": "Community Announcements",
+                "date": 1797409431,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5489350
+            },
+            {
+                "gid": "1852363463722521",
+                "title": "Developer Diary #05 \u2014 From Recruit to Admiral",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463722521",
+                "is_external_url": true,
+                "author": "GameGrindZone",
+                "contents": "At the start of this diary, we\u2019re looking for a single fighter we\u2019re allowed to fly. By the end, we\u2019re deciding which sectors our entire faction should defend. Somewhere in between, one of our fighters is down to half its hull. We want that pilot to get home. Who\u2019s going to cover the retreat? Finding a fighter as a Recruit Choose the Enlisted start and you\u2019ll join a faction as a Recruit. You don\u2019t own a ship yet, but open the map and you can already see every ship in the fleet. If a pilot crosses into a sector you\u2019ve never visited, it shows up on your map too. Pick a sector and click Find Ships. At first, you\u2019re cleared to fly ultralight and light fighters. If your faction is still building up its fleet and things are quiet, taking a mission is a good way to earn your first promotion. Accept the job and the game finds you a ship you can fly. Getting a damaged fighter home Once you\u2019re giving orders to a group of ships, you can open Tactical mode and give each pilot a job. Here\u2019s how we handle that damaged fighter in the video. We set the fighter to retreat automatically when its hull drops to 50%. We give a second ship the Cover retreating ships order. When the fighter pulls out, someone\u2019s looking after it. Each ship can also carry a primary and a secondary order. When it finishes the first, it moves on to the second. You can set target priorities, change the angle of approach or tell a pilot how far to stay from a particular ship. Tactical mode is available whichever start you choose. For a quick order, you can still use the regular map. What changes when you make Admiral? A new Admiral tab appears next to Command. Zoom out to the galaxy map and you can send fleets to attack an enemy sector or reinforce one of your own. Watch the map as we give the order and you\u2019ll see the fleets start moving. You also have a seat at the negotiating table. You can declare war, offer peace or propose an alliance. For those last two, the other faction gets a say. And if you want to fly again, select a fleet and click it once more. You\u2019re at the helm of its flagship. When the next battle starts, where will we find you? On the bridge of your flagship or back in the cockpit of that first fighter? Tell us in the comments.",
+                "feedlabel": "Community Announcements",
+                "date": 1797379800,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5489350
+            },
+            {
+                "gid": "1851729137131324",
+                "title": "Developer Diary #04 \u2014 Choose Your Path",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131324",
+                "is_external_url": true,
+                "author": "GameGrindZone",
+                "contents": "You\u2019ve collected the bounty. A pirate fighter is drifting in pieces off the nose of your Wayfarer, and there\u2019s plenty of room in the hold. Do you head back to the outpost or put on your spacesuit? In our fourth developer diary, we go for the spacewalk. What\u2019s left after the fight? The Wayfarer you get with the Freelancer start has a big cargo hold for a medium fighter. You can put it to work as soon as you find a wreck. Step outside, aim your laser at the spots that light up on the hull, and you\u2019ll cut through it faster. The equipment you recover goes straight into the holds of your nearby ships. Sometimes you\u2019ll find a rare module or even a blueprint fragment. That\u2019s a good reason to take a second look at the wreck on your way home. Your first three levels If you\u2019d rather have a job lined up before you undock, check the mission board. For your first three levels, outposts only offer Easy missions. Your Wayfarer can handle most of them. Ships you meet can offer you work, too. Bounty hunting is the riskier option. We\u2019ve built ten mission types around a system of mission chains. Two jobs can start the same way and end very differently. Across five difficulty levels, the harder the job, the longer the chain. Where should you sell your ore? Start as a Miner and you\u2019ll see familiar bright spots as you work your way through an asteroid. Focus your beam there to extract ore faster. Every so often, you\u2019ll uncover rare minerals. Before you set off to sell them, open the sector map. A faction\u2019s Trading License lets you compare prices across its stations. You can see who pays the most for your cargo and where to buy goods for the return trip. Which skill would you unlock first? All five activities earn you experience. Each time you level up, you can spend passive skill points across four branches. Mining & Salvage \u2014 Salvage Rights gives every mining ship you own a 20% salvage bonus. Combat \u2014 War Machine makes your fleet faster and increases its damage. Trade \u2014 Trade Empire raises your selling prices and helps you gain reputation faster. Empire \u2014 Industrial Revolution speeds up production and cuts construction time. We\u2019ll be back with a new developer diary every day. Keep an eye on Thursday and Friday. We might have a new feature or two up our sleeves. What would you do with your first haul? Sell it to fund a better fighter, save for a mining ship, or start a trade route? Tell us in the comments.",
+                "feedlabel": "Community Announcements",
+                "date": 1797292096,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5489350
+            },
+            {
+                "gid": "1851095567591678",
+                "title": "Developer Diary #03 \u2014 Your First Ship",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591678",
+                "is_external_url": true,
+                "author": "GameGrindZone",
+                "contents": "What would you do with a light freighter on your first day in Galaxy Unwritten? Would you look for a cargo run, or would you rather sign on with a faction and fly one of its ships? In our third developer diary, we take a trip through the new game screen, then try a custom start from the bridge of a capital ship. Four starts, four ships Pick Trader and you get a light freighter for your first cargo runs. A Miner begins with a mining ship, ready to head for the asteroids. If you want a fighter, there are two ways to go. The Freelancer starts in a multirole fighter, while the Pirate takes the controls of a heavy fighter. Enlist mode You can also turn up for duty without a ship or a credit to your name. In Enlist mode, you fly for a faction. Your rank determines which of its military ships you can command. A promotion can put you on the bridge of a larger warship, and eventually you can command a fleet. Enlist mode will carry a beta label at launch. Build the galaxy for your first run Before launch, you can choose the size of the galaxy and how much territory each major faction holds. You can also adjust pirate raids, void creature packs and Rhakhar invasions. For this episode, we give ourselves a capital ship at the start so you can see what that first flight looks like from its bridge. Which start would you pick for your first run, and where would you take your ship? Tell us in the comments.",
+                "feedlabel": "Community Announcements",
+                "date": 1796742941,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5489350
+            },
+            {
+                "gid": "1851095567575271",
+                "title": "Developer Diary #02: Boarding & Crew",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575271",
+                "is_external_url": true,
+                "author": "GameGrindZone",
+                "contents": "Our corvette and the Halberd have disabled an enemy destroyer. We could finish it off, but we\u2019d rather take it home. The boarding screen gives us a 72% chance. Looking at the veterans in our squad, I\u2019d put it a little higher. There\u2019s just one complication: our robots are twenty kilometers away. Who can we spare? The Halberd has 180 people aboard, with 120 assigned to the boarding party. We could send them all, but someone still has to run the frigate. Our transport, the Mule, has just five crew. I\u2019m leaving all five at their posts and sending what\u2019s in the hold instead: 80 combat robots and 40 heavy combat robots. You can pick each soldier by hand, right down to their skills, weapons, and armor. For this capture, we let the computer put a team together, then check who it picked. It draws from both warships while leaving enough people aboard to keep them fully operational. From the pods to the corridors A boarding pod is a fragile place to be. A destroyer can shoot it down, and if the shields come back online, it can\u2019t dock. Distance matters, too. The pods from the Mule reach the target about twenty seconds after the first troops. Until the last pod arrives, we can still call the whole operation off. The pods then have to make it home. Once everyone\u2019s aboard, the fight moves inside. The deck follows the shape of the hull, with rooms generated inside it. Soldiers take cover, move in squads, reload, and use their skills on their own. Cover can disappear when a wall gets shot out. You can follow the fight from overhead or drop into first person alongside the crew. We own a destroyer. Who\u2019s flying it? With the last defender down, we appoint a captain and leave the uninjured boarding party aboard. That brings the destroyer to 26% Working Order. Its shields come up and it can fly at full speed. Its guns are still silent. We can transfer people from the rest of the fleet or order the new captain to hire crew at a friendly station. Meanwhile, the wounded veterans who made it back to our ship need a lift to a medical station. Those are the two orders I care about most after a capture: get the new ship moving, and get our people home. Next time, we\u2019ll have more to show from Galaxy Unwritten, including Enlist Mode, hero pilots with their own skill trees, and our modding tools. If you missed the first diary, meet the faction fleets here. Would you launch with those odds, or bring the Mule closer first? We\u2019d love to hear how you\u2019d handle it in the comments. The Galaxy Unwritten team",
+                "feedlabel": "Community Announcements",
+                "date": 1796334819,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5489350
+            },
+            {
+                "gid": "1850460852996105",
+                "title": "Developer Diary #01: The Faction Fleets",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852996105",
+                "is_external_url": true,
+                "author": "GameGrindZone",
+                "contents": "Before a pilot comes on comms, you can often tell who built their ship. In our first developer diary, we show how the factions of Galaxy Unwritten shape the ships they build, from freight haulers to dreadnoughts. https://www.youtube.com/watch?v=iy1OqAfEcsU Five human factions, five approaches Orion\u2019s Camel keeps freight moving, while Helion\u2019s Flarestrike can race ahead of a convoy. Meridian builds stations with the Seedwright and puts a heavy shield on the Greenmantle. Caldera brings the same heavy plating to its miners and its warships. And Varda puts its admirals aboard the Imperator, a dreadnought with two kilometres of armoured hull. Reavers, alien shipyards and the Rift The Reavers board their prizes. The Rhakhar crossed from another galaxy and brought their own shipyards, along with the towering Hegemon. The Axiom builds its fleet with machines like the Devourer. And when empty space tears open, the Rift Brood is already on its way through. See you on December 18 We\u2019re planning to launch Galaxy Unwritten in Steam Early Access on December 18, 2026. Wishlist the game on Steam to get notified when it\u2019s available. Which faction\u2019s ship would you take out first? Tell us in the comments. \u2014 Exopoint Initiative",
+                "feedlabel": "Community Announcements",
+                "date": 1795970912,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5489350
+            },
+            {
+                "gid": "1848557880481230",
+                "title": "Galaxy Unwritten Is Live on Gamefound - Game + First 2 DLCs",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880481230",
+                "is_external_url": true,
+                "author": "GameGrindZone",
+                "contents": "ONE SHIP. A LIVING GALAXY. YOUR LEGACY. Pilots, our Galaxy Unwritten Gamefound campaign is live! Start at the controls of your own ship and decide where your next jump takes you. Fight, trade, mine, salvage and explore as you build your place in a galaxy shaped by ships, industry and supply lines. We have a new campaign trailer to share. Take a look at the journey we are building: https://www.youtube.com/watch?v=npj745zQcLU THE GAME + YOUR FIRST TWO DLCS Every campaign reward tier that includes a game copy also includes the first TWO DLC packs at no additional reward cost. Galaxy Unwritten for Windows PC on Steam, with access from the Steam Early Access launch. Base-game updates through the full 1.0 release. The first DLC pack, currently planned for March 2027. The second DLC pack, with its release window to be announced separately. The planned Steam Early Access launch is December 2026. The game and DLCs will be delivered at their respective releases; backing today does not provide immediate game access. These are development estimates and may change, and the Steam release remains subject to Steam's approval. CHOOSE YOUR OWN WAY THROUGH THE STARS Take the controls yourself, build a fleet and put your ships to work. Our vision brings together space combat and exploration, mining and wreck recovery, tactical boarding, and an economy that connects factories, resources and shipbuilding. The trailer offers a look at development-build gameplay, from flight and combat to boarding and industry. Its closing cinematic includes AI-assisted promotional artwork. HELP SHAPE THE NEXT CHAPTER The campaign page has the full reward details, funding goals and development plans. Alongside game-copy rewards, higher tiers offer opportunities to leave your mark through crew names, heroes, portraits and ship-design collaborations. EXPLORE THE GALAXY UNWRITTEN CAMPAIGN ON GAMEFOUND If you would like to follow development, you can also wishlist Galaxy Unwritten here on Steam, follow our news and join the official Discord community. Every wishlist, trailer share and piece of feedback helps us reach more pilots. Thank you for being here at the beginning. We cannot wait to see the stories you create among the stars. Exopoint Initiative Official website",
+                "feedlabel": "Community Announcements",
+                "date": 1793836304,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5489350
+            }
+        ],
+        "count": 7
+    }
+}
