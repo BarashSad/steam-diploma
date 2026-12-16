@@ -1,0 +1,9 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+3602270,Whisk,Whisk,832,825,7,7,up,none,Free,Free,False,Q1 2027,"Feb 18, 2027",True
+4402330,The 9th Dragon,The 9th Dragon,1022,1015,7,7,up,none,Unpriced (Coming Soon),Free,True,To be announced,"Jan 28, 2027",True
+4163270,Half Grip,Half Grip,485,479,6,6,up,none,Unpriced (Coming Soon),Free,True,To be announced,"Jan 14, 2027",True
+4555210,Oar'some Adventures,Oar'some Adventures,786,780,6,6,up,none,Free,Free,False,Coming soon,"Jan 27, 2027",True
+2420570,Portal BAGLEY,Portal BAGLEY,892,887,5,5,up,none,Free,Unpriced (Coming Soon),True,To be announced,To be announced,False
+3810050,Rabona,Stepball,783,779,4,4,up,none,Unpriced (Coming Soon),Free,True,2026,Coming soon,True
+2852140,Dumb Ways to Party,Dumb Ways to Party,878,874,4,4,up,none,Unpriced (Coming Soon),Unpriced (Coming Soon),False,2026,To be announced,True
+4534960,Dear Passengers,Dear Passengers,2,2,0,0,stable,none,Unpriced (Coming Soon),Free,True,2026,Q1 2027,True

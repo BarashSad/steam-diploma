@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5489350,Galaxy Unwritten,"""Galaxy Unwritten"" Steam",general,1,tavily,True,,5
+5489350,Galaxy Unwritten,"""Galaxy Unwritten"" trailer",general,1,tavily,True,,5
+5489350,Galaxy Unwritten,"""Galaxy Unwritten"" gameplay",general,1,tavily,True,,5
+5489350,Galaxy Unwritten,"""Galaxy Unwritten"" demo",general,1,tavily,True,,5
+5489350,Galaxy Unwritten,"""Galaxy Unwritten"" release date",general,1,tavily,True,,5
+5489350,Galaxy Unwritten,"""Galaxy Unwritten"" announcement",general,1,tavily,True,,5
+5489350,Galaxy Unwritten,"""Galaxy Unwritten"" preview",general,1,tavily,True,,5
+5489350,Galaxy Unwritten,"""Galaxy Unwritten"" review",general,1,tavily,True,,5
+5489350,Galaxy Unwritten,"""Galaxy Unwritten"" publisher",general,1,tavily,True,,5
+5489350,Galaxy Unwritten,"""Galaxy Unwritten"" developer",general,1,tavily,True,,5
+5489350,Galaxy Unwritten,"site:pcgamer.com ""Galaxy Unwritten""",press,2,tavily,False,General budget exhausted,0
+5489350,Galaxy Unwritten,"site:rockpapershotgun.com ""Galaxy Unwritten""",press,2,tavily,False,General budget exhausted,0
+5489350,Galaxy Unwritten,"site:ign.com ""Galaxy Unwritten""",press,2,tavily,False,General budget exhausted,0
+5489350,Galaxy Unwritten,"site:gamespot.com ""Galaxy Unwritten""",press,2,tavily,False,General budget exhausted,0
+5489350,Galaxy Unwritten,"site:game8.co ""Galaxy Unwritten""",press,2,tavily,False,General budget exhausted,0
+5489350,Galaxy Unwritten,"site:reddit.com ""Galaxy Unwritten""",social,3,tavily,True,,0
+5489350,Galaxy Unwritten,"site:tiktok.com ""Galaxy Unwritten""",social,4,tavily,True,,5
+5489350,Galaxy Unwritten,"site:instagram.com ""Galaxy Unwritten""",social,4,tavily,True,,5
+5489350,Galaxy Unwritten,"site:x.com ""Galaxy Unwritten""",social,4,tavily,True,,5
+5489350,Galaxy Unwritten,"site: ""Galaxy Unwritten""",social,4,tavily,True,,5
