@@ -1,0 +1,810 @@
+appid,evidence_type,date_classification,url,title,snippet,contents_preview,matched_keywords,evidence_score,confidence_label,reason_for_score,query_group
+4455810,youtube_video,inside_spike_window,https://www.youtube.com/watch?v=l3VUo6k8gsE,WPCA: WORLD PHASEBOUND CONTROL AUTHORITY Gameplay [4K PC ULTRA] - RTX 4090,,"Step into the city's shadows as defenders against the paranormal. Your mission: Contain the Phasebound Horrors, the manifested ...",gameplay,85,strong,Inside spike window (+30); YouTube (+15); Exact title match (+20); Keywords ['gameplay'] (+20),
+4455810,steam_news,inside_spike_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463722496,WPCA: World Phasebound Control Authority – Closed Alpha Test Begins!,,"Hello, everyone! We're Team Canary. First of all, thank you for your incredible interest in and support for WPCA: World Phasebound Control Authority. The WPCA Closed Alpha Test runs from December 16 to 22, giving selected testers a chance to experience WPCA's hunting action firsthand. This test mark",,70,strong,Inside spike window (+30); Official Steam News (+20); Exact title match (+20),
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=qq6yBf_QDy8,WPCA: World Phasebound Control Authority - Official Trailer,,WPCA: World Phasebound Control Authority is an anomaly containment hunting action game. As an Operator of the Korea Branch ...,trailer,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=ohxGZ_CoRyU,WPCA: World Phasebound Control Authority - Official Trailer,,"Don't forget to subscribe to my channel and like the video. For more news and reviews, visit my website: www.elitegamers.net ...",trailer,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=dN1uoee3gu0,WPCA: World Phasebound Control Authority | Trailer,,WPCA: World Phasebound Control Authority — Watch the trailer and get a look at WPCA: World Phasebound Control Authority.,trailer,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['trailer'] (+20),
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=EPHycXY4KkY,WPCA: World Phasebound Control Authority - Official Combat Gameplay   Reveal,,"Step into the city's shadows as defenders against the paranormal. Your mission: Contain the Phasebound Horrors, the manifested ...",gameplay,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['gameplay'] (+20),
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=EPHycXY4KkY,WPCA: World Phasebound Control Authority - Official Combat Gameplay   Reveal,,"Step into the city's shadows as defenders against the paranormal. Your mission: Contain the Phasebound Horrors, the manifested ...",gameplay,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['gameplay'] (+20),
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=6nIwniRFbjo,WPCA WORLD PHASEBOUND CONTROL AUTHORITY First Gameplay Urban Monster Hunting Action RPG / 2026,,Today we're diving into the first gameplay of WPCA: World Phasebound Control Authority. Step into the shoes of an operative ...,gameplay,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['gameplay'] (+20),
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=Faav-wyCwWI,WPCA: World Phasebound Control Authority - New Gameplay Demo (PS5 Pro),,WPCA: World Phasebound Control Authority Gameplay showcases the new Beta Demo Build on PS5 Pro 4K 60FPS with No ...,"gameplay, demo, showcase",70,strong,"Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['gameplay', 'demo', 'showcase'] (+20)",
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=wL002D4WT-w,WPCA: World Phasebound Control Authority (PS5 Pro) 4K 60FPS HDR Gameplay - (Playtest Demo),,WPCA: World Phasebound Control Authority (PS5 Pro) 4K 60FPS HDR Gameplay - (Playtest) Special thanks to 5minlab Corp for ...,"gameplay, demo",70,strong,"Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=bRkjRFVMEYQ,WPCA: World Phasebound Control Authority - New Gameplay Footage,,"WPCA: World Phasebound Control Authorityis scheduled for release in 2028 for PS5, PS5 Pro and PC via Steam. A closed alpha ...",gameplay,70,strong,Inside extended window (+15); YouTube (+15); Exact title match (+20); Keywords ['gameplay'] (+20),
+4455810,youtube_video,inside_spike_window,https://www.youtube.com/watch?v=4Ettq0CLOL4,Gameplay W.P.C.A.: World Phasebound Control Authority Playtest,,Gameplay W.P.C.A.: World Phasebound Control Authority Playtest Step into the city's shadows as defenders against the ...,gameplay,65,strong,Inside spike window (+30); YouTube (+15); Keywords ['gameplay'] (+20),
+4455810,youtube_video,inside_spike_window,https://www.youtube.com/watch?v=4Ettq0CLOL4,Gameplay W.P.C.A.: World Phasebound Control Authority Playtest,,Gameplay W.P.C.A.: World Phasebound Control Authority Playtest Step into the city's shadows as defenders against the ...,gameplay,65,strong,Inside spike window (+30); YouTube (+15); Keywords ['gameplay'] (+20),
+4455810,steam_news,outside_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814443717,WPCA: World Phasebound Control Authority - Announcement Trailer,,"Confront what you didn't know was real.Hello, everyone. We're the WPCA development team.Previously introduced as a project in development, the game now has its official title: WPCA: World Phasebound Control Authority.Thank you to everyone who discovered the project on Steam and showed early interest","trailer, announcement",60,medium,"Official Steam News (+20); Exact title match (+20); Keywords ['trailer', 'announcement'] (+20)",
+4455810,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567566293,В WPCA: World Phasebound Control Authority показали охоту на паранормальных врагов,,"Студия 5minlab Corp. представила хоррорный ролевой экшен WPCA: World Phasebound Control Authority. Ролик демонстрирует сражения с боссами, сверхъестественных противников и использование их уязвимостей. Действие разворачивается в городе, которому угрожают фазовые ужасы — воплощённые вымыслы, проникаю",,55,medium,Inside extended window (+15); Official Steam News (+20); Exact title match (+20),
+4455810,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852988775,KRAFTON показала мир WPCA и открыла регистрацию на закрытый альфа-тест - испытания пройдут в декабре,,"Издатель KRAFTON и студия 5minlab представили новый трейлер кооперативного экшена WPCA: World Phasebound Control Authority. Ролик посвящён игровому миру и сверхъестественным угрозам, с которыми предстоит столкнуться участникам специального подразделения. Одновременно разработчики объявили о закрытом",,55,medium,Inside extended window (+15); Official Steam News (+20); Exact title match (+20),
+4455810,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852987905,WPCA Closed Alpha Test — Sign-Ups Are Open | Second Official Trailer,,"Hello, we're Team Canary. The second official trailer is here, and sign-ups for WPCA's first Closed Alpha Test (CAT) are now open! Phasebounds won't contain themselves. It's time to face them: bring down massive enemies, craft weapons and gear from their debris, and take on stronger threats — solo o",trailer,55,medium,Inside extended window (+15); Official Steam News (+20); Keywords ['trailer'] (+20),
+4455810,youtube_video,outside_window,https://www.youtube.com/watch?v=fIFA-lY_f6o,WPCA: World Phasebound Control Authority - Announcement Trailer | PS5 Games,,"https://store.playstation.com/en-us/concept/10020541/ ""The world does not repeat. Mystery is not defined. Life does not ...","trailer, announcement",55,medium,"YouTube (+15); Exact title match (+20); Keywords ['trailer', 'announcement'] (+20)",
+4455810,steam_news,inside_spike_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723261,A Letter from the Producer,,,,50,medium,Inside spike window (+30); Official Steam News (+20),
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=BkPau6QSR6Y,WPCA: World Phasebound Control Authority #Sponsored #daredrop,,Join me most days streaming over at twitch.tv/patstaresat and going live now on youtube right on this channel!,,50,medium,Inside extended window (+15); YouTube (+15); Exact title match (+20),
+4455810,youtube_video,inside_extended_window,https://www.youtube.com/watch?v=yGdGrVf1WKE,WPCA World Phasebound Control Authority BRUTAL Gameplay DEMO Looks INSANE! - 4K,,WPCA World Phasebound Control Authority BRUTAL Gameplay DEMO Looks INSANE! - 4K ABOUT THIS GAME: WPCA: ...,"gameplay, demo",50,medium,"Inside extended window (+15); YouTube (+15); Keywords ['gameplay', 'demo'] (+20)",
+4455810,social_post,unknown_date,https://www.instagram.com/p/DgbD1toAlL4,WPCA: World Phasebound Control Authority - Official World Trailer ...,"WPCA: World Phasebound Control Authority is a cooperative action game from KRAFTON and developer 5minlab, set to launch in 2028. Game Name:",,trailer,45,medium,Social Index (+5); Exact title match (+20); Keywords ['trailer'] (+20),social
+4455810,social_post,unknown_date,https://www.instagram.com/p/DgPTk-fSQhq,"Play Eat Sleep on Instagram: ""The WPCA: World Phasebound Control Authority Closed Alpha Test will take place in December 2026. Reg…""","# Play Eat Sleep on Instagram: ""The WPCA: World Phasebound Control Authority Closed Alpha Test will take place in December 2026. Reg…"" [...] The WPCA: World Phasebound Control Authority Closed Alpha Test will take place in December 2026. Registration is open until 13 December 2026, and the test will run from 16–22 December 2026 on PC via Steam and PlayStation 5. Selected players will get a test key by email and can play solo or in online co-op with up to three players. The official World Trailer is out, but the build that will be played is still very early.
+
+#WPCA #WorldPhaseboundControlAuthority #5minlab #ClosedAlpha #Steam [...] Check it out: 
+
+[Image: Photo by Play Eat Sleep on November 27, 2026. May be an image of text.]
+- Author: @playeatsleep.fun (Play Eat Sleep)
+- Posted: 2026-11-27T08:59:00+00:00
+- Type: feed
+- Hashtags: #wpca #worldphaseboundcontrolauthority #5minlab #closedalpha #steam
+- Likes: 1
+- Comments: 0",,trailer,45,medium,Social Index (+5); Exact title match (+20); Keywords ['trailer'] (+20),social
+4455810,social_post,unknown_date,https://www.instagram.com/reel/DgdvQzaiH2d,Official Trailer for WPCA: World Phasebound Control Authority,WPCA: World Phasebound Control Authority is a co-op boss rush from KRAFTON and 5minlab where three Operators hunt Phasebound Horrors and contain,,trailer,45,medium,Social Index (+5); Exact title match (+20); Keywords ['trailer'] (+20),social
+4455810,social_post,unknown_date,https://www.instagram.com/p/DgbM7iTGmWJ,Official Full Red Mask Combat Gameplay WPCA - Instagram,WPCA: World Phasebound Control Authority – Official Full Red Mask Combat Gameplay WPCA: World Phasebound Control Authority puts a single,,gameplay,45,medium,Social Index (+5); Exact title match (+20); Keywords ['gameplay'] (+20),social
+4455810,social_post,unknown_date,https://x.com/gematsu/status/2126146571142299655,"Gematsu on X: ""WPCA: World Phasebound Control Authority 'World' trailer, closed alpha test set for December 16 to 2…""","Title: Gematsu on X: ""WPCA: World Phasebound Control Authority 'World' trailer, closed alpha test set for December 16 to 2…""",,trailer,45,medium,Social Index (+5); Exact title match (+20); Keywords ['trailer'] (+20),social
+4455810,social_post,unknown_date,https://x.com/gematsu/status/2126146571142299655/photo/1,"Gematsu on X: ""WPCA: World Phasebound Control Authority 'World' trailer, closed alpha test set for December 16 to 2…""","Title: Gematsu on X: ""WPCA: World Phasebound Control Authority 'World' trailer, closed alpha test set for December 16 to 2…""",,trailer,45,medium,Social Index (+5); Exact title match (+20); Keywords ['trailer'] (+20),social
+4455810,social_post,unknown_date,https://x.com/gematsu/status/2127390838850507010,"Gematsu on X: ""WPCA: World Phasebound Control Authority 'Red Mask Standard Spectrum' gameplay https://www.gematsu.c…""","Title: Gematsu on X: ""WPCA: World Phasebound Control Authority 'Red Mask Standard Spectrum' gameplay https://www.gematsu.c…""",,gameplay,45,medium,Social Index (+5); Exact title match (+20); Keywords ['gameplay'] (+20),social
+4455810,social_post,unknown_date,https://www.techtroduce.com/wpca-world-phasebound-control-authority-ps5-pc,WPCA: World Phasebound Control Authority Announced for PS5 and PC - Techtroduce,"# WPCA: World Phasebound Control Authority Announced for PS5 and PC
+KRAFTON and 5minlab have revealed WPCA: World Phasebound Control Authority, a new supernatural action RPG coming to PlayStation 5 and PC. Sony confirmed during its September 3 State of Play that the PS5 version is planned for 2028, while the game’s Steam page currently lists its PC release date as to be announced. WPCA combines large-scale monster hunting with fast combat, character customization and support for solo or three-player online co-op. [...] Set in Seoul, the game casts players as an agent working for the World Phasebound Control Authority’s local branch. The organization is responsible for confronting supernatural phenomena that have manifested as creatures known as Phasebound Horrors. Players enter containment zones where those anomalies have begun distorting ordinary reality, with each mission built around neutralizing the threat before it spreads further. [...] 5minlab is a KRAFTON subsidiary whose previous work includes Smash Legends, but WPCA represents a significantly different project in scale and structure. The studio has been staffing development positions specifically for World Phasebound Control Authority, while KRAFTON is listed alongside 5minlab as a publisher on the game’s Steam presence. The project expands KRAFTON’s lineup with a new internally developed IP rather than an established franchise.",,release date,45,medium,Social Index (+5); Exact title match (+20); Keywords ['release date'] (+20),social
+4455810,social_post,unknown_date,https://gamingbolt.com/wpca-world-phasebound-control-authority-is-a-new-co-op-hunting-game-for-to-pc-and-ps5,WPCA: World Phasebound Control Authority is a New Co-Op Hunting Game For to PC and PS5,"wpca world phasebound control authority
+
+Developer 5minlab and publisher Krafton have unveiled a new action game – WPCA: World Phasebound Control Authority. The title was unveiled during Sony’s recent State of Play showcase with a trailer, which you can check out below, and is being developed for PC and PS5. It doesn’t yet have a release date. [...] Players take on the role of a Containment Agent for the eponymous World Phasebound Control Authority at its Seoul branch. In this role, players will take on supernatural phenomena that take on bizarre and twisted forms. To deal with this, players will have access to the Core Interferometer, allowing them to dive into containment zones to vanquish these threats. [...] Along with single-player content, WPCA: World Phasebound Control Authority will also offer co-op gameplay for up to three-player parties. The structure is noted as not requiring pre-made parties or strict roles among the players, which also hints at similarities with Capcom’s Monster Hunter franchise.",,"trailer, gameplay, release date, showcase",45,medium,"Social Index (+5); Exact title match (+20); Keywords ['trailer', 'gameplay', 'release date', 'showcase'] (+20)",social
+4455810,steam_news,outside_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1826992588594659,"Urban Fantasy Monster-Containment Action Game ""WPCA"" First News.",,"Greetings, Prospective Agents.We are thrilled to unveil our urban fantasy monster-containment action game, WPCA: World Phasebound Control Authority.Step into the shoes of an agent of the WPCA. Your mission is to contain surreal entities and overwhelming colossi that threaten our very reality. Experi",,40,medium,Official Steam News (+20); Exact title match (+20),
+4455810,web_result,unknown_date,https://www.play-asia.com/en/wpca-world-phasebound-control-authority/13/70k7pn,WPCA: World Phasebound Control Authority STEAM digital for Windows,"# Offers
+Combining stylish action combat, challenging boss encounters, and deep character customization, WPCA places players on the front lines of humanity's fight against the paranormal. Armed with a powerful device known as the Core Interferometer, you'll enter dangerous containment zones where logic and physical laws break down, battling colossal threats that defy modern understanding. [...] The game focuses on intense boss-rush-style encounters, rewarding skillful play with spectacular action mechanics that manipulate space and time. Players can exploit enemy weaknesses, reposition massive creatures, and unleash devastating abilities while developing unique combat builds through weapons, skills, passive abilities, and randomized equipment options. [...] Whether you prefer taking on challenges alone or joining forces with others, WPCA supports both solo gameplay and 3-player cooperative hunting. The game emphasizes player performance and freedom, allowing seamless transitions between single-player and multiplayer experiences as you battle humanity's most dangerous supernatural threats.
+
+Missing links?
+
+Please log in or create account to submit your link recommendations.
+
+Log in or create account to post your own reviews.",,gameplay,40,medium,Exact title match (+20); Keywords ['gameplay'] (+20),general
+4455810,web_result,unknown_date,https://www.facebook.com/PlayMorasBox/posts/wpca-world-phasebound-control-authority-is-an-upcoming-boss-rush-action-and-hunt/1454990556617136,"PlayMora's Box on Facebook: ""WPCA: World Phasebound Control Authority is an upcoming boss-rush action and hunting game. You play …""","# PlayMora's Box on Facebook: ""WPCA: World Phasebound Control Authority is an upcoming boss-rush action and hunting game. You play …""
+
+WPCA: World Phasebound Control Authority is an upcoming boss-rush action and hunting game. You play as an operator for the WPCA Korea/Seoul Branch using a Core Interferometer to track down and contain supernatural, fiction-born anomalies called Phasebounds.
+
+WPCA: World Phasebound Control Authority is coming to PlayStation 5 and PC via Steam, release date TBA.",,release date,40,medium,Exact title match (+20); Keywords ['release date'] (+20),general
+4455810,web_result,unknown_date,https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-world-trailer-closed-alpha-test-set-for-december-16-to-22,"WPCA: World Phasebound Control Authority ‘World’ trailer, closed alpha test set for December 16 to 22","# WPCA: World Phasebound Control Authority ‘World’ trailer, closed alpha test set for December 16 to 22
+Registration now available.
+
+Sal Romano
+
+Nov 26 2026 / 7:05 PM EST
+
+1
+
+Image 1 [...] 
+
+Publisher KRAFTON and developer 5minlab have released a new trailer for cooperative supernatural anomaly containment hunting action game _WPCA: World Phasebound Control Authority_ introducing the game’s world, as well as announced that a closed alpha test will run for both PlayStation 5 and PC from December 16 to 22. Registration is available now via the official website. [...] “[_WPCA: World Phasebound Control Authority_] is an anomaly containment hunting action game,” reads the trailer description. “As an Operator of the Korea Branch, track down supernatural anomalies called Phasebounds, contain them, then craft weapons and refine your build to take on stronger ones.”
+
+_WPCA: World Phasebound Control Authority_ is due out for PlayStation 5 and PC via Steam in 2028.
+
+Video 1
+
+0:00 / 0:00 Skip Ad
+
+Watch the trailer below.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+4455810,web_result,unknown_date,https://www.theteamsfinder.com/en/blog/wpca-world-phasebound-control-authority-closed-alpha-dec-16-22-2026,WPCA: World Phasebound Control Authority Closed Alpha… | Teams Finder,"# WPCA: World Phasebound Control Authority Closed Alpha Dec 16-22
+KRAFTON and 5minlab released a new WPCA trailer and announced a closed alpha on PS5 and PC from December 16 to 22. Registration is open now.
+
+WPCA: World Phasebound Control Authority is moving closer to players. Publisher KRAFTON and developer 5minlab have released a new trailer for this cooperative anomaly containment hunting action game, and a closed alpha test is set to run on PlayStation 5 and PC from December 16 to 22. Registration is already open on the official website. [...] 
+
+## What the Trailer Shows
+The trailer introduces the game's world and its premise. You play as an Operator of the Korea Branch, tracking down supernatural anomalies called Phasebounds. Once found, they must be contained, and you craft weapons and refine your build to take on stronger ones.
+
+## Alpha Test and Release Plans
+
+The closed alpha gives interested players an early look at the hunting loop on both platforms. The full game is due out on PlayStation 5 and PC via Steam in 2028.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+4455810,web_result,unknown_date,https://www.youtube.com/watch?v=MFYEcJqP8zs,WPCA: World Phasebound Control Authority | World Trailer & Field Report 001 + Closed Alpha Sign-Ups,"# WPCA: World Phasebound Control Authority / World Trailer & Field Report 001 + Closed Alpha Sign-Ups
+Get ready for the WPCA: World Phasebound Control Authority Closed Alpha Test.
+
+The second official trailer for WPCA: World Phasebound Control Authority, ""World Trailer | Field Report 001."" Developed by 5minlab, a KRAFTON studio. Coming to PC (Steam) and PS5. Release date not announced yet. [...] WPCA is an anomaly containment hunting action game. You play an Operator of the Korea Branch, tracking down supernatural anomalies called Phasebounds across Seoul and crafting weapons from the remains of the monsters you take down. This trailer features the Phasebounds Chrysos and Kuchisake-onna.
+
+▶ Closed Alpha Test (a very early alpha build; solo or co-op up to 3 players)
+Sign up at  Steam and PlayStation test keys are emailed to applicants selected by draw. [...] • Sign-ups close: Dec 13, 6:00 AM CST (12:00 UTC)
+• Test runs: Dec 15, 6:00 PM CST – Dec 22, 6:00 AM CST (Dec 16 00:00 – Dec 22 12:00 UTC)
+
+▶ Official links
+Website: 
+Steam: 
+PlayStation Store: 
+X: 
+Discord:   / discord  
+Official channel:    / @wpca_official  
+
+#WPCA #KRAFTON #ClosedAlpha
+- Author: RyzingENT Gaming
+- Channel: 
+- Published: 2026-11-27
+- View count: 104 views",,"trailer, release date",40,medium,"Exact title match (+20); Keywords ['trailer', 'release date'] (+20)",general
+4455810,web_result,unknown_date,https://it.ign.com/wpca-world-phasebound-control-authority/227819/wpca-world-phasebound-control-authority-e-un-nuovo-gioco-dazione-cooperativo-per-ps5-e-pc,WPCA: World Phasebound Control Authority è un nuovo gioco d'azione cooperativo per PS5 e PC,"# WPCA: World Phasebound Control Authority è un nuovo gioco d'azione cooperativo per PS5 e PC
+## Primo trailer dell'avventura di Krafton.
+Il titolo è stato mostrato durante l'ultimo State of Play con un trailer che ha offerto un primo assaggio dell'ambientazione e del sistema di combattimento. Al momento non è stata ancora annunciata una data d'uscita. I giocatori vestiranno i panni di un agente della World Phasebound Control Authority, impegnato nella sede di Seoul a contrastare fenomeni soprannaturali che assumono forme sempre più bizzarre e inquietanti. [...] Il gameplay sarà incentrato su combattimenti hack and slash e permetterà di utilizzare diversi personaggi e armi, ciascuno caratterizzato da abilità e stili di gioco specifici. Per affrontare le Phasebound Horrors, entità anomale capaci di sfidare le leggi della realtà fisica e della logica moderna, sarà necessario individuarne i punti deboli e sfruttare al meglio le proprie capacità, concatenando combo spettacolari. [...] Il sistema di progressione permetterà inoltre di utilizzare i materiali ottenuti durante gli scontri per creare potenziamenti destinati alle armi.
+
+Oltre alla componente singleplayer, WPCA: World Phasebound Control Authority includerà anche una modalità cooperativa per gruppi fino a tre giocatori. L'esperienza non richiederà necessariamente di formare una squadra preimpostata e non imporrà ruoli rigidi ai partecipanti, lasciando maggiore libertà nella composizione del gruppo.",,"trailer, gameplay",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay'] (+20)",general
+4455810,web_result,unknown_date,https://gamingbolt.com/wpca-world-phasebound-control-authority-is-a-new-co-op-hunting-game-for-to-pc-and-ps5,WPCA: World Phasebound Control Authority is a New Co-Op Hunting Game For to PC and PS5,"Players take on the role of a Containment Agent for the eponymous World Phasebound Control Authority at its Seoul branch. In this role, players will take on supernatural phenomena that take on bizarre and twisted forms. To deal with this, players will have access to the Core Interferometer, allowing them to dive into containment zones to vanquish these threats. [...] The core gameplay will involve hack-and-slash combat, and the trailer has indicated that players will have access to a variety of weapons and characters, each with their own abilities, that match their play style. The Phasebound Horrors of the game are described as being “anomalous entities that defy the very laws of modern logic and physical reality,” which would hint at them being quite ferocious encounters. [...] Players will have to figure out the weaknesses of these Phasebound Horrors to put them down for good, and along the way, pull off some epic and flashy combos. There will also be a progression system that revolves around using materials obtained from fights to craft upgrades for weapons.",,"trailer, gameplay",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay'] (+20)",general
+4455810,web_result,unknown_date,https://www.youtube.com/watch?v=wL002D4WT-w,WPCA: World Phasebound Control Authority (PS5 Pro) 4K 60FPS HDR Gameplay - (Playtest Demo),"# WPCA: World Phasebound Control Authority (PS5 Pro) 4K 60FPS HDR Gameplay - (Playtest Demo)
+As an Operator of the World Phasebound Control Authority (WPCA) Korea Branch, you will stand against supernatural phenomena twisted into forms. Armed with the Core Interferometer, dive into the containment zones for the eternal safety of mankind!
+Engage in fierce battles against Phasebound Horrors—anomalous entities that defy the very laws of modern logic and physical reality.
+Experience raw catharsis as you overcome unpredictable threats and overwhelming scales.",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+4455810,web_result,unknown_date,https://www.play-asia.com/en/wpca-world-phasebound-control-authority/13/70k7pn,WPCA: World Phasebound Control Authority STEAM digital for Windows,"# Offers
+Combining stylish action combat, challenging boss encounters, and deep character customization, WPCA places players on the front lines of humanity's fight against the paranormal. Armed with a powerful device known as the Core Interferometer, you'll enter dangerous containment zones where logic and physical laws break down, battling colossal threats that defy modern understanding. [...] The game focuses on intense boss-rush-style encounters, rewarding skillful play with spectacular action mechanics that manipulate space and time. Players can exploit enemy weaknesses, reposition massive creatures, and unleash devastating abilities while developing unique combat builds through weapons, skills, passive abilities, and randomized equipment options. [...] Whether you prefer taking on challenges alone or joining forces with others, WPCA supports both solo gameplay and 3-player cooperative hunting. The game emphasizes player performance and freedom, allowing seamless transitions between single-player and multiplayer experiences as you battle humanity's most dangerous supernatural threats.
+
+Missing links?
+
+Please log in or create account to submit your link recommendations.
+
+Log in or create account to post your own reviews.",,gameplay,40,medium,Exact title match (+20); Keywords ['gameplay'] (+20),general
+4455810,web_result,unknown_date,https://www.youtube.com/watch?v=wL002D4WT-w,WPCA: World Phasebound Control Authority (PS5 Pro) 4K 60FPS HDR Gameplay - (Playtest Demo),"# WPCA: World Phasebound Control Authority (PS5 Pro) 4K 60FPS HDR Gameplay - (Playtest Demo)
+WPCA: World Phasebound Control Authority (PS5 Pro) 4K 60FPS HDR Gameplay - (Playtest)
+
+Special thanks to 5minlab Corp for the code. [...] As an Operator of the World Phasebound Control Authority (WPCA) Korea Branch, you will stand against supernatural phenomena twisted into forms. Armed with the Core Interferometer, dive into the containment zones for the eternal safety of mankind!
+Engage in fierce battles against Phasebound Horrors—anomalous entities that defy the very laws of modern logic and physical reality.
+Experience raw catharsis as you overcome unpredictable threats and overwhelming scales. [...] WPCA: World Phasebound Control Authority (PS5 Pro) 4K 60FPS HDR Gameplay - (Playtest 
+
+WPCA: World Phasebound Control Authority PS5 Pro Full Demo
+- Author: FA GAMEZ
+- Channel: 
+- Published: 2026-12-12
+- View count: 1,180 views",,"gameplay, demo",40,medium,"Exact title match (+20); Keywords ['gameplay', 'demo'] (+20)",general
+4455810,web_result,unknown_date,https://www.invenglobal.com/articles/29193/wpca-world-phasebound-control-authority-opens-recruitment-for-first-alpha-test,WPCA: World Phasebound Control Authority Opens Recruitment for First Alpha Test - Inven Global,"Prospective participants can apply on the official WPCA website until 9:00 PM on December 13, with final participants selected via lottery. As the game's first external test, this CAT will take place simultaneously on PC and console via Steam and PlayStation 5.
+
+Test participants will experience the core combat and progression systems through single-player and up to 3-player online co-op play. 5minlab plans to gather participant feedback and incorporate it into future development. [...] Along with the recruitment announcement, 5minlab released its second official trailer. The video features supernatural anomalies known as 'Phasebounds,' including 'Chrysos,' inspired by King Midas, and 'Red Mask,' drawn from urban legends. It also offers a look at experimental records from the underground containment room at the World Phasebound Control Authority's Seoul branch and field operatives active throughout Seoul, showcasing boss battles and wire-based action. [...] Players can navigate the battlefield three-dimensionally using wire equipment known as the 'Coordinate Fixer,' enhance weapons with materials collected from combat, and create their own custom builds to challenge even stronger Phasebounds.
+
+The second trailer can be viewed on the official WPCA YouTube channel. Additional information about the game will be shared on the official website, YouTube, Discord, and X.
+
+[\[Read Original\]]()
+
+Donghwi ""Kobee"" Kim",,"trailer, announcement",40,medium,"Exact title match (+20); Keywords ['trailer', 'announcement'] (+20)",general
+4455810,web_result,unknown_date,https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-red-mask-standard-spectrum-gameplay,WPCA: World Phasebound Control Authority ‘Red Mask Standard Spectrum’ gameplay,"# WPCA: World Phasebound Control Authority ‘Red Mask Standard Spectrum’ gameplay
+Seven minutes of footage.
+
+Sal Romano
+
+Nov 30 2026 / 4:30 AM EST
+
+3
+
+Image 1
+
+Publisher KRAFTON and developer 5minlab have released a seven-minute gameplay video for cooperative supernatural anomaly containment hunting action game _WPCA: World Phasebound Control Authority_ showcasing combat against the Red Mask Standard Spectrum boss. [...] _WPCA: World Phasebound Control Authority_ is due out for PlayStation 5 and PC via Steam in 2028. A a closed alpha test will run for both PlayStation 5 and PC from December 16 to 22. Registration is available now via the official website.
+
+Watch the footage below.
+
+Video 1
+
+0:00 / 0:00 Skip Ad
+
+Video 2
+
+Video 3
+
+Video 4
+
+## Field Report #002: Full Combat Gameplay
+
+Video 5
+*   PlayStation
+*   PS5
+*   PC
+*   Multiplayer
+*   Co-Op
+*   RPG
+*   Action RPG
+*   Clips
+*   Gameplay",,gameplay,40,medium,Exact title match (+20); Keywords ['gameplay'] (+20),general
+4455810,web_result,unknown_date,https://www.youtube.com/watch?v=A_MZzmizdF4,WPCA: World Phasebound Control Authority - World Trailer | Field Report 001,"# WPCA: World Phasebound Control Authority - World Trailer / Field Report 001
+WPCA is an anomaly containment hunting action game. As an Operator of the Korea Branch, track down supernatural anomalies called Phasebounds, contain them, then craft weapons and refine your build to take on stronger ones. [...] ▶ Closed Alpha Test — sign up now
+Apply at 
+• Sign-ups close: Dec 13, 12:00 AM (UTC−12)
+• Draw: Dec 14, 12:00 PM - Dec 15, 12:00 AM — selected applicants receive a Steam or PlayStation test key by email
+• Test period: Dec 15, 12:00 PM – Dec 22, 12:00 AM
+
+▶ Wishlist on Steam
+
+▶ PlayStation Store
+
+▶ Join the community
+Discord:   / discord  
+X: 
+
+#WPCA #HuntingAction #ClosedAlpha #Steam #PS5
+
+_____________________________________________________________________
+ [...] WPCA는 상식으로 설명할 수 없는 이상현상 '허구'를 찾아 격리하는 이상현상 진압 헌팅 액션 게임입니다. 세계허구관리연맹 한국 지부의 실무 요원이 되어, 허구를 진압하여 얻은 재료로 무기와 빌드를 강화해 더 강한 허구에 도전하세요.
+
+▶ 클로즈 알파 테스트 참가 신청
+
+• 신청 마감: 12월 13일 오후 9시
+• 추첨: 12월 15일 오전 9시 ~ 오후 9시 — 당첨자에게 Steam·PlayStation 테스트 키를 메일로 보내드립니다
+• 테스트 기간: 12월 16일 오전 9시 ~ 22일 오후 9시
+
+▶ Steam 위시리스트
+
+▶ PlayStation Store
+
+▶ 커뮤니티
+Discord:   / discord  
+X: 
+
+#WPCA #헌팅액션 #클로즈알파 #Steam #PS5
+- Author: WPCA: World Phasebound Control Authority
+- Channel: 
+- Published: 2026-11-26
+- View count: 4,453 views",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+4455810,web_result,unknown_date,https://game8.co/articles/release-dates/wpca-world-phasebound-control-authority-release-date-and-time,WPCA: World Phasebound Control Authority Release Date and Time｜Game8,"Image
+
+WPCA: World Phasebound Control Authority is an upcoming multiplayer boss-hunting game from KRAFTON. Read on to learn about its release date, its platforms, and its announcement history.
+
+## WPCA: World Phasebound Control Authority Release Date and Time
+
+### Releasing 2028
+
+Three hunters face off against a shadow monster
+
+WPCA: World Phasebound Control Authority is releasing on 2028 for PS5 and PC via Steam. We’ll be sure to update this article when more information comes out! [...] Scroll horizontally to see the full table.
+
+## WPCA: World Phasebound Control Authority Overview
+
+WPCA: World Phasebound Control Authority is a supernatural multiplayer action game where players defend the city from the paranormal entities called Phasebound Horrors. Customize Hunters with different builds and dive into the containment zone to hunt these anomalies solo or with two other players. [...] 
+# Announcement History
+## September 3, 2026 / Gameplay Trailer @ State of Play
+WPCA: World Phasebound Control Authority reveals a gameplay trailer at Sony's State of Play.
+
+## WPCA: World Phasebound Control Authority Similar Games
+
+(opens in a new tab)Game8 Games
+
+Scroll horizontally to see the full table.",,"trailer, gameplay, announcement, release date",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay', 'announcement', 'release date'] (+20)",general
+4455810,web_result,unknown_date,https://gamingbolt.com/wpca-world-phasebound-control-authority-is-a-new-co-op-hunting-game-for-to-pc-and-ps5,WPCA: World Phasebound Control Authority is a New Co-Op Hunting Game For to PC and PS5,"wpca world phasebound control authority
+
+Developer 5minlab and publisher Krafton have unveiled a new action game – WPCA: World Phasebound Control Authority. The title was unveiled during Sony’s recent State of Play showcase with a trailer, which you can check out below, and is being developed for PC and PS5. It doesn’t yet have a release date.",,"trailer, release date, showcase",40,medium,"Exact title match (+20); Keywords ['trailer', 'release date', 'showcase'] (+20)",general
+4455810,web_result,unknown_date,https://www.techtroduce.com/wpca-world-phasebound-control-authority-ps5-pc,WPCA: World Phasebound Control Authority Announced for PS5 and PC - Techtroduce,"# WPCA: World Phasebound Control Authority Announced for PS5 and PC
+KRAFTON and 5minlab have revealed WPCA: World Phasebound Control Authority, a new supernatural action RPG coming to PlayStation 5 and PC. Sony confirmed during its September 3 State of Play that the PS5 version is planned for 2028, while the game’s Steam page currently lists its PC release date as to be announced. WPCA combines large-scale monster hunting with fast combat, character customization and support for solo or three-player online co-op. [...] 5minlab is a KRAFTON subsidiary whose previous work includes Smash Legends, but WPCA represents a significantly different project in scale and structure. The studio has been staffing development positions specifically for World Phasebound Control Authority, while KRAFTON is listed alongside 5minlab as a publisher on the game’s Steam presence. The project expands KRAFTON’s lineup with a new internally developed IP rather than an established franchise. [...] WPCA: World Phasebound Control Authority is currently confirmed for PlayStation 5 and PC, with the PS5 version targeted for 2028. Its first major showing establishes a boss-focused action RPG centered on supernatural containment missions, customizable weapons and flexible three-player co-op, with 5minlab planning to reveal more about its distorted version of Seoul as development continues.
+
+Share.   Facebook   Twitter   Pinterest   [LinkedIn](",,release date,40,medium,Exact title match (+20); Keywords ['release date'] (+20),general
+4455810,web_result,unknown_date,https://gamingbolt.com/wpca-world-phasebound-control-authority-is-a-new-co-op-hunting-game-for-to-pc-and-ps5,WPCA: World Phasebound Control Authority is a New Co-Op Hunting Game For to PC and PS5,"wpca world phasebound control authority
+
+Developer 5minlab and publisher Krafton have unveiled a new action game – WPCA: World Phasebound Control Authority. The title was unveiled during Sony’s recent State of Play showcase with a trailer, which you can check out below, and is being developed for PC and PS5. It doesn’t yet have a release date. [...] Players take on the role of a Containment Agent for the eponymous World Phasebound Control Authority at its Seoul branch. In this role, players will take on supernatural phenomena that take on bizarre and twisted forms. To deal with this, players will have access to the Core Interferometer, allowing them to dive into containment zones to vanquish these threats. [...] Along with single-player content, WPCA: World Phasebound Control Authority will also offer co-op gameplay for up to three-player parties. The structure is noted as not requiring pre-made parties or strict roles among the players, which also hints at similarities with Capcom’s Monster Hunter franchise.",,"trailer, gameplay, release date, showcase",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay', 'release date', 'showcase'] (+20)",general
+4455810,web_result,unknown_date,https://noisypixel.net/wpca-world-phasebound-control-authority-closed-alpha-december-16-22,WPCA: World Phasebound Control Authority Closed Alpha Runs December 16–22 On PS5 And PC,"Publisher Krafton and developer 5minlab released a new trailer for their cooperative supernatural anomaly containment hunting action game, WPCA: World Phasebound Control Authority, and announced a closed alpha test from December 16 through December 22, 2026, on PlayStation 5 and PC via Steam.
+
+Registration for the closed alpha is currently available through the official website. [...] WPCA: World Phasebound Control Authority has players become Operators working for the organization’s Korea Branch. Their primary responsibility is to track down supernatural entities known as Phasebounds, confront them, and contain the threats they pose.
+
+After containing anomalies, players can craft weapons and refine their builds to prepare for increasingly powerful Phasebounds.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+4455810,web_result,unknown_date,https://www.theteamsfinder.com/en/blog/wpca-world-phasebound-control-authority-closed-alpha-dec-16-22-2026,WPCA: World Phasebound Control Authority Closed Alpha… | Teams Finder,"# WPCA: World Phasebound Control Authority Closed Alpha Dec 16-22
+KRAFTON and 5minlab released a new WPCA trailer and announced a closed alpha on PS5 and PC from December 16 to 22. Registration is open now.
+
+WPCA: World Phasebound Control Authority is moving closer to players. Publisher KRAFTON and developer 5minlab have released a new trailer for this cooperative anomaly containment hunting action game, and a closed alpha test is set to run on PlayStation 5 and PC from December 16 to 22. Registration is already open on the official website. [...] 
+
+## What the Trailer Shows
+The trailer introduces the game's world and its premise. You play as an Operator of the Korea Branch, tracking down supernatural anomalies called Phasebounds. Once found, they must be contained, and you craft weapons and refine your build to take on stronger ones.
+
+## Alpha Test and Release Plans
+
+The closed alpha gives interested players an early look at the hunting loop on both platforms. The full game is due out on PlayStation 5 and PC via Steam in 2028.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+4455810,web_result,unknown_date,https://wisevoter.com/world/2026/11/27/wpca-phasebound-trailer-closed-alpha-playtest,WPCA Phasebound Hunter Game Gets New Trailer and Alpha | Wisevoter,"# Phasebound Hunter Game Shows New Trailer
+WPCA: World Phasebound Control Authority, first shown at September's State of Play, has released a new trailer showcasing its world and premise. A closed alpha playtest runs December 16-22 on PC and PS5, with release scheduled for 2028.
+
+## Why it matters
+
+The trailer and playtest give players an early look at a hack-and-slash action game built around hunting supernatural entities. Early testing will shape how the game develops before its scheduled launch.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+4455810,web_result,unknown_date,https://it.ign.com/wpca-world-phasebound-control-authority/227819/wpca-world-phasebound-control-authority-e-un-nuovo-gioco-dazione-cooperativo-per-ps5-e-pc,WPCA: World Phasebound Control Authority è un nuovo gioco d'azione cooperativo per PS5 e PC,"# WPCA: World Phasebound Control Authority è un nuovo gioco d'azione cooperativo per PS5 e PC
+## Primo trailer dell'avventura di Krafton.
+Il titolo è stato mostrato durante l'ultimo State of Play con un trailer che ha offerto un primo assaggio dell'ambientazione e del sistema di combattimento. Al momento non è stata ancora annunciata una data d'uscita. I giocatori vestiranno i panni di un agente della World Phasebound Control Authority, impegnato nella sede di Seoul a contrastare fenomeni soprannaturali che assumono forme sempre più bizzarre e inquietanti. [...] Il gameplay sarà incentrato su combattimenti hack and slash e permetterà di utilizzare diversi personaggi e armi, ciascuno caratterizzato da abilità e stili di gioco specifici. Per affrontare le Phasebound Horrors, entità anomale capaci di sfidare le leggi della realtà fisica e della logica moderna, sarà necessario individuarne i punti deboli e sfruttare al meglio le proprie capacità, concatenando combo spettacolari. [...] Il sistema di progressione permetterà inoltre di utilizzare i materiali ottenuti durante gli scontri per creare potenziamenti destinati alle armi.
+
+Oltre alla componente singleplayer, WPCA: World Phasebound Control Authority includerà anche una modalità cooperativa per gruppi fino a tre giocatori. L'esperienza non richiederà necessariamente di formare una squadra preimpostata e non imporrà ruoli rigidi ai partecipanti, lasciando maggiore libertà nella composizione del gruppo.",,"trailer, gameplay",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay'] (+20)",general
+4455810,web_result,unknown_date,https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-world-trailer-closed-alpha-test-set-for-december-16-to-22,"WPCA: World Phasebound Control Authority ‘World’ trailer, closed alpha test set for December 16 to 22","# WPCA: World Phasebound Control Authority ‘World’ trailer, closed alpha test set for December 16 to 22
+1
+
+Image 1
+
+Publisher KRAFTON and developer 5minlab have released a new trailer for cooperative supernatural anomaly containment hunting action game _WPCA: World Phasebound Control Authority_ introducing the game’s world, as well as announced that a closed alpha test will run for both PlayStation 5 and PC from December 16 to 22. Registration is available now via the official website. [...] “[_WPCA: World Phasebound Control Authority_] is an anomaly containment hunting action game,” reads the trailer description. “As an Operator of the Korea Branch, track down supernatural anomalies called Phasebounds, contain them, then craft weapons and refine your build to take on stronger ones.”
+
+_WPCA: World Phasebound Control Authority_ is due out for PlayStation 5 and PC via Steam in 2028.
+
+Video 1
+
+0:00 / 0:00 Skip Ad
+
+Watch the trailer below.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+4455810,web_result,unknown_date,https://it.ign.com/wpca-world-phasebound-control-authority/227819/wpca-world-phasebound-control-authority-e-un-nuovo-gioco-dazione-cooperativo-per-ps5-e-pc,WPCA: World Phasebound Control Authority è un nuovo gioco d'azione cooperativo per PS5 e PC,"# WPCA: World Phasebound Control Authority è un nuovo gioco d'azione cooperativo per PS5 e PC
+## Primo trailer dell'avventura di Krafton.
+Il titolo è stato mostrato durante l'ultimo State of Play con un trailer che ha offerto un primo assaggio dell'ambientazione e del sistema di combattimento. Al momento non è stata ancora annunciata una data d'uscita. I giocatori vestiranno i panni di un agente della World Phasebound Control Authority, impegnato nella sede di Seoul a contrastare fenomeni soprannaturali che assumono forme sempre più bizzarre e inquietanti. [...] Il gameplay sarà incentrato su combattimenti hack and slash e permetterà di utilizzare diversi personaggi e armi, ciascuno caratterizzato da abilità e stili di gioco specifici. Per affrontare le Phasebound Horrors, entità anomale capaci di sfidare le leggi della realtà fisica e della logica moderna, sarà necessario individuarne i punti deboli e sfruttare al meglio le proprie capacità, concatenando combo spettacolari. [...] Il sistema di progressione permetterà inoltre di utilizzare i materiali ottenuti durante gli scontri per creare potenziamenti destinati alle armi.
+
+Oltre alla componente singleplayer, WPCA: World Phasebound Control Authority includerà anche una modalità cooperativa per gruppi fino a tre giocatori. L'esperienza non richiederà necessariamente di formare una squadra preimpostata e non imporrà ruoli rigidi ai partecipanti, lasciando maggiore libertà nella composizione del gruppo.",,"trailer, gameplay",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay'] (+20)",general
+4455810,web_result,unknown_date,https://gamingbolt.com/wpca-world-phasebound-control-authority-is-a-new-co-op-hunting-game-for-to-pc-and-ps5,WPCA: World Phasebound Control Authority is a New Co-Op Hunting Game For to PC and PS5,"Players take on the role of a Containment Agent for the eponymous World Phasebound Control Authority at its Seoul branch. In this role, players will take on supernatural phenomena that take on bizarre and twisted forms. To deal with this, players will have access to the Core Interferometer, allowing them to dive into containment zones to vanquish these threats. [...] The core gameplay will involve hack-and-slash combat, and the trailer has indicated that players will have access to a variety of weapons and characters, each with their own abilities, that match their play style. The Phasebound Horrors of the game are described as being “anomalous entities that defy the very laws of modern logic and physical reality,” which would hint at them being quite ferocious encounters. [...] Along with single-player content, WPCA: World Phasebound Control Authority will also offer co-op gameplay for up to three-player parties. The structure is noted as not requiring pre-made parties or strict roles among the players, which also hints at similarities with Capcom’s Monster Hunter franchise.",,"trailer, gameplay",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay'] (+20)",general
+4455810,web_result,unknown_date,https://noisypixel.net/wpca-world-phasebound-control-authority-closed-alpha-december-16-22,WPCA: World Phasebound Control Authority Closed Alpha Runs December 16–22 On PS5 And PC,"Publisher Krafton and developer 5minlab released a new trailer for their cooperative supernatural anomaly containment hunting action game, WPCA: World Phasebound Control Authority, and announced a closed alpha test from December 16 through December 22, 2026, on PlayStation 5 and PC via Steam.
+
+Registration for the closed alpha is currently available through the official website. [...] WPCA: World Phasebound Control Authority has players become Operators working for the organization’s Korea Branch. Their primary responsibility is to track down supernatural entities known as Phasebounds, confront them, and contain the threats they pose.
+
+After containing anomalies, players can craft weapons and refine their builds to prepare for increasingly powerful Phasebounds.",,trailer,40,medium,Exact title match (+20); Keywords ['trailer'] (+20),general
+4455810,web_result,unknown_date,https://www.gematsu.com/games/wpca-world-phasebound-control-authority,WPCA: World Phasebound Control Authority,"# WPCA: World Phasebound Control Authority
+PublisherKRAFTON
+
+Developer5minlab
+
+GenresCo-OpAction RPG
+
+Release DatesWorldwide  
+2028
+
+Korean Title 세계허구관리연맹 : WPCA
+
+Social MediaTwitterYouTubeDiscord
+
+BuyPlayStation StoreSteam
+
+_WPCA: World Phasebound Control Authority_ is a cooperative action role-playing video game developed by 5minlab and published by KRAFTON.
+
+About
+
+“The world is not repeated. The mystery is not defined. The growth does not communicate. The chaos is not aligned.” [...] 
+# WPCA: World Phasebound Control Authority News
+## WPCA: World Phasebound Control Authority ‘Red Mask Standard Spectrum’ gameplay
+Nov 26 2026 / 7:05 PM EST1
+
+## WPCA: World Phasebound Control Authority ‘World’ trailer, closed alpha test set for December 16 to 22
+
+Publisher KRAFTON and developer 5minlab have released a new trailer for cooperative supernatural anomaly containment …
+
+Image 4
+*   PC
+*   PS5 [...] 
+Sep 3 2026 / 10:16 AM EST4
+
+## Co-op anomaly hunting action game WPCA: World Phasebound Control Authority announced for PS5, PC
+
+Publisher KRAFTON and developer 5minlab have announced cooperative supernatural anomaly containment hunting action game WPCA: …",,"trailer, gameplay, release date",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay', 'release date'] (+20)",general
+4455810,web_result,unknown_date,https://gamingbolt.com/wpca-world-phasebound-control-authority-is-a-new-co-op-hunting-game-for-to-pc-and-ps5,WPCA: World Phasebound Control Authority is a New Co-Op Hunting Game For to PC and PS5,"wpca world phasebound control authority
+
+Developer 5minlab and publisher Krafton have unveiled a new action game – WPCA: World Phasebound Control Authority. The title was unveiled during Sony’s recent State of Play showcase with a trailer, which you can check out below, and is being developed for PC and PS5. It doesn’t yet have a release date. [...] Players take on the role of a Containment Agent for the eponymous World Phasebound Control Authority at its Seoul branch. In this role, players will take on supernatural phenomena that take on bizarre and twisted forms. To deal with this, players will have access to the Core Interferometer, allowing them to dive into containment zones to vanquish these threats. [...] The core gameplay will involve hack-and-slash combat, and the trailer has indicated that players will have access to a variety of weapons and characters, each with their own abilities, that match their play style. The Phasebound Horrors of the game are described as being “anomalous entities that defy the very laws of modern logic and physical reality,” which would hint at them being quite ferocious encounters.",,"trailer, gameplay, release date, showcase",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay', 'release date', 'showcase'] (+20)",general
+4455810,web_result,unknown_date,https://gamingbolt.com/wpca-world-phasebound-control-authority-is-a-new-co-op-hunting-game-for-to-pc-and-ps5,WPCA: World Phasebound Control Authority is a New Co-Op Hunting Game For to PC and PS5,"wpca world phasebound control authority
+
+Developer 5minlab and publisher Krafton have unveiled a new action game – WPCA: World Phasebound Control Authority. The title was unveiled during Sony’s recent State of Play showcase with a trailer, which you can check out below, and is being developed for PC and PS5. It doesn’t yet have a release date.",,"trailer, release date, showcase",40,medium,"Exact title match (+20); Keywords ['trailer', 'release date', 'showcase'] (+20)",general
+4455810,web_result,unknown_date,https://www.gematsu.com/games/wpca-world-phasebound-control-authority,WPCA: World Phasebound Control Authority,"# WPCA: World Phasebound Control Authority
+PublisherKRAFTON
+
+Developer5minlab
+
+GenresCo-OpAction RPG
+
+Release DatesWorldwide  
+2028
+
+Korean Title 세계허구관리연맹 : WPCA
+
+Social MediaTwitterYouTubeDiscord
+
+BuyPlayStation StoreSteam
+
+_WPCA: World Phasebound Control Authority_ is a cooperative action role-playing video game developed by 5minlab and published by KRAFTON.
+
+About
+
+“The world is not repeated. The mystery is not defined. The growth does not communicate. The chaos is not aligned.” [...] 
+# WPCA: World Phasebound Control Authority News
+## WPCA: World Phasebound Control Authority ‘Red Mask Standard Spectrum’ gameplay
+Nov 26 2026 / 7:05 PM EST1
+
+## WPCA: World Phasebound Control Authority ‘World’ trailer, closed alpha test set for December 16 to 22
+
+Publisher KRAFTON and developer 5minlab have released a new trailer for cooperative supernatural anomaly containment …
+
+Image 4
+*   PC
+*   PS5 [...] 
+Sep 3 2026 / 10:16 AM EST4
+
+## Co-op anomaly hunting action game WPCA: World Phasebound Control Authority announced for PS5, PC
+
+Publisher KRAFTON and developer 5minlab have announced cooperative supernatural anomaly containment hunting action game WPCA: …",,"trailer, gameplay, release date",40,medium,"Exact title match (+20); Keywords ['trailer', 'gameplay', 'release date'] (+20)",general
+4455810,web_result,unknown_date,https://steamdb.info/app/4455810,WPCA: World Phasebound Control Authority · SteamDB,"# WPCA: World Phasebound Control Authority
+|  |  |
+|---|---|
+| App ID | 4455810 |
+| App Type | Game |
+| Developer | 5minlab Corp. |
+| Publisher | 5minlab Corp. |
+| Supported Systems | Windows |
+| Last Changenumber | 41922771 |
+| Last Record Update | 7 December 2026 – 11:11:37 UTC ( |
+| Release Date | To be announced |",,release date,40,medium,Exact title match (+20); Keywords ['release date'] (+20),general
+4455810,steam_news,inside_extended_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302237388,WPCA — Closed Alpha Test Coming Soon,,"Hello, everyone. We're the WPCA team.The WPCA closed alpha test is coming soon. We'll share more details in November.If WPCA has caught your interest, consider adding it to your wishlist and following the game.※ The image shown is early design material and may differ from the final game.▶ Official X",,35,medium,Inside extended window (+15); Official Steam News (+20),
+4455810,web_result,unknown_date,https://www.instagram.com/reel/Dc_hJNqoLlm,Instagram,"officialgamegil's profile picture
+
+officialgamegil
+
+•
+
+Follow
+
+Original audio
+
+officialgamegil's profile picture
+
+officialgamegil
+
+WPCA: World Phasebound Control Authority is an upcoming action RPG where you become a Containment Agent fighting supernatural entities known as Phasebound Horrors. Enter containment zones and take on massive, unpredictable bosses while using stylish abilities that can exploit weaknesses, manipulate space and time, and reposition enemies.",,,25,weak,Social Index (+5); Exact title match (+20),general
+4455810,social_post,unknown_date,https://www.instagram.com/reel/DgQOO3oOIXz,"Zoadle on Instagram: ""WPCA: WORLD PHASEBOUND CONTROL AUTHORITY A stylish co-op hunting action game set in a quarantined Se…""","# Zoadle on Instagram: ""WPCA: WORLD PHASEBOUND CONTROL AUTHORITY A stylish co-op hunting action game set in a quarantined Se…""
+
+WPCA: WORLD PHASEBOUND CONTROL AUTHORITY
+
+A stylish co-op hunting action game set in a quarantined Seoul, where supernatural horrors inspired by myths and ghost stories have become reality. Join the WPCA as a rookie containment agent, take on enormous monsters and build your arsenal from the remains of defeated creatures. [...] 
+- Battle giant supernatural bosses in fast paced hunting encounters.
+- Team up with up to three players or take on monsters solo.
+- Use wire based equipment to launch, pull and reposition yourself across the battlefield.
+- Exploit enemy weaknesses with stylish combat abilities.
+- Salvage monster remains to craft weapons and equipment.
+- Create customised builds using different weapons, skills, passives and gear. [...] 
+Developer: 5minlab Corp.
+Publisher: 5minlab Corp.
+Release: 2028
+Platforms: PC (Steam), PlayStation 5
+
+Wishlist on Steam! | This post is NOT sponsored.
+
+#WPCA #WorldPhaseboundControlAuthority #IndieGames #Gaming #ActionGames
+
+[Image: Video by Zoadle on November 27, 2026. May be a cartoon of text.]",,,25,weak,Social Index (+5); Exact title match (+20),social
+4455810,social_post,unknown_date,https://yelzkizi.org/wpca-world-phasebound-control-authority-20-bosses,WPCA World Phasebound Control Authority: 20 Epic Bosses,"# WPCA World Phasebound Control Authority Brings Supernatural Hunting to Seoul
+### In This Article (7 sections)
+
+WPCA: World Phasebound Control Authority is an upcoming supernatural hunting action game from South Korean developer 5minlab, a KRAFTON studio. Publicly revealed in September 2026, the game places players inside a fictional organisation responsible for investigating, containing, and eliminating bizarre supernatural entities known as Phasebounds. [...] Players become Containment Agents assigned to the Authority’s Seoul Branch, where they investigate incidents involving escaped or dangerous anomalies and confront supernatural threats to ordinary reality. Announced for PlayStation 5 and PC via Steam with a broad 2028 release window, WPCA combines urban fantasy and containment fiction with repeated boss hunts, material collection, equipment crafting, and character progression. [...] The Authority headquarters is intended to help communicate that setting through a tall, explorable building where players can discover information about the organisation and its anomalies. Rather than functioning only as a mission menu, the headquarters will provide opportunities for exploration and lore focused activities, contrasting with combat missions designed to minimise lengthy travel and concentrate on the Phasebound encounter itself.",,,25,weak,Social Index (+5); Exact title match (+20),social
+4455810,social_post,unknown_date,https://www.play-asia.com/en/wpca-world-phasebound-control-authority/13/70kej9,WPCA: World Phasebound Control Authority for PlayStation 5,"# Offers
+WPCA: World Phasebound Control Authority is an urban-fantasy action RPG that places players in a supernatural version of Seoul, where strange phenomena known as Phasebound Horrors threaten the stability of reality. As a Containment Agent of the World Phasebound Control Authority's Seoul Branch, players venture into containment zones equipped with specialized equipment to confront these mysterious and powerful entities.",,,25,weak,Social Index (+5); Exact title match (+20),social
+4455810,social_post,unknown_date,https://m.blog.naver.com/pluto_hadeath/224400264545,국내 게임 [ 세계허구관리연맹 WPCA ] 첫 공개 및 현재 나온 정보 모음 : 네이버 블로그,"> 글 썸네일
+
+> 첫 공개 PV
+
+> 현재 정보 총정리
+
+세계허구관리연맹: WPCA 총정리 – 서울 배경 괴수 격리 액션 RPG, 2028년 출시 예정
+
+크래프톤과 5민랩의 신작 세계허구관리연맹: WPCA는 서울을 배경으로 현실을 침식하는 초자연적 존재 ‘허구’를 격리하는 어반 판타지 액션 RPG다. 2028년 PC와 PS5 출시 예정이며 보스 러시, 스타일리시 액션, 장비 제작, 빌드 커스터마이즈, 최대 3인 협동 플레이를 지원한다.
+
+​
+
+세계허구관리연맹: WPCA는 어떤 게임인가?
+
+세계허구관리연맹: WPCA는 대한민국 서울을 무대로 현실 세계를 침식하는 초자연적 현상과 거대한 괴수를 상대하는 어반 판타지 괴수 격리 액션 RPG다.
+
+영문 제목은 WPCA: World Phasebound Control Authority이며, 국내에서는 공식적으로 ‘세계허구관리연맹: WPCA’라는 이름을 사용한다.",,,25,weak,Social Index (+5); Exact title match (+20),social
+4455810,steam_news,outside_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067942700,WPCA — Notes in the Elevator,,"An elevator wall covered in handwritten notes.There's a lot to take in here: the notes, the floor number, even the reflection.Tell us what you notice.We'll keep sharing more glimpses of the world Containment Agents step into.Wishlist WPCA now.※ Images shown are early design materials and may differ ",,20,weak,Official Steam News (+20),
+4455810,steam_news,outside_window,https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262703662,WPCA — Welcome to Seoul,,"Since our reveal, we've introduced some of WPCA's combat and the Phasebound Horrors. This time, we're showing a little more of where it all takes place. WPCA is set in Seoul, South Korea — where familiar streets and everyday spaces become the backdrop to encounters with the Phasebound Horrors. Wishl",,20,weak,Official Steam News (+20),
+4455810,web_result,unknown_date,https://store.steampowered.com/app/4455810/WPCA_World_Phasebound_Control_Authority?l=vietnamese&snr=1_1056_4_1056_curator-tabs&curator_clanid=45050999,WPCA: World Phasebound Control Authority trên Steam,"As a Operator of the World Phasebound Control Authority (WPCA) Korea Branch, you will stand against supernatural phenomena twisted into bizarre forms. Armed with the Core Interferometer, dive into the containment zones for the eternal safety of mankind!
+
+Epic Boss Rush
+
+Engage in fierce battles against Phasebound Horrors—anomalous entities that defy the very laws of modern logic and physical reality.
+
+Experience raw catharsis as you overcome unpredictable threats and overwhelming scales. [...] Ultimate Stylish Action
+
+Unleash spectacular maneuvers that tear through space and seize time itself.
+
+Instantly exploit enemy weaknesses or drag massive beasts to your desired position to neutralize them.
+
+Strategic Growth & Customization
+
+Craft powerful Interferometer Weapons using remains salvaged from fallen monsters.
+
+Build your ultimate combat loadout through a deep combination of weapon mechanics, skills, various passives, and randomized gear options. [...] Solo or Co-op Hunting (3-Player Co-op)
+
+No need for pre-made parties or strict roles.
+
+The only thing that matters is your performance on the battlefield.
+
+Seamlessly switch between solo and co-op play to annihilate your enemies whenever you choose.
+
+Nhà phát triển mô tả cách trò chơi của họ dùng nội dung sáng tạo bởi AI như sau:",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://steamcommunity.com/app/4455810,Steam Community :: WPCA: World Phasebound Control Authority,"Test keys: emailed to winners on a rolling basis, Dec 14 (Mon), 12:00 – Dec 15 (Tue), 00:00
+
+CAT: Dec 15 (Tue), 12:00 – Dec 22 (Tue), 00:00
+
+Platforms: PC (Steam), PlayStation 5
+
+In UTC: sign-ups Nov 27 00:00 – Dec 13 12:00 · keys Dec 15 00:00 – 12:00 · CAT Dec 16 00:00 – Dec 22 12:00 [...] Apply on our official website: answer a short survey, enter your email, and choose your platform. Winners are chosen by random draw and receive a test key for their selected platform by email.  
+📝 Apply for the CAT\[wpca.dev]
+
+We're opening the doors early, on purpose.  
+This CAT is your first chance to experience WPCA's core hunting action and help us improve it with your hands-on feedback. [...] This is a very early alpha with only the foundations in place: bugs and technical issues may occur, most systems are unfinished, and much of the game will change.  
+But we want you in the fight from the start. Your honest feedback will help shape what WPCA becomes, and we're committed to building a better WPCA with you.  
+Wishlist and follow WPCA on Steam to support us!  
+— Team Canary
+
+Hello, everyone. We're the WPCA team.",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://store.steampowered.com/app/4455810/WPCA_World_Phasebound_Control_Authority?l=spanish,«WPCA: World Phasebound Control Authority» en Steam,"As a Operator of the World Phasebound Control Authority (WPCA) Korea Branch, you will stand against supernatural phenomena twisted into bizarre forms. Armed with the Core Interferometer, dive into the containment zones for the eternal safety of mankind!
+
+Epic Boss Rush
+
+Engage in fierce battles against Phasebound Horrors—anomalous entities that defy the very laws of modern logic and physical reality.
+
+Experience raw catharsis as you overcome unpredictable threats and overwhelming scales. [...] Ultimate Stylish Action
+
+Unleash spectacular maneuvers that tear through space and seize time itself.
+
+Instantly exploit enemy weaknesses or drag massive beasts to your desired position to neutralize them.
+
+Strategic Growth & Customization
+
+Craft powerful Interferometer Weapons using remains salvaged from fallen monsters.
+
+Build your ultimate combat loadout through a deep combination of weapon mechanics, skills, various passives, and randomized gear options. [...] Solo or Co-op Hunting (3-Player Co-op)
+
+No need for pre-made parties or strict roles.
+
+The only thing that matters is your performance on the battlefield.
+
+Seamlessly switch between solo and co-op play to annihilate your enemies whenever you choose.
+
+Puedes usar este creador de widgets para generar un fragmento de código HTML que puede insertarse en tu sitio web para permitir que los usuarios compren este producto en Steam fácilmente.",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://www.youtube.com/watch?v=F_sO9NjVcwU,The phase is shifting: WPCA [ World Phasebound Control Authority ] Official Announcement Trailer,"# The phase is shifting: WPCA [ World Phasebound Control Authority ] Official Announcement Trailer
+The phase is shifting as the World Phasebound Control Authority prepares for battle. Witness the intensity of this all-new supernatural anomaly containment hunting action game.
+
+“The world does not repeat. The mysterious cannot be defined. Growth does not communicate. Chaos cannot be aligned.” [...] As a Containment Agent of the World Phasebound Control Authority (WPCA) Seoul Branch, you will face “Phasebounds”—monstrous, twisted anomalies. Arm yourself with an optimized end-game build of weapons, armor, and skills, and dive into the containment zone for the everlasting safety of humanity.
+
+▶ Official X: 
+▶ Discord:   / discord  
+▶ Steam: 
+▶ PlayStation:
+- Author: RyzingENT Gaming
+- Channel: 
+- Published: 2026-09-05
+- View count: 397 views",,"trailer, announcement",20,weak,"Keywords ['trailer', 'announcement'] (+20)",general
+4455810,web_result,unknown_date,https://yelzkizi.org/wpca-world-phasebound-control-authority-20-bosses,WPCA World Phasebound Control Authority: 20 Epic Bosses,"# WPCA World Phasebound Control Authority Brings Supernatural Hunting to Seoul
+Players become Containment Agents assigned to the Authority’s Seoul Branch, where they investigate incidents involving escaped or dangerous anomalies and confront supernatural threats to ordinary reality. Announced for PlayStation 5 and PC via Steam with a broad 2028 release window, WPCA combines urban fantasy and containment fiction with repeated boss hunts, material collection, equipment crafting, and character progression. [...] Yelzkizi wpca world phasebound control authority: 2028 release, gameplay and co-op explained
+
+## WPCA Boss Hunts, Stylish Combat, Weapons, and Character Progression
+
+Boss rush gameplay sits at the centre of WPCA’s structure. Players begin at the Authority headquarters, prepare their builds, and select missions before entering containment zones through a device called the Core Interferometer. [...] These missions prioritise confronting a Phasebound rather than travelling through long environments and fighting unrelated groups of ordinary enemies. After completing a hunt, players return to headquarters to manage equipment, craft upgrades, conduct research, and choose their next target according to the resources their build requires.",,gameplay,20,weak,Keywords ['gameplay'] (+20),general
+4455810,web_result,unknown_date,https://gnn.gamer.com.tw/detail.php?sn=315759,都市怪談狩獵新作《世界虛幻管理聯盟：WPCA》12 月中展開首度 Alpha 測試 新公開預告影片《WPCA: World Phasebound Control Authority》 - 巴哈姆特,"KRAFTON 今日宣布，旗下研發團隊「5minlab」開發中的新款動作遊戲《
+
+世界虛幻管理聯盟：WPCA》（World Phasebound Control Authority ，以下簡稱《WPCA》）將於 12 月中展開名為「CAT 測試」的封閉 Alpha 測試，今日起啟動想要參與測試的玩家募集計畫，同時公開第二支官方預告影片。
+
+《
+
+世界虛幻管理聯盟：WPCA》是款以鎮壓詭異扭曲的異常現象「虛幻」為目的的狩獵動作遊戲，玩家將扮演「世界虛幻管理聯盟」韓國分部的外勤幹員，在首爾各地的隔離區域挑戰虛幻，運用武器、防具與技能，打造專屬於自己的終極配裝，為守護人類長久的安寧，深入隔離區域展開戰鬥。
+
+玩家在遊戲中可以運用鋼絲裝備「座標固定裝置」在戰場上以展現立體機動攻略敵人，並且運用戰鬥取得的素材來強化武器，打造專屬流派。
+
+本次新公開的預告影片中，展現取材自都市傳說的
+
+裂口女等虛幻樣貌，並且透過 WPCA 首爾分部遺留的紀錄，與成員在首爾各地鎮壓虛幻的身影，希望呈現出《WPCA》的世界觀： [...] 官方表示，《WPCA》今日起至 12 月 13 日展開測試報名，預定 12 月 16 日至 22 日首度舉辦 Alpha 測試。
+
+標籤：
+
+#動作
+
+#### 延伸報導
+
+在人群中偷偷做出怪異行為！新款躲貓貓遊戲《難掩異狀 OUTLIER》公開預告影片
+
+OLG ｜ 難掩異狀
+
+5
+
+《瑪奇英雄傳：反抗命運》確認登上 PS5 平台 最新劇情前導預告影片曝光
+
+多平台 ｜ 瑪奇英雄傳：反抗命運
+
+128
+
+韓國團隊類魂新作《Project Rabbit》釋出預告影片 血之女王玫瑰池沐浴畫面曝光
+
+PC ｜ Project Rabbit
+
+72
+
+《仁王 3》DLC 第二彈「天草大亂」12/17 發布 預告影片同步解禁
+
+多平台 ｜ 仁王 3
+
+29
+
+台灣團隊新作《奪天行》曝光開發初期預告影片 化身妖怪大將「飛廉」與姜子牙逆轉天命
+
+PC ｜ 奪天行
+
+45
+
+《魔女之泉》團隊新作《人偶之影》亮相 首支預告影片展示實機畫面與戰鬥系統
+
+多平台 ｜ 人偶之影：琵幽璃塔的故事 Shade of the Marionette: The Story of Piyorita
+
+53",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://store.playstation.com/en-tr/concept/10020541,WPCA: World Phasebound Control Authority,"* Latest
+* Collections
+* Deals
+* Subscriptions
+* Browse
+WPCA: World Phasebound Control Authority
+
+# WPCA: World Phasebound Control Authority
+
+KRAFTON, Inc.
+
+2028
+
+Releases on: 2028
+* PS Plus required for online play
+* In-game purchases optional
+* Supports up to 3 online players with PS Plus
+* Online play optional
+* 1 player
+* 3 online players
+* PS5 Version
+Vibration function and trigger effect supported (DualSense wireless controller)
+* PS5 Pro Enhanced
+View All [...] Release:
+:   2028
+
+Publisher:
+:   KRAFTON, Inc.
+
+Genres:
+:   Action
+
+© 2026 5minlab Corp. WPCA: World Phasebound Control Authority is a trademark of 5minlab Corp., in the U.S. and other countries.",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://automaton-media.com/en/news/stylish-anime-boss-rush-action-game-wpca-world-phasebound-control-authority-opens-sign-ups-for-closed-alpha-test,Stylish anime boss-rush action game WPCA: World Phasebound Control Authority opens sign-ups for closed alpha test - AUTOMATON WEST,"# Stylish anime boss-rush action game WPCA: World Phasebound Control Authority opens sign-ups for closed alpha test
+The test will run from December 16 to 22 on PC (Steam) and PS5, with sign-ups open as of today.
+
+WPCA: World Phasebound Control Authority
+
+KRAFTON has announced that its studio 5minlab will hold a closed alpha test for the upcoming action game WPCA: World Phasebound Control Authority. The test will run from December 16 to 22 on PC (Steam) and PS5, with sign-ups open as of today. [...] Updates on WPCA’s progress have been shared on social media since around March this year, before it was officially unveiled at Sony Interactive Entertainment’s State of Play Japan event in September. Now, the game’s first closed alpha test open to public applications has been scheduled to run from December 16 to December 22. [...] However, the developers emphasize that this is a very early-stage alpha build in which only the game’s basic foundations are in place. Most systems remain unfinished, and many aspects of the game are subject to change as development progresses. Feedback gathered from playtesters will be used to inform future development.
+
+WPCA: World Phasebound Control Authority is scheduled to launch for PC (Steam) and PS5 in 2028.",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://yelzkizi.org/wpca-world-phasebound-control-authority-20-bosses,WPCA World Phasebound Control Authority: 20 Epic Bosses,"# WPCA World Phasebound Control Authority Brings Supernatural Hunting to Seoul
+### In This Article (7 sections)
+
+WPCA: World Phasebound Control Authority is an upcoming supernatural hunting action game from South Korean developer 5minlab, a KRAFTON studio. Publicly revealed in September 2026, the game places players inside a fictional organisation responsible for investigating, containing, and eliminating bizarre supernatural entities known as Phasebounds. [...] Players become Containment Agents assigned to the Authority’s Seoul Branch, where they investigate incidents involving escaped or dangerous anomalies and confront supernatural threats to ordinary reality. Announced for PlayStation 5 and PC via Steam with a broad 2028 release window, WPCA combines urban fantasy and containment fiction with repeated boss hunts, material collection, equipment crafting, and character progression. [...] 
+# WPCA Release Window, PC Requirements, Cooperative Play, and Development Plans
+WPCA is officially scheduled for 2028, but an exact public launch date has not been announced. KRAFTON’s reveal information lists that year for PlayStation 5 and PC, while Steam currently displays “To be announced.” The most precise guidance comes from producer Seung chan Lee, who said in a",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://yelzkizi.org/wpca-world-phasebound-control-authority-20-bosses,WPCA World Phasebound Control Authority: 20 Epic Bosses,"# WPCA World Phasebound Control Authority Brings Supernatural Hunting to Seoul
+### In This Article (7 sections)
+
+WPCA: World Phasebound Control Authority is an upcoming supernatural hunting action game from South Korean developer 5minlab, a KRAFTON studio. Publicly revealed in September 2026, the game places players inside a fictional organisation responsible for investigating, containing, and eliminating bizarre supernatural entities known as Phasebounds. [...] Players become Containment Agents assigned to the Authority’s Seoul Branch, where they investigate incidents involving escaped or dangerous anomalies and confront supernatural threats to ordinary reality. Announced for PlayStation 5 and PC via Steam with a broad 2028 release window, WPCA combines urban fantasy and containment fiction with repeated boss hunts, material collection, equipment crafting, and character progression. [...] The Authority headquarters is intended to help communicate that setting through a tall, explorable building where players can discover information about the organisation and its anomalies. Rather than functioning only as a mission menu, the headquarters will provide opportunities for exploration and lore focused activities, contrasting with combat missions designed to minimise lengthy travel and concentrate on the Phasebound encounter itself.",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://automaton-media.com/en/news/stylish-anime-boss-rush-action-game-wpca-world-phasebound-control-authority-opens-sign-ups-for-closed-alpha-test,Stylish anime boss-rush action game WPCA: World Phasebound Control Authority opens sign-ups for closed alpha test - AUTOMATON WEST,"# Stylish anime boss-rush action game WPCA: World Phasebound Control Authority opens sign-ups for closed alpha test
+The test will run from December 16 to 22 on PC (Steam) and PS5, with sign-ups open as of today.
+
+WPCA: World Phasebound Control Authority
+
+KRAFTON has announced that its studio 5minlab will hold a closed alpha test for the upcoming action game WPCA: World Phasebound Control Authority. The test will run from December 16 to 22 on PC (Steam) and PS5, with sign-ups open as of today. [...] Sign-ups will close on December 13. Users can apply by visiting the official website and submitting an application form. Further details on the CAT can be found on the dedicated page of the official website.
+
+The closed alpha test, held on Steam and PS5, will support both solo play and online co-op for up to three players, allowing participants to experience the game’s core combat and progression systems. [...] However, the developers emphasize that this is a very early-stage alpha build in which only the game’s basic foundations are in place. Most systems remain unfinished, and many aspects of the game are subject to change as development progresses. Feedback gathered from playtesters will be used to inform future development.
+
+WPCA: World Phasebound Control Authority is scheduled to launch for PC (Steam) and PS5 in 2028.",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://gnn.gamer.com.tw/detail.php?sn=315759,都市怪談狩獵新作《世界虛幻管理聯盟：WPCA》12 月中展開首度 Alpha 測試 新公開預告影片《WPCA: World Phasebound Control Authority》 - 巴哈姆特,"KRAFTON 今日宣布，旗下研發團隊「5minlab」開發中的新款動作遊戲《
+
+世界虛幻管理聯盟：WPCA》（World Phasebound Control Authority ，以下簡稱《WPCA》）將於 12 月中展開名為「CAT 測試」的封閉 Alpha 測試，今日起啟動想要參與測試的玩家募集計畫，同時公開第二支官方預告影片。
+
+《
+
+世界虛幻管理聯盟：WPCA》是款以鎮壓詭異扭曲的異常現象「虛幻」為目的的狩獵動作遊戲，玩家將扮演「世界虛幻管理聯盟」韓國分部的外勤幹員，在首爾各地的隔離區域挑戰虛幻，運用武器、防具與技能，打造專屬於自己的終極配裝，為守護人類長久的安寧，深入隔離區域展開戰鬥。
+
+玩家在遊戲中可以運用鋼絲裝備「座標固定裝置」在戰場上以展現立體機動攻略敵人，並且運用戰鬥取得的素材來強化武器，打造專屬流派。
+
+本次新公開的預告影片中，展現取材自都市傳說的
+
+裂口女等虛幻樣貌，並且透過 WPCA 首爾分部遺留的紀錄，與成員在首爾各地鎮壓虛幻的身影，希望呈現出《WPCA》的世界觀： [...] 官方表示，《WPCA》今日起至 12 月 13 日展開測試報名，預定 12 月 16 日至 22 日首度舉辦 Alpha 測試。
+
+標籤：
+
+#動作
+
+#### 延伸報導
+
+在人群中偷偷做出怪異行為！新款躲貓貓遊戲《難掩異狀 OUTLIER》公開預告影片
+
+OLG ｜ 難掩異狀
+
+5
+
+《瑪奇英雄傳：反抗命運》確認登上 PS5 平台 最新劇情前導預告影片曝光
+
+多平台 ｜ 瑪奇英雄傳：反抗命運
+
+128
+
+韓國團隊類魂新作《Project Rabbit》釋出預告影片 血之女王玫瑰池沐浴畫面曝光
+
+PC ｜ Project Rabbit
+
+72
+
+《仁王 3》DLC 第二彈「天草大亂」12/17 發布 預告影片同步解禁
+
+多平台 ｜ 仁王 3
+
+29
+
+台灣團隊新作《奪天行》曝光開發初期預告影片 化身妖怪大將「飛廉」與姜子牙逆轉天命
+
+PC ｜ 奪天行
+
+45
+
+《魔女之泉》團隊新作《人偶之影》亮相 首支預告影片展示實機畫面與戰鬥系統
+
+多平台 ｜ 人偶之影：琵幽璃塔的故事 Shade of the Marionette: The Story of Piyorita
+
+53",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://automaton-media.com/en/news/stylish-anime-boss-rush-action-game-wpca-world-phasebound-control-authority-opens-sign-ups-for-closed-alpha-test,Stylish anime boss-rush action game WPCA: World Phasebound Control Authority opens sign-ups for closed alpha test - AUTOMATON WEST,"# Stylish anime boss-rush action game WPCA: World Phasebound Control Authority opens sign-ups for closed alpha test
+WPCA is a hunting action game in which players step into the role of Operators tasked with suppressing anomalous entities known as “Phasebound Horrors.” Defying the laws of logic and physicals, these entities encroach upon the world and threaten humanity’s survival. As a rookie member of the Korean branch of the World Phasebound Control Authority, you’ll face off these giant monstrosities in containment zones across Seoul. [...] Updates on WPCA’s progress have been shared on social media since around March this year, before it was officially unveiled at Sony Interactive Entertainment’s State of Play Japan event in September. Now, the game’s first closed alpha test open to public applications has been scheduled to run from December 16 to December 22. [...] However, the developers emphasize that this is a very early-stage alpha build in which only the game’s basic foundations are in place. Most systems remain unfinished, and many aspects of the game are subject to change as development progresses. Feedback gathered from playtesters will be used to inform future development.
+
+WPCA: World Phasebound Control Authority is scheduled to launch for PC (Steam) and PS5 in 2028.",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://store.playstation.com/en-us/concept/10020541,WPCA: World Phasebound Control Authority,"# WPCA: World Phasebound Control Authority
+\- Build your own ultimate setup by combining weapon mechanics, skills, passive abilities, gear, and random option stats.  
+Solo or Co-op Hunting (3-Player Co-op)  
+\- No need to be friends, and assigned roles don't matter.  
+\- All that matters is your own spectacular performance.  
+\- Seamlessly switch between solo and co-op hunting at any time to eradicate the threat.
+
+Release:
+
+2028
+
+Publisher:
+
+KRAFTON, Inc.
+
+Genres:
+
+Action",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://gamefaqs.gamespot.com/pc/630963-wpca-world-phasebound-control-authority/media,WPCA: World Phasebound Control Authority Media for PC,"# WPCA: World Phasebound Control Authority – Media
+## Game Detail
+1.   Platform:PC 
+2.   Genre:Role-Playing » Action RPG 
+3.   Developer:5minlab Corporation 
+4.   Publisher:5minlab Corp. 
+5.   Release:TBA 
+Loading deals...
+## Games You May Like
+1.   Image 4 Monster Hunter WildsThe unbridled force of nature runs wild and relentless, with environments transforming drastically from one moment to...  
+2.   Image 5 Elden RingRise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands...  ",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://www.dekudeals.com/items/wpca-world-phasebound-control-authority,WPCA: World Phasebound Control Authority | Deku Deals,"# WPCA: World Phasebound Control Authority
+## Details
+- Genre: Horror, Action, Multiplayer
+- Developer: 5minlab
+- Publisher: KRAFTON
+- Platforms: PlayStation 5, Steam",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://yelzkizi.org/wpca-world-phasebound-control-authority-20-bosses,WPCA World Phasebound Control Authority: 20 Epic Bosses,"# WPCA World Phasebound Control Authority Brings Supernatural Hunting to Seoul
+### In This Article (7 sections)
+
+WPCA: World Phasebound Control Authority is an upcoming supernatural hunting action game from South Korean developer 5minlab, a KRAFTON studio. Publicly revealed in September 2026, the game places players inside a fictional organisation responsible for investigating, containing, and eliminating bizarre supernatural entities known as Phasebounds. [...] The developers have also discussed invasive Phasebounds whose legends have effectively travelled into Korea, creating room for other supernatural traditions without abandoning the Seoul setting.
+
+The larger narrative is still being developed, with the team initially concentrating on the world’s rules, visual identity, and overall tone. As of September 2026, 5minlab had an internal intellectual property team that included a member working full time on WPCA’s story. [...] 
+# WPCA Boss Hunts, Stylish Combat, Weapons, and Character Progression
+Developer comments and early footage indicate that targeted body parts and part destruction will matter, encouraging players to study a Phasebound’s anatomy and behaviour rather than concentrating only on reducing a single health bar.
+
+Sung in Ji has cited the Devil May Cry series as an important reference, but the studio still wants to preserve the pattern recognition associated with hunting games.",,,20,weak,Exact title match (+20),general
+4455810,web_result,unknown_date,https://gamefaqs.gamespot.com/pc/630963-wpca-world-phasebound-control-authority/media,WPCA: World Phasebound Control Authority Media for PC,"# WPCA: World Phasebound Control Authority – Media
+## Game Detail
+1.   Platform:PC 
+2.   Genre:Role-Playing » Action RPG 
+3.   Developer:5minlab Corporation 
+4.   Publisher:5minlab Corp. 
+5.   Release:TBA 
+Loading deals...
+## Games You May Like
+1.   Image 4 Monster Hunter WildsThe unbridled force of nature runs wild and relentless, with environments transforming drastically from one moment to...  
+2.   Image 5 Elden RingRise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands...  ",,,20,weak,Exact title match (+20),general
+4455810,social_post,unknown_date,https://www.tiktok.com/@wpcachucks/video/7228239698429365509,This is the Official TikTok of the World Professional Chuckwagon Assoc... | TikTok,"#### Company. #### Program. #### Terms & Policies. We're having trouble playing this video. Please refresh and try again. Our 2025 Banquet is in the books ❤️ 2026 it’s your turn to come alive 😉. What I Wouldn't Do - Serena Ryder. Our 2025 Banquet is in the books ❤️ 2026 it’s your turn to come alive 😉. We don’t know how we got so lucky to have him ❤️. Our wagon drivers aren’t just one trick ponies! #skip #skipping #country #western #alberta #highriver #chuckwagons #wpca #chuckdrivers #wagondrivers. BACK TO BACK TO BACK WPCA CHAMPION DRIVER, CHANSE VIGEN🔥 From the perspective of his mom & the WPCA’s #1 TikTok supporter, Olana Vigen ❤️ @chanse Vigen @Brie Vigen @analovigen. 40 years of announcing for the WPCA & countless iconic sayings❤️ Thank you Les for all you have done for our sport! Congratulations to our 2025 Rookie Outrider of the Year 🔥 This young gun is one to watch! We are so proud to have such a hard working, thoughtful & talented kid like this in our sport❤️. The 2025 Equine Outfit of Excellence Right Lead Horse Award goes to… ❤️. Thank you to the Rocky Mountain House Association ❤️. We had a couple incredible people help out this summer & we couldn’t be more grateful for them. Alicia, thank you & the CFlad Racing Team is so lucky to have you ❤️ Stay tuned to see who else helped out the TikTok Account this summer!! Happy Thanksgiving from The WPCA 💛. Makes the dream work ✨ #wpca #chuckwagonracing #outriders #teamwork. How many of our drivers & outriders do think have downloaded TSwift’s new album? The care that goes into these horses is unmatched ❤️. Not born to follow but don’t forget to follow us 🤠. In the US, today marks the “National Day of the Cowgirl” & we will take any opportunity we can to highlight our women behind the scenes ❤️.",,,5,weak,Social Index (+5),social
+4455810,social_post,unknown_date,https://www.tiktok.com/@cschuckwagonsandrelay/video/7505578452586646790,Meet Cody Ridsdale: 2025 Calgary Stampede Driver | TikTok,Meet Cody Ridsdale: 2025 Calgary Stampede Driver | TikTok You can now view TikTok Stories in your browser! Log in to start watching #### Company #### Program #### Terms & Policies Introducing the 2025 Calgary Stampede Rangeland Derby Drivers: Meet Cody Ridsdale 💨 **#CalgaryStampede****#Stampede2025****#RangelandDerby****#TheGreatestOutdoorShowOnEarth****#ChuckwagonRacing****#CSChuckwagons****#PlayAlberta****#WPCA****#CPCA****@WPCA****@Ridzy15** #### original sound - cschuckwagonsandrelay,,,5,weak,Social Index (+5),social
+4455810,social_post,unknown_date,https://www.tiktok.com/@celfachphotography/photo/7659561312891981078,Emma | Celfach Photography on TikTok,Title: Emma | Celfach Photography on TikTok,,,5,weak,Social Index (+5),social
+4455810,social_post,unknown_date,https://www.tiktok.com/@tylerindiana/video/7674426785034997012,Tyler Shaw on TikTok,"Title: Tyler Shaw on TikTok
+Image 3: I’ll invite everyone on my followers list. I promise he’s okay. I promise he’s okay. Image 6: happy birthday to meee. Image 7: home sweet home 🤍#fyppppppppppppppppppppppp #camperlife. home sweet home 🤍#fyppppppppppppppppppppppp #camperlife. Image 8: #annae #annaoutdoor #grwm #westerngrwm #getreadywithme. #annae #annaoutdoor #grwm #westerngrwm #getreadywithme. Image 10: not sure what’s wrong with me sometimes. not sure what’s wrong with me sometimes. Image 11: #bestbirthdaycake @Treaty Oak Revival. Image 12: Wild ride for Dayton Sutherland in our heat Rocky Mountain House World finals. ##wpca #chuckwagonracing #mageeracing #royaloilfieldrentals @WPCA @ROYAL. Wild ride for Dayton Sutherland in our heat Rocky Mountain House World finals. Ella Langley themed blind date behind the scenes!! He rode a bull after the photoshoot!! Image 14: I’ll invite everyone on my followers list Dc: Me ✋🏾👩🏾‍🦱 #dance #shrek #funny #heelclick #transition ""). I’ll miss this bedroom ;) Dc: Me ✋🏾👩🏾‍🦱 #dance #shrek #funny #heelclick #transition. I’ll invite everyone on my followers list. Scroll, use the ↑ ↓ keys, or click the arrows on the right to browse your feed.",,,5,weak,Social Index (+5),social
+4455810,social_post,unknown_date,https://www.tiktok.com/@surprising.facts6/video/7295881288433667371?lang=en,2 companies control the world | TikTok,"#### Company. #### Program. #### Terms & Policies. We're having trouble playing this video. Please refresh and try again. arman\_dubai\_investments · 10-5. How much money do companies manage? Stay with me - I’m about to share some fascinating insights about life and investment opportunities in Dubai 🙌. How much money do companies manage? Stay with me - I’m about to share some fascinating insights about life and investment opportunities in Dubai 🙌. Storm Bram in Ireland, Flooding of Main Street in Blackrock, Co. Louth. #stormbram #Ireland #storm #louth louth. The Main Street in Blackrock Co Louth has flooded following strong wave overtopping of the sea wall in the village. Sandbags had been distributed in the area by the local authority yesterday ahead of Storm Bram. 📲#rte #stormbram #storm #ireland #flooding. Blackrock is more poweful than countries? #blackrock #ai #stocks #investmentbanking #business. The 5 largest stadiums in the world. #sIngErSoNgWriTer #oRiGinAL #CouNtRy #folk #comedy #satire #love. The 3 Countries with the Most Americans Living Abroad. The plot thickens 🧐 #followthemoney #seekthetruth #cancelthisclothingcompany #blackrock #stocks #stockmarket #money #finance #conspiracy #conspiracytherory #conspiracytiktok. The largest companies in the world and the countries where they were founded! Scams se kaise bachain Part 2. control 90lakh cr#viral #viral #viral #viral #control90lakhcr. The top 3 tea drinking countries in the world.",,,5,weak,Social Index (+5),social
+4455810,social_post,unknown_date,https://x.com/wpca_dev/status/2095531564256166300,"WPCA : World Phasebound Control Authority on X: ""The anomaly containment hunting action game, World Phasebound Control Authoriy: WPCA, made its world…""","Title: WPCA : World Phasebound Control Authority on X: ""The anomaly containment hunting action game, World Phasebound Control Authoriy: WPCA, made its world…""",,,5,weak,Social Index (+5),social
+4455810,social_post,unknown_date,https://x.com/wpca_dev,WPCA : World Phasebound Control Authority (@wpca_dev),"# WPCA : World Phasebound Control Authority (@wpca_dev)
+Team Canary
+이제 만드는중
+
+#gamedev #ActionGame #WPCA
+- Account: @wpca_dev (WPCA : World Phasebound Control Authority)
+- Joined: 2026-03-11T01:55:23+00:00
+- Location: s.korea
+- Website: 
+- Bio links: , , 
+- Category: Game Developer
+- Account type: Business
+- Verified: blue check, This account is verified. Learn more
+- Followers: 855
+- Following: 31
+- Posts: 109
+- Media posts: 33
+- Likes: 249",,,5,weak,Social Index (+5),social
+4455810,web_result,unknown_date,https://yelzkizi.org/wpca-world-phasebound-control-authority-20-bosses,WPCA World Phasebound Control Authority: 20 Epic Bosses,"# WPCA World Phasebound Control Authority Brings Supernatural Hunting to Seoul
+Players become Containment Agents assigned to the Authority’s Seoul Branch, where they investigate incidents involving escaped or dangerous anomalies and confront supernatural threats to ordinary reality. Announced for PlayStation 5 and PC via Steam with a broad 2028 release window, WPCA combines urban fantasy and containment fiction with repeated boss hunts, material collection, equipment crafting, and character progression. [...] Despite its unsettling creatures and supernatural setting, WPCA is designed around fast, highly stylised action rather than survival horror. Producer Seung chan Lee has described the wider containment fiction genre as a natural influence, with works such as the collaborative SCP universe helping shape the concept because several developers were already familiar with that style of storytelling. However, the emphasis is on directly fighting anomalies rather than primarily hiding from them. [...] 
+# WPCA Boss Hunts, Stylish Combat, Weapons, and Character Progression
+Each Phasebound is intended to have distinctive attack patterns, mechanics, weaknesses, and visual concepts rather than simply functioning as an oversized ordinary enemy. 5minlab currently believes the full release needs at least 20 Phasebound boss types, although that remains a development target rather than a guaranteed final count.",,,0,weak,,general
