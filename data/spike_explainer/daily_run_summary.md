@@ -1,4 +1,4 @@
 # Daily Spike Run
-Analyzed: Galaxy Unwritten
+Analyzed: D1AL+ogue : Hardwire
 Tavily Budget Used: 15
 Errors: 0

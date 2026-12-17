@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-17T05:29:52.530064+00:00",
+    "timestamp": "20261217_052952",
+    "input_file": "data/spike_explainer/2026-12-17__appid_5496250__rank_597_to_568__up_29/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-17__appid_5496250__rank_597_to_568__up_29/llm_outputs/gemini_20261217_052952.md",
+    "game_title": "D1AL+ogue : Hardwire",
+    "appid": "5496250",
+    "duration_sec": 4.32,
+    "response_length": 3608,
+    "error": null
+}

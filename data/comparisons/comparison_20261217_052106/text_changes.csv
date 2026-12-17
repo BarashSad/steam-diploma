@@ -1,0 +1,5 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+4223290,Mega Man: Dual Override,Mega Man: Dual Override,334,322,12,12,up,none,Free,$39.99,True,2027,"Apr 22, 2027",True
+4253770,Muramasa: Revenant Blades,Muramasa: Revenant Blades,294,293,1,1,up,none,Free,Free,False,"Feb 3, 2027","Feb 4, 2027",True
+2168390,Away Team,Away Team,216,216,0,0,stable,none,Unpriced (Coming Soon),Free,True,To be announced,"Feb 15, 2027",True
+2411680,Back 4 Blood 2,Back 4 Blood 2,275,275,0,0,stable,none,Free,Free,False,"May 27, 2027",Coming soon,True

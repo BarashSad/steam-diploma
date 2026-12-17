@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-16T21:04:42.882901+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261216_205539/rank_changes.csv",
-    "selected_appid": "5489350",
-    "selected_game_title": "Galaxy Unwritten",
+    "started_at": "2026-12-17T05:29:52.418342+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261217_052106/rank_changes.csv",
+    "selected_appid": "5496250",
+    "selected_game_title": "D1AL+ogue : Hardwire",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-13",
-    "new_snapshot_date": "2026-12-16",
+    "old_snapshot_date": "2026-12-14",
+    "new_snapshot_date": "2026-12-17",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-16T21:04:42.882917+00:00",
+    "finished_at": "2026-12-17T05:29:52.418358+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
