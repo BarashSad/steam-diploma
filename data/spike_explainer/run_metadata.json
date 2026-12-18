@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-17T17:59:34.314931+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261217_174917/rank_changes.csv",
-    "selected_appid": "4455810",
-    "selected_game_title": "WPCA: World Phasebound Control Authority",
+    "started_at": "2026-12-18T04:57:27.762304+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261218_044723/rank_changes.csv",
+    "selected_appid": "4113000",
+    "selected_game_title": "MELTY BLOOD: TWI-LUMINA",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-14",
-    "new_snapshot_date": "2026-12-17",
+    "old_snapshot_date": "2026-12-15",
+    "new_snapshot_date": "2026-12-18",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-17T17:59:34.314948+00:00",
+    "finished_at": "2026-12-18T04:57:27.762324+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }

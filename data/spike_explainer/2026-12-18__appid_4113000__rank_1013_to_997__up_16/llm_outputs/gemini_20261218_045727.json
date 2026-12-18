@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-18T04:57:27.853624+00:00",
+    "timestamp": "20261218_045727",
+    "input_file": "data/spike_explainer/2026-12-18__appid_4113000__rank_1013_to_997__up_16/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-18__appid_4113000__rank_1013_to_997__up_16/llm_outputs/gemini_20261218_045727.md",
+    "game_title": "MELTY BLOOD: TWI-LUMINA",
+    "appid": "4113000",
+    "duration_sec": 4.54,
+    "response_length": 3383,
+    "error": null
+}

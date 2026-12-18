@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+4113000,MELTY BLOOD: TWI-LUMINA,"""MELTY BLOOD: TWI-LUMINA"" Steam",general,1,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"""MELTY BLOOD: TWI-LUMINA"" trailer",general,1,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"""MELTY BLOOD: TWI-LUMINA"" gameplay",general,1,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"""MELTY BLOOD: TWI-LUMINA"" demo",general,1,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"""MELTY BLOOD: TWI-LUMINA"" release date",general,1,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"""MELTY BLOOD: TWI-LUMINA"" announcement",general,1,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"""MELTY BLOOD: TWI-LUMINA"" preview",general,1,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"""MELTY BLOOD: TWI-LUMINA"" review",general,1,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"""MELTY BLOOD: TWI-LUMINA"" publisher",general,1,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"""MELTY BLOOD: TWI-LUMINA"" developer",general,1,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"site:pcgamer.com ""MELTY BLOOD: TWI-LUMINA""",press,2,tavily,False,General budget exhausted,0
+4113000,MELTY BLOOD: TWI-LUMINA,"site:rockpapershotgun.com ""MELTY BLOOD: TWI-LUMINA""",press,2,tavily,False,General budget exhausted,0
+4113000,MELTY BLOOD: TWI-LUMINA,"site:ign.com ""MELTY BLOOD: TWI-LUMINA""",press,2,tavily,False,General budget exhausted,0
+4113000,MELTY BLOOD: TWI-LUMINA,"site:gamespot.com ""MELTY BLOOD: TWI-LUMINA""",press,2,tavily,False,General budget exhausted,0
+4113000,MELTY BLOOD: TWI-LUMINA,"site:game8.co ""MELTY BLOOD: TWI-LUMINA""",press,2,tavily,False,General budget exhausted,0
+4113000,MELTY BLOOD: TWI-LUMINA,"site:reddit.com ""MELTY BLOOD: TWI-LUMINA""",social,3,tavily,True,,0
+4113000,MELTY BLOOD: TWI-LUMINA,"site:tiktok.com ""MELTY BLOOD: TWI-LUMINA""",social,4,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"site:instagram.com ""MELTY BLOOD: TWI-LUMINA""",social,4,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"site:x.com ""MELTY BLOOD: TWI-LUMINA""",social,4,tavily,True,,5
+4113000,MELTY BLOOD: TWI-LUMINA,"site: ""MELTY BLOOD: TWI-LUMINA""",social,4,tavily,True,,5
