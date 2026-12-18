@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-18T04:57:13.783167+00:00,4113000,MELTY BLOOD: TWI-LUMINA,data/spike_explainer/2026-12-18__appid_4113000__rank_1013_to_997__up_16,16,75,data/spike_explainer/2026-12-18__appid_4113000__rank_1013_to_997__up_16/llm_summary_input.md
+2026-12-18T17:42:15.657561+00:00,4455810,WPCA: World Phasebound Control Authority,data/spike_explainer/2026-12-18__appid_4455810__rank_1018_to_977__up_41,41,85,data/spike_explainer/2026-12-18__appid_4455810__rank_1018_to_977__up_41/llm_summary_input.md

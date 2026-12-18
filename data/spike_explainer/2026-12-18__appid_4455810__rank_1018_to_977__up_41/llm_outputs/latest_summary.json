@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-18T17:42:26.236813+00:00",
+    "timestamp": "20261218_174226",
+    "input_file": "data/spike_explainer/2026-12-18__appid_4455810__rank_1018_to_977__up_41/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-18__appid_4455810__rank_1018_to_977__up_41/llm_outputs/gemini_20261218_174226.md",
+    "game_title": "WPCA: World Phasebound Control Authority",
+    "appid": "4455810",
+    "duration_sec": 32.69,
+    "response_length": 3836,
+    "error": null
+}
