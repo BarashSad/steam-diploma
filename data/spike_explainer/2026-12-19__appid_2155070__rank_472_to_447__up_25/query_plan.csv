@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+2155070,Fate/EXTRA Record,"""Fate/EXTRA Record"" Steam",general,1,tavily,True,,5
+2155070,Fate/EXTRA Record,"""Fate/EXTRA Record"" trailer",general,1,tavily,True,,5
+2155070,Fate/EXTRA Record,"""Fate/EXTRA Record"" gameplay",general,1,tavily,True,,5
+2155070,Fate/EXTRA Record,"""Fate/EXTRA Record"" demo",general,1,tavily,True,,5
+2155070,Fate/EXTRA Record,"""Fate/EXTRA Record"" release date",general,1,tavily,True,,5
+2155070,Fate/EXTRA Record,"""Fate/EXTRA Record"" announcement",general,1,tavily,True,,5
+2155070,Fate/EXTRA Record,"""Fate/EXTRA Record"" preview",general,1,tavily,True,,5
+2155070,Fate/EXTRA Record,"""Fate/EXTRA Record"" review",general,1,tavily,True,,5
+2155070,Fate/EXTRA Record,"""Fate/EXTRA Record"" publisher",general,1,tavily,True,,5
+2155070,Fate/EXTRA Record,"""Fate/EXTRA Record"" developer",general,1,tavily,True,,5
+2155070,Fate/EXTRA Record,"site:pcgamer.com ""Fate/EXTRA Record""",press,2,tavily,False,General budget exhausted,0
+2155070,Fate/EXTRA Record,"site:rockpapershotgun.com ""Fate/EXTRA Record""",press,2,tavily,False,General budget exhausted,0
+2155070,Fate/EXTRA Record,"site:ign.com ""Fate/EXTRA Record""",press,2,tavily,False,General budget exhausted,0
+2155070,Fate/EXTRA Record,"site:gamespot.com ""Fate/EXTRA Record""",press,2,tavily,False,General budget exhausted,0
+2155070,Fate/EXTRA Record,"site:game8.co ""Fate/EXTRA Record""",press,2,tavily,False,General budget exhausted,0
+2155070,Fate/EXTRA Record,"site:reddit.com ""Fate/EXTRA Record""",social,3,tavily,True,,0
+2155070,Fate/EXTRA Record,"site:tiktok.com ""Fate/EXTRA Record""",social,4,tavily,True,,5
+2155070,Fate/EXTRA Record,"site:instagram.com ""Fate/EXTRA Record""",social,4,tavily,True,,5
+2155070,Fate/EXTRA Record,"site:x.com ""Fate/EXTRA Record""",social,4,tavily,True,,5
+2155070,Fate/EXTRA Record,"site: ""Fate/EXTRA Record""",social,4,tavily,True,,5

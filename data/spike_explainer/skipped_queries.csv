@@ -1,6 +1,6 @@
 appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
-4228630,QUIET,"site:pcgamer.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
-4228630,QUIET,"site:rockpapershotgun.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
-4228630,QUIET,"site:ign.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
-4228630,QUIET,"site:gamespot.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
-4228630,QUIET,"site:game8.co ""QUIET""",press,2,tavily,False,General budget exhausted,0
+2155070,Fate/EXTRA Record,"site:pcgamer.com ""Fate/EXTRA Record""",press,2,tavily,False,General budget exhausted,0
+2155070,Fate/EXTRA Record,"site:rockpapershotgun.com ""Fate/EXTRA Record""",press,2,tavily,False,General budget exhausted,0
+2155070,Fate/EXTRA Record,"site:ign.com ""Fate/EXTRA Record""",press,2,tavily,False,General budget exhausted,0
+2155070,Fate/EXTRA Record,"site:gamespot.com ""Fate/EXTRA Record""",press,2,tavily,False,General budget exhausted,0
+2155070,Fate/EXTRA Record,"site:game8.co ""Fate/EXTRA Record""",press,2,tavily,False,General budget exhausted,0

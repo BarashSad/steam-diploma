@@ -1,8 +1,8 @@
 {
-    "started_at": "2026-12-19T04:47:40.851381+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261219_043900/rank_changes.csv",
-    "selected_appid": "4228630",
-    "selected_game_title": "QUIET",
+    "started_at": "2026-12-19T16:53:24.251476+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261219_164840/rank_changes.csv",
+    "selected_appid": "2155070",
+    "selected_game_title": "Fate/EXTRA Record",
     "top_n": 1,
     "old_snapshot_date": "2026-12-16",
     "new_snapshot_date": "2026-12-19",
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-19T04:47:40.851396+00:00",
+    "finished_at": "2026-12-19T16:53:24.251495+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
