@@ -1,0 +1,4 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+4228630,QUIET,QUIET,788,765,23,23,up,upward_spike,Free,Free,False,Q1 2027,Q1 2027,False
+4455810,WPCA: World Phasebound Control Authority,WPCA: World Phasebound Control Authority,977,955,22,22,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,To be announced,To be announced,False
+5577160,Untangle The Internet,Untangle The Internet,371,351,20,20,up,upward_spike,Free,Free,False,"Jan 13, 2027","Jan 13, 2027",False

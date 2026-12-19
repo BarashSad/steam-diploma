@@ -1,4 +1,4 @@
 # Daily Spike Run
-Analyzed: WPCA: World Phasebound Control Authority
+Analyzed: QUIET
 Tavily Budget Used: 15
 Errors: 0

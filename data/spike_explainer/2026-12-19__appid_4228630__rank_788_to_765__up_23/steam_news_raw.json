@@ -1,0 +1,285 @@
+{
+    "appnews": {
+        "appid": 4228630,
+        "newsitems": [
+            {
+                "gid": "1849192144181345",
+                "title": "\ud83d\udce2 QUIET Demo Build Update (November 12)",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144181345",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "{STEAM_CLAN_IMAGE}/46094793/b702c9b63f58ad74c03db5dbdfab63fcec24c32a.png Hello, this is the QUIET development team. Thank you to everyone playing the current Demo version! To act on the feedback you send us during the Demo period as quickly as we can, we\u2019re releasing a build update. ========== 1. Added \u201cInvert Mouse X-Axis\u201d and \u201cInvert Mouse Y-Axis\u201d settings. \u30fbYou can turn them on or off under \u2192 . 1. Changed the appearance of the duck-shaped Ticking Time Bomb to a standard time bomb design. 1. Improved the error popup so it shows more specific messages depending on the situation. 2. Reduced connection instability when entering or leaving a lobby and when a game ends. 3. Unified localization key names that were inconsistent in some language environments. 1. Fixed an issue where additional players could not be invited to a lobby with 3 players when the Quick Match Range was set to \u201cNearby.\u201d 2. Fixed an issue where the host\u2019s microphone voice was not reaching other players in the lobby. ========== \ud83d\udce2Tell us what you think! If you find a bug or something that needs improving while playing the Demo, please report it through the survey below, on Discord, or in the Steam community. Your feedback goes a long way toward helping the ducks make a safe and perfect escape! \ud83d\udcddSurvey: https://forms.gle/42j3VQUioLkVhJPS7 \ud83d\udd17Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3Add QUIET to your wishlist to get the latest news! Every wishlist adds a lot of encouragement for the dev team. Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1794454428,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1848664643358604",
+                "title": "\ud83c\udf89 QUIET Hits 100K Steam Wishlists! \ud83c\udf89",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643358604",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "Hello, this is the QUIET development team. Thanks to your enthusiastic interest and support, QUIET has passed 100,000 Steam wishlists! From the earlier Playtest to the recent Demo release, your overwhelming support has allowed us to share this happy news in such a short time. We sincerely thank everyone who has joined us with love for QUIET. Our dev team reads every piece of play feedback and encouragement you leave on Discord, in video comments, on the Steam discussion boards, and elsewhere, and we treasure each one. We are also deeply grateful for your careful reports of bugs and problems you find while playing. Based on them, we\u2019re working to identify the causes and make improvements quickly. To live up to your great expectations, we\u2019ll keep raising the game\u2019s quality all the way through, so the ducks can make a safe and perfect escape. Thank you once again from the bottom of our hearts! ========== \ud83d\udce2Tell us what you think! If you find a bug or something that needs improving while playing the Demo, please report it through the survey below, on Discord, or in the Steam community. Your feedback goes a long way toward helping the ducks make a safe and perfect escape! \ud83d\udcddSurvey: https://forms.gle/42j3VQUioLkVhJPS7 \ud83d\udd17Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3Add QUIET to your wishlist to get the latest news! Every wishlist adds a lot of encouragement for the dev team. Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1794301242,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1848664643344269",
+                "title": "\ud83d\udce2 QUIET Demo Build Update (November 6)",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643344269",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "{STEAM_CLAN_IMAGE}/46094793/b702c9b63f58ad74c03db5dbdfab63fcec24c32a.png Hello, this is the QUIET development team. Thank you to everyone playing the current Demo version! To act on the feedback you send us during the Demo period as quickly as we can, we\u2019re releasing a build update. ========== 1. Reverted the Halloween assets applied for Scream Fest to the original assets. 1. Fixed an issue where the death animation played after using a healing item right before Grandma\u2019s stomp, even though the player survived. 2. Fixed an issue where the player stayed stuck in the fall animation when another player kicked them at the same moment a bomb exploded in the lobby. - Epic Online Services maintenance is scheduled to provide a more stable multiplayer environment. - Maintenance time: November 10, 06:00 \u2013 07:30 UTC - Impact: Multiplayer matchmaking and overall play may be limited during maintenance. ========== \ud83d\udce2Tell us what you think! If you find a bug or something that needs improving while playing the Demo, please report it through the survey below, on Discord, or in the Steam community. Your feedback goes a long way toward helping the ducks make a safe and perfect escape! \ud83d\udcddSurvey: https://forms.gle/42j3VQUioLkVhJPS7 \ud83d\udd17Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3Add QUIET to your wishlist to get the latest news! Every wishlist adds a lot of encouragement for the dev team. Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1793942643,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1847920302247771",
+                "title": "\ud83d\udce2 QUIET Demo Build Update (November 2)",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247771",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "Hello, this is the QUIET development team. Thank you to everyone playing the current Demo version! To act on the feedback you send us during the Demo period as quickly as we can, we\u2019re releasing a build update. ========== \\ 1. Fixed an issue where a black screen would appear, or players would be unable to control their character, when re-entering the lobby via a friend invite. 2. Corrected some text that was displaying incorrectly on the stage results screen. ========== \ud83d\udce2Tell us what you think! If you find a bug or something that needs improving while playing the Demo, please report it through the survey below, on Discord, or in the Steam community. Your feedback goes a long way toward helping the ducks make a safe and perfect escape! \ud83d\udcddSurvey: https://forms.gle/42j3VQUioLkVhJPS7 \ud83d\udd17Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3Add QUIET to your wishlist to get the latest news! Every wishlist adds a lot of encouragement for the dev team. Quack quack quack. \ud83e\udd86 ",
+                "feedlabel": "Community Announcements",
+                "date": 1793617825,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1847920302237471",
+                "title": "\ud83d\udce2 QUIET Demo Build Update (October 30)",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302237471",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "Hello, this is the QUIET development team. Thank you to everyone playing the current Demo version! To act on the feedback you send us during the Demo period as quickly as we can, we\u2019re releasing a build update. ========== \\ 1. Added the \u201cRubber Duck Bomb\u201d, which looks ready to burst at any moment, to the lobby. \\ 1. Changed the default difficulty for solo play from \u201cNormal\u201d to \u201cEasy\u201d. \\ 1. Added a \u201cMatch Same Language\u201d option. When it is on, players who speak the same language are matched together first. (Default: OFF) 2. Added a popup that appears when the game cannot connect to the server. \\ 1. Fixed an issue where long objects sometimes got stuck in the floor when taken out of the bag. 2. Grandma no longer keeps approaching the player in a chase state without playing an attack animation. 3. In Classic mode, a player\u2019s voice is no longer heard from the stage start point after in-game voice chat disconnects and reconnects. \\ 1. Fixed errors in some languages. ========== \ud83d\udce2Tell us what you think! If you find a bug or something that needs improving while playing the Demo, please report it through the survey below, on Discord, or in the Steam community. Your feedback goes a long way toward helping the ducks make a safe and perfect escape! \ud83d\udcddSurvey: https://forms.gle/42j3VQUioLkVhJPS7 \ud83d\udd17Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3Add QUIET to your wishlist to get the latest news! Every wishlist adds a lot of encouragement for the dev team. Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1793343762,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1847286114044275",
+                "title": "\ud83d\udce2 QUIET Demo Build Update (October 26)",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114044275",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "Hello, this is the QUIET development team. Thank you to everyone playing the current Demo version! To act on the feedback you send us during the Demo period as quickly as we can, we\u2019re releasing a build update. ========== \\ 1. Adjusted the Easy and Normal difficulty levels in Classic Mode. \\ 1. Fixed an issue in multiplayer where players in hiding spots could get stuck in walls or pass through them. 2. Fixed an issue where the eyeball trigger activated without the player looking at it, and the camera was forced to turn toward it. 3. Reduced cases of players being unable to move in the lobby. 4. Adjusted the placement of the sofas in the mansion to reduce cases of players getting stuck. 5. Fixed an error that occurred when selecting emojis in a row. ========= \ud83d\udce2Tell us what you think! If you find a bug or something that needs improving while playing the Demo, please report it through the survey below, on Discord, or in the Steam community. Your feedback goes a long way toward helping the ducks make a safe and perfect escape! \ud83d\udcddSurvey: https://forms.gle/42j3VQUioLkVhJPS7 \ud83d\udd17Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3Add QUIET to your wishlist to get the latest news! Every wishlist adds a lot of encouragement for the dev team. Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1793008228,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1847286114035385",
+                "title": "\ud83d\udce2 QUIET Demo build update (October 23)",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114035385",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "{STEAM_CLAN_IMAGE}/46094793/cda8bdd80f14c4d7b259961914e38fb843b7a4f8.png Hello, this is the QUIET development team. Thank you to everyone who is playing the current Demo! To act quickly on the feedback you send us during the Demo period, we have released a build update. ========= Bug fixes 1. Fixed an error that occasionally occurred when creating a room or canceling its creation, or when moving to another room through an invitation. 2. Resolved an error that occurred when using items, as well as an issue where a used item\u2019s graphic remained on screen. 3. Addressed an issue that occurred when a character fell down in certain situations. 4. Fixed an error that occurred when a room disappeared before its lobby finished loading. ========= \ud83d\udce2Tell us what you think! If you find a bug or something that needs improving while playing the Demo, please report it through the survey below, on Discord, or in the Steam community. Your feedback goes a long way toward helping the ducks make a safe and perfect escape! \ud83d\udcddSurvey: https://forms.gle/42j3VQUioLkVhJPS7 \ud83d\udd17Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3Add QUIET to your wishlist to get the latest news! Every wishlist adds a lot of encouragement for the dev team. Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1792742712,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1847286114030837",
+                "title": "\ud83d\udce2QUIET DEMO Launch Giveaway Event\ud83e\udd86",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114030837",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "Hello everyone! To celebrate the launch of the QUIET Demo, we\u2019re hosting a giveaway. Join the contest, and good luck to you, our Waddlers! \ud83d\udcc5 Event period October 22 to November 05, 2026 KST (2 weeks) \ud83c\udfc6 Prizes 2 x KRW 25,000 Steam digital gift cards 5 x KRW 10,000 Steam digital gift cards Winners will be selected at random from eligible participants. \u2705 How to enter Complete ALL of the required steps below for your entry to count. 1) Follow the official QUIET X account. \u27a1\ufe0f https://x.com/QUIET__Official 2) Retweet the QUIET DEMO launch giveaway post. \ud83d\udc47 \u27a1\ufe0f https://x.com/QUIET__Official/status/2113080715990692013 3) Add QUIET to your Steam Wishlist. 4) Reply to the X event post with a screenshot showing QUIET on your Wishlist and leave a supportive note for the game. \u27a1\ufe0fhttps://x.com/QUIET__Official/status/2113080715990692013 \u203b Please post both your Wishlist confirmation screenshot and your note of support in a reply to the event post! \u26a0\ufe0f Please read: Important notes - You must complete all required entry steps during the event period. - You must still meet all entry requirements when we verify the winners\u2019 eligibility. - If you unfollow the account, undo your retweet, remove the game from your wishlist, or otherwise stop meeting any entry requirement after the event ends and before the winners are announced, you will be disqualified. - Accounts that make it difficult to verify participation or compliance with the entry requirements, including private accounts, may be disqualified. - Participants who enter using multiple accounts may be disqualified. - If we determine that you entered the event fraudulently, you may not be eligible to receive a prize. - We may ask winners to provide information needed to deliver their prizes, such as Steam account details. - If you do not respond within the specified timeframe or provide the information needed to receive your prize, your prize may be forfeited. - Prize delivery methods may differ for participants in South Korea and those in other countries. Please review the prize delivery information below. - We may be unable to assist with issues caused by not reading these notes or the full event details. \ud83c\udf89 Prize delivery The delivery of Steam digital gift cards depends on the winner\u2019s region, as described below. \u25a0 Participants located outside South Korea - Digital gift cards will be sent through Steam. - Winners will need to add us as a friend on Steam to receive their prizes. - Winners must have been on our Steam friends list for at least three days before we send the prizes. - Winners must provide their Steam friend code to receive their prizes. - Prize values are set in Korean won (KRW). The actual amount and currency received may vary depending on Steam\u2019s regional policies. \u25a0 Participants in South Korea Winners can receive their Steam digital gift cards by following the instructions provided to them separately. \u203b We will provide winners with detailed instructions on how to receive their prizes. Enter our giveaway, discover the game, and help guide our brave little ducks to freedom! Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1792632799,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1847286114030787",
+                "title": "\ud83d\udce2 QUIET Demo Survey Event!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114030787",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "Hello everyone! Participate in the QUIET Demo survey and win a Steam key for the full game! \ud83c\udf81 Event Rewards 10 lucky winners will be randomly selected to receive a Steam Key for the full game upon release! \ud83d\udccc How to Enter 1. Follow our official X (Twitter) account \ud83d\udc49 https://x.com/QUIET__Official 2. Complete the survey (Make sure to include your X handle/ID!) \ud83d\udc49 https://forms.gle/42j3VQUioLkVhJPS7 3. After completing the survey, leave your X ID in the on our Discord channel! \ud83d\udc49 https://discord.com/invite/bXBKs7czKy Results will be announced in a separate post. Winners will be notified individually via DM on X with further details. Please make sure your DMs are open so we can contact you! We look forward to your participation! \ud83d\ude4c Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1792632142,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1847286114030751",
+                "title": "\ud83d\udce2 QUIET Demo is now open",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114030751",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "Hello, this is the QUIET development team. We\u2019re finally ready to show you the first official demo version of QUIET! Experience the escape of the ducks who crash-landed on Earth for yourself! ========== \ud83c\udfae CLASSIC MODE: Grandma's Mansion (Stage) Sneak into Grandma\u2019s creepy mansion and quietly steal the Earthlings\u2019 belongings. Even the smallest sound can bring Grandma after you, so hold your breath and cooperate perfectly! \ud83c\udf83 Halloween skins, for a limited time only! To celebrate Halloween and Steam Scream V Fest, we\u2019ve added special Halloween duck skins and plenty of Halloween objects! For a short while, you can enjoy a cuter and spookier QUIET. \ud83e\udd4a ARCADE MODE: DUCK OUT! (Minigame)The teamwork ends here! Trip your friends from behind, knock them off the platform, and survive until the end. Warning: you may lose a friend in this friendship-wrecking arena! \ud83d\udccdHow to play You can download the demo on the QUIET Steam store page and play right now. ========== \ud83d\udce2Tell us what you think! After playing the demo, please fill out the survey below and leave your feedback and suggestions! You\u2019re also welcome to share any bugs or feedback you find while playing on Discord or the Steam Community. Your feedback will help the ducks make a safe and perfect escape! \ud83d\udcddSurvey: https://forms.gle/42j3VQUioLkVhJPS7 \ud83d\udd17Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3Add QUIET to your wishlist and get the latest news! Every wishlist add gives the dev team a big boost. Quack quack quack.\ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1792631209,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1846651706682764",
+                "title": "\ud83d\udce2 QUIET Demo Coming Soon!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706682764",
+                "is_external_url": true,
+                "author": "NATULIP",
+                "contents": "Hello everyone, this is the QUIET development team. It's already been a month since our last playtest. Our developer ducks have been hard at work plotting their next raid on Grandma's house. We've been making improvements based on your feedback, and we're ready to share the release date for our first public demo, along with a new trailer! \ud83d\udcc6 Demo launch: Thursday, October 22 at 1:00 AM (UTC) QUIET is also taking part in the upcoming Steam Scream V Fest! Look forward to ducks dressed in Halloween costumes and Halloween-exclusive objects scattered throughout the map in Classic Mode (stages)! ========== \ud83d\udce2 Join our official Discord! Share your thoughts on the official QUIET Discord! Your feedback helps our ducks plan a safe escape and pull it off without a hitch! \ud83d\udd17 Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3 Wishlist QUIET to stay up to date! Every wishlist means a lot to our team. Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1792176118,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1844115010487844",
+                "title": "[Dev Letter] Playtest Conclusion & Thank You Message to Our Players",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844115010487844",
+                "is_external_url": true,
+                "author": "nickb",
+                "contents": "Hello everyone, this is Zipi, the PD of QUIET. It has already been two days since the QUIET Playtest came to an end. Looking back on this playtest, time truly flew by, yet it felt so meaningful as we were blown away by how many of you came to try out the game. At first, we felt a mix of excitement and anxiety, constantly wondering, \"Who will play our game?\" and \"How will they feel about it?\" However, getting to meet diverse gamers from all across the globe allowed us to carry out the playtest each day with deep gratitude. I would like to take this opportunity through this Dev Letter to once again express my heartfelt appreciation to everyone who took part in our playtest. \ud83d\udcac QUIET, Built by Your Feedback This playtest was a truly meaningful and precious time for our development team. Throughout development, we spent countless hours reflecting on one key question: \"What specific elements will make players find QUIET fun?\" During this test, the countless reports and candid, warm feedback you sent us provided a clear answer to that question. Our team reviewed all of your input daily, making sure every note and suggestion was thoroughly considered. The valuable insights you shared will serve as our most precious asset as we build new stages and content moving forward. In particular, so many of you went out of your way to report bugs with attached videos and screenshots. As developers, we feel regretful that we couldn't fix all the issues you reported within the playtest period itself. Every piece of feedback you shared will serve as our most crucial reference point as we develop new stages and content. With your playtest feedback as our guide, we\u2019re dedicated to bringing out the absolute best of what makes QUIET so unique and fun. \ud83d\ude80 Co-op Comedy Horror and Where We\u2019re Headed While going through the survey results, we noticed one fascinating takeaway: a large portion of our playtest participants have played R.E.P.O. and Lethal Company. And you'd be totally right! Our development team has also thoroughly enjoyed playing both games, drawing immense inspiration and creative energy from them. R.E.P.O. and Lethal Company are absolute landmarks in co-op comedy horror, setting the gold standard for gathering friends to share unforgettable, chaotic moments. Building upon the path paved by these incredible games, we believe there is room for an even richer variety of fun to offer our players. However, the game we want to build with QUIET isn't simply about mimicking that formula. With our unique duck characters, the world of QUIET, and the chaotic, unpredictable terror that unfolds within it, we aim to craft a flavor of co-op comedy horror that is distinctly our own. For those who enjoyed playing R.E.P.O. and Lethal Company, we can\u2019t wait for you to discover a totally new way to scream and laugh with your crew in QUIET. \ud83d\udc9b Playtest Concluded, But Development Is Far From Over Ultimately, QUIET is a game shaped directly by you, our players. Even though this playtest has wrapped up, our dev team will still be right here on Discord and the Steam Community, listening to your stories and thoughts. Feel free to drop your ideas or feedback at any time! We are currently preparing to meet you all again in the near future with a small demo. Please stay tuned! And finally, a small word of advice for everyone waiting for QUIET: \"You don't need to be faster than Grandma. You just need to be faster than your friends.\" We highly recommend practicing a quick apology just in case you accidentally or on purpose (?) leave a teammate behind. Trust us, you\u2019re going to need it. \ud83e\udd86\ud83d\udc75..... \ud83e\udd86\ud83e\udd86\ud83e\udd86 Save your vocal cords for the next time we meet, and don't forget to Wishlist QUIET on Steam! Thank you from the bottom of our hearts for being a part of this. \u2014 On behalf of the QUIET Dev Team, PD Zipi",
+                "feedlabel": "Community Announcements",
+                "date": 1789520741,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1843481262700726",
+                "title": "\ud83d\udce2 QUIET \u2013 Playtest Has Concluded",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262700726",
+                "is_external_url": true,
+                "author": "natulipplays",
+                "contents": "Hello everyone, this is the QUIET development team. As of September 14 at 05:00 (UTC), the Playtest for QUIET has officially concluded. Throughout the test period, players from all around the world joined us for this Playtest. Your thoughtful feedback, bug reports, and hilarious gameplay videos shared across multiple platforms provided our team with tremendous drive and inspiration. Now, we are focusing our efforts on carefully reviewing every piece of data and feedback you sent in to refine and elevate the game to the next level. Even the relentless Grandma, who chased you without pause, has stepped into the shadows to rest\u2014so she can return even more persistent next time. We will continue to share updates on our development progress and new announcements through our Steam Community and official channels, and we look forward to reaching out again soon with more express appreciation. Our deepest thanks to everyone who helped make this Playtest so thrilling and fun! ========== \ud83d\udce3 Add us to your Wishlist and stay tuned! Adding us to your wishlist gives our dev team a huge boost of energy! Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1789362263,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1843481262694252",
+                "title": "\ud83d\udce2 QUIET \u2013 3 Days Until Playtest Ends",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262694252",
+                "is_external_url": true,
+                "author": "natulipplays",
+                "contents": "Hello everyone, this is the QUIET development team. The ongoing playtest is now just 3 days away from concluding. We sincerely thank everyone who has shown interest and participated during the playtest period! Based on the various feedback you\u2019ve shared, we\u2019ll be wrapping up this playtest on September 14 so we can further refine and improve QUIET. \ud83d\udcc6 Playtest End Date & Time: September 14 (Mon) at 05:00 UTC We\u2019re looking forward to your continued participation and feedback until the playtest ends. Please enjoy playing during the remaining time! \ud83d\udc75 Thank you. ========== \ud83d\udce2 We'd love to hear your feedback! After playing, please fill out the survey below to share your thoughts and suggestions! Feel free to also share any bugs or feedback you encounter on our Discord or Steam Community. Your valuable feedback goes a long way in helping our ducks make a safe and flawless escape! \ud83d\udcdd Survey: https://forms.gle/bVcznsr6dAKVUshw7 \ud83d\udd17 Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3 Add us to your Wishlist and stay tuned! Adding us to your wishlist gives our dev team a huge boost of energy! Quack quack quack. \ud83e\udd86 ",
+                "feedlabel": "Community Announcements",
+                "date": 1789110176,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1842212951312297",
+                "title": "\ud83d\udce2 Announcement: QUIET Playtest Ending Soon",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951312297",
+                "is_external_url": true,
+                "author": "nickb",
+                "contents": "Hello everyone, this is the QUIET development team. We sincerely thank everyone currently participating in our Playtest! Your enthusiastic support and valuable feedback are a major driving force behind QUIET\u2019s ongoing development. Taking your input into account, we will wrap up this playtest on September 14 at 05:00 UTC while we further polish and enhance the game. \ud83d\udcc6 Playtest End Date & Time: September 14 (Mon) at 05:00 UTC Until the Playtest ends, we look forward to your continued participation and feedback. We hope you enjoy every last moment of the remaining Playtest period. Thank you. ========== \ud83d\udce2 We'd love to hear your feedback! After playing, please fill out the survey below to share your thoughts and suggestions! Feel free to also share any bugs or feedback you encounter on our Discord or Steam Community. Your valuable feedback goes a long way in helping our ducks make a safe and flawless escape! \ud83d\udcdd Survey: https://forms.gle/bVcznsr6dAKVUshw7 \ud83d\udd17 Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3 Add us to your Wishlist and stay tuned! Adding us to your wishlist gives our dev team a huge boost of energy! Quack quack quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1788243660,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1840944183778683",
+                "title": "\ud83d\udce2 QUIET: Developer Letter Vol. 1",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183778683",
+                "is_external_url": true,
+                "author": "nickb",
+                "contents": "Hello everyone, this is the QUIET development team.We've welcomed over 150,000 players worldwide to our Playtest following its launch on August 3rd. We extend our deepest gratitude to everyone who has participated. Thanks to your incredible support and passion, we are working tirelessly to deliver an even more polished version of QUIET.Our development team is carefully reviewing every single piece of feedback you share through Discord, Steam reviews, and surveys. Beyond fixing bugs, we are focused on enhancing both the comedic tone and the horror elements of the game.In this first Developer Note, we would like to address some of the most frequently asked questions from your feedback.==========\ud83e\udd86Frequently Asked Questions (FAQ)Q1. What does the gauge bar at the top of the screen mean?A: The top bar is a gauge that goes up based on player 'noise'. It fills up from all sounds generated inside the mansion\u2014including voice input via your microphone, footstep sounds from walking or running, and even the ducks' \"Quack!\" sounds.Q2. Does the noise gauge ever go down?A: Yes! The noise gauge goes down over time. However, the rate at which it drops varies depending on the difficulty you select at the start of the game.Q3. Why do Grandma\u2019s appearance and behavior keep changing?A: Grandma\u2019s 'Threat Level' rises as your noise gauge fills up. Higher threat levels cause her appearance and behavior patterns to shift. Once the accumulated noise gauge reaches Level 3, Grandma undergoes an even more grotesque transformation and becomes far more sensitive to sound.Q4. Why does Grandma still catch me after I take cover in a hiding spot?A: If you were within Grandma's line of sight right before entering the hiding spot, she will still detect you even if you hide inside. You must hide only when you are completely out of her line of sight to stay safe!Q5. Why do I get caught by Grandma more easily and frequently as the game progresses?A: This happens because both Grandma's vision and hearing improve as the noise gauge level starts to climb. While she\u2019s more sensitive to sound than sight, at noise level 3 she\u2019ll spot you instantly\u2014even if you\u2019re hiding under a bed with just a toe sticking out or you make the slightest noise, so be extra careful.Q6. Will controllers (gamepads) be supported?A: Absolutely! We are currently working on optimizing full controller support. For those looking forward to playing with a controller, we\u2019re aiming to provide full compatibility as soon as possible.==========We would like to extend our heartfelt thanks once again to everyone participating in the QUIET Playtest.Please keep the feedback and ideas coming! We will continue to do our absolute best to make the game even more fun for you all.\ud83d\udce3 Add QUIET to your Wishlist and stay tuned for updates!Every single Wishlist addition gives our dev team a huge boost.Thank you! Quack! \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1786688303,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1840310314340615",
+                "title": "\ud83d\udce2 QUIET - Playtest Build Update (August 6th)",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840310314340615",
+                "is_external_url": true,
+                "author": "nickb",
+                "contents": "Hello everyone, this is the QUIET development team! We would like to sincerely thank everyone participating in our current Playtest! To quickly implement the valuable feedback you've been sending us during the playtest period, we have rolled out a new update. ========== \\ 1. Changes to detection rules in hiding spots - You will no longer be detected when hiding out of Grandma\u2019s sight. - However, if she sees you enter a hiding spot, she\u2019ll still catch you. 2. Microphone noise detection tuning - Reduced the rate at which Grandma's noise gauge fills up from microphone audio input. \\ 1. Increased mission difficulty - Increased the target weight required to complete missions on \"Normal\" and \"Hard\" difficulties. 2. Grandma stats and rules adjustments - Normal Difficulty: Grandma advances to the next phase more quickly, and each phase now lasts longer. The duration of each phase has been increased. - Hard Difficulty: Grandma's base attack power and movement speed have been slightly increased. Additionally, phases no longer reset all at once; they now decrease step-by-step, stage by stage. \\ 1. Added microphone input device selection - You can now directly select your preferred audio input device (microphone) in the in-game settings menu. \\ - Fixed an issue where the \"Voice Chat Volume\" option in the settings did not adjust the volume of other players. - Fixed an issue where network latency (ping) was not displaying correctly in the waiting lobby. ========== \ud83d\udce2 Share your feedback with us! After playing, please take a moment to participate in the survey below to leave us your thoughts and suggestions! Feel free to also share any bugs encountered or feedback on our Discord or Steam Community. Your valuable input is a huge help in ensuring a safe and perfect escape for our ducks! \ud83d\udcdd Survey: https://forms.gle/bVcznsr6dAKVUshw7 \ud83d\udd17 Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3 Add us to your Wishlist to stay tuned! Every \"Add to Wishlist\" gives our dev team immense strength! Quack, quack, quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1785981754,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1839676055894562",
+                "title": "\ud83d\udce2 \"QUIET\" PLAYTEST Survey! \ud83e\udd2b\ud83c\udfae",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055894562",
+                "is_external_url": true,
+                "author": "natalialines",
+                "contents": "Hello! Play the new build, share your feedback, and win a free Steam key! \ud83c\udf81 Total Prize: 10 official Steam keys given away at random! How to join: 1. Play QUIET on Steam 2. Fill out the survey (add your Discord ID) \u27a1\ufe0f https://forms.gle/bVcznsr6dAKVUshw7 3. Post a screenshot of your survey completion screen in on our Discord! Discord Link: https://discord.com/invite/bXBKs7czKy See you in-game! \ud83d\ude4c ",
+                "feedlabel": "Community Announcements",
+                "date": 1785756627,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630,
+                "tags": [
+                    "mod_reviewed",
+                    "ModAct_487176015_1785757373_0",
+                    "mod_require_rereview"
+                ]
+            },
+            {
+                "gid": "1839676055893523",
+                "title": "[Notice] QUIET Playtest is LIVE!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055893523",
+                "is_external_url": true,
+                "author": "natalialines",
+                "contents": "Hello, this is the QUIET development team. The Playtest for QUIET, which you've been waiting for so long, starts today! Since QUIET is a multiplayer co-op comedy horror game, we strongly recommend playing it together with your friends! \ud83e\udd1d This Playtest version includes content currently in development, and some content or systems may change upon the official release. -------------------- \ud83d\udccd How to Participate - Click 'Request Access' on the QUIET Steam Store page, and permissions will be granted sequentially. - Once granted, download and play from your Steam Library. \u2699\ufe0f Single-Player Difficulty Guide Currently, the default difficulty for single-player is set to 'Normal'. If you want to play on 'Easy' or 'Hard' difficulty in single-player, please enter the game using 'Quick Start' instead of the single-player mode. \ud83d\udcac Notes - All play data will be reset when the Playtest ends and will not transfer to the official release. - Game data may be updated/modified during the Playtest to improve quality and player experience. - The Playtest schedule may change depending on circumstances, which will be announced separately.- This playtest only supports keyboard and mouse controls. We will do our best to ensure a smooth experience with controllers in the future. -------------------- \ud83d\udce2 Share Your Feedback! After playing, please complete the survey below to leave your thoughts and suggestions! Feel free to share bugs or feedback on Discord or the Steam Community. Your feedback helps ensure a safe and perfect escape for the ducks! \ud83d\udcdd Survey: https://forms.gle/bVcznsr6dAKVUshw7 \ud83d\udd17 Discord: https://discord.com/invite/bXBKs7czKy \ud83d\udce3 Wishlist now for updates! Adding us to your Wishlist gives the team a huge boost! -------------------- Quack Quack Quack! \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1785715993,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            },
+            {
+                "gid": "1838407329267929",
+                "title": "\ud83d\udce2 Apply NOW for the QUIET Playtest!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1838407329267929",
+                "is_external_url": true,
+                "author": "natalialines",
+                "contents": "Hello, this is the QUIET development team.Sign-ups for the upcoming QUIET Steam Playtest in August have officially begun!You can request access right now on our Steam store page, so we would greatly appreciate your interest and support!--------------------\ud83c\udfae How to Join QUIET Playtest Guide\ud83d\udccd Playtest Start Date: August 3, 2026\ud83d\udccd How to Participate:- Go to the QUIET Steam Store Page- Click the 'Request Access' button under the 'Join the QUIET Playtest' section- Once the Playtest opens on August 3rd, access permissions will be granted sequentially\ud83d\udce3 Add our game to your Wishlist and stay tuned for updates!Adding the game to your Wishlist helps us immensely in creating an even better game.--------------------Quack, quack, quack. \ud83e\udd86",
+                "feedlabel": "Community Announcements",
+                "date": 1784601364,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4228630
+            }
+        ],
+        "count": 24
+    }
+}

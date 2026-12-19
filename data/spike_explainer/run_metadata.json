@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-18T17:42:26.130375+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261218_173354/rank_changes.csv",
-    "selected_appid": "4455810",
-    "selected_game_title": "WPCA: World Phasebound Control Authority",
+    "started_at": "2026-12-19T04:47:40.851381+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261219_043900/rank_changes.csv",
+    "selected_appid": "4228630",
+    "selected_game_title": "QUIET",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-15",
-    "new_snapshot_date": "2026-12-18",
+    "old_snapshot_date": "2026-12-16",
+    "new_snapshot_date": "2026-12-19",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-18T17:42:26.130392+00:00",
+    "finished_at": "2026-12-19T04:47:40.851396+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }

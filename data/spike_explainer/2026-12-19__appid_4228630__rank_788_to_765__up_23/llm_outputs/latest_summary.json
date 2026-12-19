@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-19T04:47:40.951306+00:00",
+    "timestamp": "20261219_044740",
+    "input_file": "data/spike_explainer/2026-12-19__appid_4228630__rank_788_to_765__up_23/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-19__appid_4228630__rank_788_to_765__up_23/llm_outputs/gemini_20261219_044740.md",
+    "game_title": "QUIET",
+    "appid": "4228630",
+    "duration_sec": 3.83,
+    "response_length": 3353,
+    "error": null
+}

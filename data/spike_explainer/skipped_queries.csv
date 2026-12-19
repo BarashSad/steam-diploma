@@ -1,6 +1,6 @@
 appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
-4455810,WPCA: World Phasebound Control Authority,"site:pcgamer.com ""WPCA: World Phasebound Control Authority""",press,2,tavily,False,General budget exhausted,0
-4455810,WPCA: World Phasebound Control Authority,"site:rockpapershotgun.com ""WPCA: World Phasebound Control Authority""",press,2,tavily,False,General budget exhausted,0
-4455810,WPCA: World Phasebound Control Authority,"site:ign.com ""WPCA: World Phasebound Control Authority""",press,2,tavily,False,General budget exhausted,0
-4455810,WPCA: World Phasebound Control Authority,"site:gamespot.com ""WPCA: World Phasebound Control Authority""",press,2,tavily,False,General budget exhausted,0
-4455810,WPCA: World Phasebound Control Authority,"site:game8.co ""WPCA: World Phasebound Control Authority""",press,2,tavily,False,General budget exhausted,0
+4228630,QUIET,"site:pcgamer.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
+4228630,QUIET,"site:rockpapershotgun.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
+4228630,QUIET,"site:ign.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
+4228630,QUIET,"site:gamespot.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
+4228630,QUIET,"site:game8.co ""QUIET""",press,2,tavily,False,General budget exhausted,0

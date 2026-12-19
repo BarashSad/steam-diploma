@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+4228630,QUIET,"""QUIET"" Steam",general,1,tavily,True,,5
+4228630,QUIET,"""QUIET"" trailer",general,1,tavily,True,,5
+4228630,QUIET,"""QUIET"" gameplay",general,1,tavily,True,,5
+4228630,QUIET,"""QUIET"" demo",general,1,tavily,True,,5
+4228630,QUIET,"""QUIET"" release date",general,1,tavily,True,,5
+4228630,QUIET,"""QUIET"" announcement",general,1,tavily,True,,5
+4228630,QUIET,"""QUIET"" preview",general,1,tavily,True,,5
+4228630,QUIET,"""QUIET"" review",general,1,tavily,True,,5
+4228630,QUIET,"""QUIET"" publisher",general,1,tavily,True,,5
+4228630,QUIET,"""QUIET"" developer",general,1,tavily,True,,5
+4228630,QUIET,"site:pcgamer.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
+4228630,QUIET,"site:rockpapershotgun.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
+4228630,QUIET,"site:ign.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
+4228630,QUIET,"site:gamespot.com ""QUIET""",press,2,tavily,False,General budget exhausted,0
+4228630,QUIET,"site:game8.co ""QUIET""",press,2,tavily,False,General budget exhausted,0
+4228630,QUIET,"site:reddit.com ""QUIET""",social,3,tavily,True,,0
+4228630,QUIET,"site:tiktok.com ""QUIET""",social,4,tavily,True,,5
+4228630,QUIET,"site:instagram.com ""QUIET""",social,4,tavily,True,,5
+4228630,QUIET,"site:x.com ""QUIET""",social,4,tavily,True,,5
+4228630,QUIET,"site: ""QUIET""",social,4,tavily,True,,5

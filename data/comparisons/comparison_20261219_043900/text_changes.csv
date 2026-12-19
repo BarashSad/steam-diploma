@@ -1,0 +1,4 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+2411680,Back 4 Blood 2,Back 4 Blood 2,259,255,4,4,up,none,Free,Free,False,Coming soon,May 2027,True
+2975260,PRISON OF HUSKS,PRISON OF HUSKS,191,192,-1,1,down,none,Free,Free,False,"Jan 27, 2027",2027,True
+3802140,Cassette Beasts 2002,Cassette Beasts 2002,432,432,0,0,stable,none,Free,Free,False,March 2027,"Mar 4, 2027",True
