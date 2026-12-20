@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-20T04:36:24.808556+00:00",
+    "timestamp": "20261220_043624",
+    "input_file": "data/spike_explainer/2026-12-20__appid_2494670__rank_351_to_333__up_18/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-20__appid_2494670__rank_351_to_333__up_18/llm_outputs/gemini_20261220_043624.md",
+    "game_title": "Marvel's Iron Man",
+    "appid": "2494670",
+    "duration_sec": 3.9,
+    "response_length": 3519,
+    "error": null
+}
