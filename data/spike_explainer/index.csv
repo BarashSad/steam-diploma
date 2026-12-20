@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-20T04:36:14.162689+00:00,2494670,Marvel's Iron Man,data/spike_explainer/2026-12-20__appid_2494670__rank_351_to_333__up_18,18,70,data/spike_explainer/2026-12-20__appid_2494670__rank_351_to_333__up_18/llm_summary_input.md
+2026-12-20T17:12:45.464170+00:00,5402540,UNFIT,data/spike_explainer/2026-12-20__appid_5402540__rank_1065_to_1019__up_46,46,90,data/spike_explainer/2026-12-20__appid_5402540__rank_1065_to_1019__up_46/llm_summary_input.md

@@ -1,8 +1,8 @@
 {
-    "started_at": "2026-12-20T04:36:24.721975+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261220_042746/rank_changes.csv",
-    "selected_appid": "2494670",
-    "selected_game_title": "Marvel's Iron Man",
+    "started_at": "2026-12-20T17:12:54.721592+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261220_170413/rank_changes.csv",
+    "selected_appid": "5402540",
+    "selected_game_title": "UNFIT",
     "top_n": 1,
     "old_snapshot_date": "2026-12-17",
     "new_snapshot_date": "2026-12-20",
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-20T04:36:24.721988+00:00",
+    "finished_at": "2026-12-20T17:12:54.721620+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
