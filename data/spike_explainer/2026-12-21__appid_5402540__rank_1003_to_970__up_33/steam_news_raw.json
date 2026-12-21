@@ -1,0 +1,95 @@
+{
+    "appnews": {
+        "appid": 5402540,
+        "newsitems": [
+            {
+                "gid": "1852363463737864",
+                "title": "\ud83d\udd25 Major UNFIT Update: New Maps & 70,000 Wishlists!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737864",
+                "is_external_url": true,
+                "author": "w.",
+                "contents": "\ud83c\udfed Familiar Trials, New Maps We\u2019ve added new maps to trials already in the UNFIT demo. The original maps are still in the game and rotate alongside the new ones. You might play a trial on a familiar map one round and in a new location the next time it comes up. The rules haven\u2019t changed, but the new maps have different layouts, routes, and obstacles. Try both versions with your friends and see which one you like better. \ud83d\udd79\ufe0f Quarantine on the Arcade Cabinet While you\u2019re waiting for friends, head over to the arcade cabinet in the lobby and give Quarantine a go. \u2764\ufe0f Thank You for 70,000 Wishlists! UNFIT has been added to wishlists 70,000 times. Thanks for getting your friends into the demo, sending us clips, and telling us what works and what needs fixing. And a special thanks to anyone who can still laugh after the same friend screws them over for the third time in one night. \ud83d\udcac UNFIT Discord Find people to play with, share a clip, suggest an idea, or report a bug on our Discord. Tried the new maps? Tell us which one you want to play again. Join the UNFIT Discord See you on shift!",
+                "feedlabel": "Community Announcements",
+                "date": 1797610073,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5402540,
+                "tags": [
+                    "mod_reviewed",
+                    "ModAct_1827889981_1797610867_0",
+                    "mod_require_rereview"
+                ]
+            },
+            {
+                "gid": "1851729137123862",
+                "title": "A new level for the weekend, and Drop is back!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123862",
+                "is_external_url": true,
+                "author": "w.",
+                "contents": "Hey everyone! This weekend, we have a brand-new level, a returning trial, a revamped lobby, and a range of improvements to the UNFIT demo. A new level and the return of Drop This weekend, a brand-new trial, Crane, is coming to the demo. We\u2019re also bringing back Drop, which was previously available in the game. Both levels are available this weekend only: we\u2019ll remove them from the demo on Monday. Gather your friends and play while you can! Make the lobby your own The lobby now has seven permanent looks: Standard, Factory, 90s Home, Playroom, Abandoned, Supervisor\u2019s Office, and Modern. Unlock new looks with FIT stamps and open the catalog at the sign next to the mirror. The host chooses the look for the entire lobby, so everyone sees the same interior. A shared drawing board in every lobby: pick a chalk color, draw together, and leave something funny for your friends. Drivable toy cars in several lobby styles. Take them for a spin and try drifting on the road rugs! Seasonal decorations during themed events. New Night Shift sports gloves. Improvements and fixes Addressed several causes of crashes and freezes, including Vulkan-related issues. Improved shift loading and resource cleanup between trials. Fixed cases where a round could keep running after players disconnected during the countdown. Improved synchronization of the passenger\u2019s shooting pose in Write-Off. Polished the rifle optics, zoom and hand animations in the finals. Updated the phone\u2019s ringtone in Quiet Hour. Thank you to everyone who plays, shares feedback and helps us find bugs. Your reports help us make UNFIT better with every update. Join our official Discord community Looking for teammates, want to share a funny moment, suggest an idea or report a bug? Join UNFIT Community! We have dedicated English, Russian and Chinese sections where you can chat with other players, follow news and get in touch with the developers. Join UNFIT Community on Discord See you on shift!",
+                "feedlabel": "Community Announcements",
+                "date": 1797099917,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5402540
+            },
+            {
+                "gid": "1851729137120043",
+                "title": "Thank you for 40,000+ wishlists!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120043",
+                "is_external_url": true,
+                "author": "w.",
+                "contents": "More than 40,000 players have added UNFIT to their wishlists! There are only two of us, and for such a small team, this is an incredible milestone and a sign that all our hard work is paying off. Thank you to everyone who plays the demo, invites friends, shares their experiences, and helps us find bugs. We continue working on the game every day: improving performance, fixing bugs, adding new features, and preparing content for the full release. Many of these changes are inspired by your suggestions. We have launched the official UNFIT Discord server! Our community now has a place of its own. Find teammates, share your best moments, suggest ideas, report bugs, and discuss the game with other players and the developers. We have dedicated sections for English, Russian, and Chinese speakers. Join UNFIT Community on Discord Thank you for supporting our project. There is much more to come! See you on shift!",
+                "feedlabel": "Community Announcements",
+                "date": 1797004877,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5402540
+            },
+            {
+                "gid": "1851095567584992",
+                "title": "Thank you for 10,000+ wishlists!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567584992",
+                "is_external_url": true,
+                "author": "w.",
+                "contents": "A week ago the UNFIT demo came out on Steam, and since then you've added the game to your wishlist more than 10,000 times. At the peak, more than 7,800 people were playing at once. These are huge numbers for us, and we're really proud of this week.Thank you to everyone who jumped in, invited friends and ran a shift. Special thanks to everyone who left a review or told us about a problem. We read everything, and your messages are exactly what helps us make the game better.What this update fixes:Crashes, especially on integrated Intel graphics.Freezes and stutters during loading and in the middle of trials.Extra hands in the final shootout.The darts counter overlapping the hint.Bugs in Checkers, Rafting, the arcade snake game and other small things you reported.Found a problem? Tell us:Open the UNFIT page on Steam.Click Discussions (in the Community Hub).Click Start a New Discussion and describe what happened: which level, what you were doing, and what graphics card you have.If the game crashed or froze, attach the text from journal.txt. To find it: in your Steam Library, right-click UNFIT \u2192 Manage \u2192 Browse local files \u2192 logs folder.We'll look at every problem and fix it.If you enjoyed the game, wishlist UNFIT and leave a review for the demo. It really helps us. See you on shift!",
+                "feedlabel": "Community Announcements",
+                "date": 1796580654,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5402540
+            },
+            {
+                "gid": "1851095567580903",
+                "title": "Three new levels in the demo, this weekend only!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580903",
+                "is_external_url": true,
+                "author": "w.",
+                "contents": "Thank you so much!These past few days, a huge number of people have played the UNFIT demo. There are literally thousands of you. You got together with friends at our cozy plant, wrote to us and left reviews, and almost all of them are positive. We're a team of just two people, this means a lot to us, and we keep working for you.Yesterday we quietly updated the demo and didn't get a chance to tell you, so here we are. It has three new levels, and they're only here until Monday, so call your friends and play them while you can:Drop (free-for-all): fly down the shaft in one piece and land among the first.Rope (team): win the tug of war. The losing team gets yanked into the abyss.Rafting (team): row in sync, get there first, and whack other boats with your oar.FixesLots of small tweaks.The game crashes and freezes less often: we fixed lots of bugs from your reports.The game uses less memory.On integrated AMD graphics, the game now switches to OpenGL by itself if Vulkan can't handle it.Enjoy UNFIT? Add it to your wishlist so you don't miss the full release in early 2027. You'll get a notification at launch, and it helps us a lot. It's more fun with friends ",
+                "feedlabel": "Community Announcements",
+                "date": 1796454059,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5402540
+            },
+            {
+                "gid": "1850460853000144",
+                "title": "The UNFIT demo is now on Steam!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853000144",
+                "is_external_url": true,
+                "author": "\u0421\u043b\u0430\u0432\u0430 \u0420\u0443\u0441\u0441\u043a\u0438\u0445",
+                "contents": "The UNFIT demo is out, and it's free!Gather up to 7 friends and clock in for your shift. Every trial takes place in its own section of the plant, and whoever holds out the longest wins.What's in the demo:7 free-for-all trials: Drift, Quiet Hour, Traffic, Tag, Elevator, The Drum, Winch3 team trials: Write-Off, Signal Check, Rallya duel after every trialvoice chat: eliminated players can hear each other, but the living can't hear themEnjoyed it? Wishlist UNFIT so you don't miss the full game's release in early 2027 ",
+                "feedlabel": "Community Announcements",
+                "date": 1796063071,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5402540,
+                "tags": [
+                    "mod_reviewed",
+                    "ModAct_770318842_1796063160_0"
+                ]
+            }
+        ],
+        "count": 6
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-21T21:05:36.170206+00:00",
+    "timestamp": "20261221_210536",
+    "input_file": "data/spike_explainer/2026-12-21__appid_5402540__rank_1003_to_970__up_33/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-21__appid_5402540__rank_1003_to_970__up_33/llm_outputs/gemini_20261221_210536.md",
+    "game_title": "UNFIT",
+    "appid": "5402540",
+    "duration_sec": 5.37,
+    "response_length": 3100,
+    "error": null
+}

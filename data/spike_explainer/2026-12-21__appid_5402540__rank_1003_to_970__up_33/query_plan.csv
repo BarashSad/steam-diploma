@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5402540,UNFIT,"""UNFIT"" Steam",general,1,tavily,True,,5
+5402540,UNFIT,"""UNFIT"" trailer",general,1,tavily,True,,5
+5402540,UNFIT,"""UNFIT"" gameplay",general,1,tavily,True,,5
+5402540,UNFIT,"""UNFIT"" demo",general,1,tavily,True,,5
+5402540,UNFIT,"""UNFIT"" release date",general,1,tavily,True,,5
+5402540,UNFIT,"""UNFIT"" announcement",general,1,tavily,True,,5
+5402540,UNFIT,"""UNFIT"" preview",general,1,tavily,True,,5
+5402540,UNFIT,"""UNFIT"" review",general,1,tavily,True,,5
+5402540,UNFIT,"""UNFIT"" publisher",general,1,tavily,True,,5
+5402540,UNFIT,"""UNFIT"" developer",general,1,tavily,True,,5
+5402540,UNFIT,"site:pcgamer.com ""UNFIT""",press,2,tavily,False,General budget exhausted,0
+5402540,UNFIT,"site:rockpapershotgun.com ""UNFIT""",press,2,tavily,False,General budget exhausted,0
+5402540,UNFIT,"site:ign.com ""UNFIT""",press,2,tavily,False,General budget exhausted,0
+5402540,UNFIT,"site:gamespot.com ""UNFIT""",press,2,tavily,False,General budget exhausted,0
+5402540,UNFIT,"site:game8.co ""UNFIT""",press,2,tavily,False,General budget exhausted,0
+5402540,UNFIT,"site:reddit.com ""UNFIT""",social,3,tavily,True,,0
+5402540,UNFIT,"site:tiktok.com ""UNFIT""",social,4,tavily,True,,5
+5402540,UNFIT,"site:instagram.com ""UNFIT""",social,4,tavily,True,,5
+5402540,UNFIT,"site:x.com ""UNFIT""",social,4,tavily,True,,5
+5402540,UNFIT,"site: ""UNFIT""",social,4,tavily,True,,5
