@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5639770,PESTBOUND,"""PESTBOUND"" Steam",general,1,tavily,True,,5
+5639770,PESTBOUND,"""PESTBOUND"" trailer",general,1,tavily,True,,5
+5639770,PESTBOUND,"""PESTBOUND"" gameplay",general,1,tavily,True,,5
+5639770,PESTBOUND,"""PESTBOUND"" demo",general,1,tavily,True,,5
+5639770,PESTBOUND,"""PESTBOUND"" release date",general,1,tavily,True,,5
+5639770,PESTBOUND,"""PESTBOUND"" announcement",general,1,tavily,True,,5
+5639770,PESTBOUND,"""PESTBOUND"" preview",general,1,tavily,True,,5
+5639770,PESTBOUND,"""PESTBOUND"" review",general,1,tavily,True,,5
+5639770,PESTBOUND,"""PESTBOUND"" publisher",general,1,tavily,True,,5
+5639770,PESTBOUND,"""PESTBOUND"" developer",general,1,tavily,True,,5
+5639770,PESTBOUND,"site:pcgamer.com ""PESTBOUND""",press,2,tavily,False,General budget exhausted,0
+5639770,PESTBOUND,"site:rockpapershotgun.com ""PESTBOUND""",press,2,tavily,False,General budget exhausted,0
+5639770,PESTBOUND,"site:ign.com ""PESTBOUND""",press,2,tavily,False,General budget exhausted,0
+5639770,PESTBOUND,"site:gamespot.com ""PESTBOUND""",press,2,tavily,False,General budget exhausted,0
+5639770,PESTBOUND,"site:game8.co ""PESTBOUND""",press,2,tavily,False,General budget exhausted,0
+5639770,PESTBOUND,"site:reddit.com ""PESTBOUND""",social,3,tavily,True,,0
+5639770,PESTBOUND,"site:tiktok.com ""PESTBOUND""",social,4,tavily,True,,5
+5639770,PESTBOUND,"site:instagram.com ""PESTBOUND""",social,4,tavily,True,,5
+5639770,PESTBOUND,"site:x.com ""PESTBOUND""",social,4,tavily,True,,5
+5639770,PESTBOUND,"site: ""PESTBOUND""",social,4,tavily,True,,5
