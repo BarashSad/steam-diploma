@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5241360,Vampire Survivors: Final Update,"""Vampire Survivors: Final Update"" Steam",general,1,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"""Vampire Survivors: Final Update"" trailer",general,1,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"""Vampire Survivors: Final Update"" gameplay",general,1,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"""Vampire Survivors: Final Update"" demo",general,1,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"""Vampire Survivors: Final Update"" release date",general,1,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"""Vampire Survivors: Final Update"" announcement",general,1,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"""Vampire Survivors: Final Update"" preview",general,1,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"""Vampire Survivors: Final Update"" review",general,1,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"""Vampire Survivors: Final Update"" publisher",general,1,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"""Vampire Survivors: Final Update"" developer",general,1,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"site:pcgamer.com ""Vampire Survivors: Final Update""",press,2,tavily,False,General budget exhausted,0
+5241360,Vampire Survivors: Final Update,"site:rockpapershotgun.com ""Vampire Survivors: Final Update""",press,2,tavily,False,General budget exhausted,0
+5241360,Vampire Survivors: Final Update,"site:ign.com ""Vampire Survivors: Final Update""",press,2,tavily,False,General budget exhausted,0
+5241360,Vampire Survivors: Final Update,"site:gamespot.com ""Vampire Survivors: Final Update""",press,2,tavily,False,General budget exhausted,0
+5241360,Vampire Survivors: Final Update,"site:game8.co ""Vampire Survivors: Final Update""",press,2,tavily,False,General budget exhausted,0
+5241360,Vampire Survivors: Final Update,"site:reddit.com ""Vampire Survivors: Final Update""",social,3,tavily,True,,0
+5241360,Vampire Survivors: Final Update,"site:tiktok.com ""Vampire Survivors: Final Update""",social,4,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"site:instagram.com ""Vampire Survivors: Final Update""",social,4,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"site:x.com ""Vampire Survivors: Final Update""",social,4,tavily,True,,5
+5241360,Vampire Survivors: Final Update,"site: ""Vampire Survivors: Final Update""",social,4,tavily,True,,5
