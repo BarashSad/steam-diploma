@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+4258880,Basement To The Sky,"""Basement To The Sky"" Steam",general,1,tavily,True,,5
+4258880,Basement To The Sky,"""Basement To The Sky"" trailer",general,1,tavily,True,,5
+4258880,Basement To The Sky,"""Basement To The Sky"" gameplay",general,1,tavily,True,,5
+4258880,Basement To The Sky,"""Basement To The Sky"" demo",general,1,tavily,True,,5
+4258880,Basement To The Sky,"""Basement To The Sky"" release date",general,1,tavily,True,,5
+4258880,Basement To The Sky,"""Basement To The Sky"" announcement",general,1,tavily,True,,5
+4258880,Basement To The Sky,"""Basement To The Sky"" preview",general,1,tavily,True,,5
+4258880,Basement To The Sky,"""Basement To The Sky"" review",general,1,tavily,True,,5
+4258880,Basement To The Sky,"""Basement To The Sky"" publisher",general,1,tavily,True,,5
+4258880,Basement To The Sky,"""Basement To The Sky"" developer",general,1,tavily,True,,5
+4258880,Basement To The Sky,"site:pcgamer.com ""Basement To The Sky""",press,2,tavily,False,General budget exhausted,0
+4258880,Basement To The Sky,"site:rockpapershotgun.com ""Basement To The Sky""",press,2,tavily,False,General budget exhausted,0
+4258880,Basement To The Sky,"site:ign.com ""Basement To The Sky""",press,2,tavily,False,General budget exhausted,0
+4258880,Basement To The Sky,"site:gamespot.com ""Basement To The Sky""",press,2,tavily,False,General budget exhausted,0
+4258880,Basement To The Sky,"site:game8.co ""Basement To The Sky""",press,2,tavily,False,General budget exhausted,0
+4258880,Basement To The Sky,"site:reddit.com ""Basement To The Sky""",social,3,tavily,True,,0
+4258880,Basement To The Sky,"site:tiktok.com ""Basement To The Sky""",social,4,tavily,True,,5
+4258880,Basement To The Sky,"site:instagram.com ""Basement To The Sky""",social,4,tavily,True,,5
+4258880,Basement To The Sky,"site:x.com ""Basement To The Sky""",social,4,tavily,True,,5
+4258880,Basement To The Sky,"site: ""Basement To The Sky""",social,4,tavily,True,,5

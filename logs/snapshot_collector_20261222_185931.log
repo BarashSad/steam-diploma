@@ -1,0 +1,101 @@
+2026-12-22 18:59:31,910 [INFO] Steam Snapshot Collector Started.
+2026-12-22 18:59:31,911 [INFO] Speed Mode: fast
+2026-12-22 18:59:31,911 [INFO] Work Dir: /home/runner/work/steam-diploma/steam-diploma/data/snapshots
+2026-12-22 18:59:31,911 [INFO] Base Output Dir: .
+2026-12-22 18:59:31,911 [INFO] Page 1 | Collected: 0
+2026-12-22 18:59:35,044 [INFO] Pacing: sleep 1.3s
+2026-12-22 18:59:36,308 [INFO] Page 2 | Collected: 0
+2026-12-22 18:59:37,233 [INFO] Pacing: sleep 1.1s
+2026-12-22 18:59:38,288 [INFO] Page 3 | Collected: 0
+2026-12-22 18:59:39,252 [INFO] Pacing: sleep 1.5s
+2026-12-22 18:59:40,723 [INFO] Page 4 | Collected: 0
+2026-12-22 18:59:42,261 [INFO] Pacing: sleep 1.1s
+2026-12-22 18:59:43,390 [INFO] Page 5 | Collected: 0
+2026-12-22 18:59:44,241 [INFO] Pacing: sleep 0.6s
+2026-12-22 18:59:44,861 [INFO] Page 6 | Collected: 0
+2026-12-22 18:59:45,738 [INFO] Pacing: sleep 0.7s
+2026-12-22 18:59:46,478 [INFO] Page 7 | Collected: 0
+2026-12-22 18:59:47,373 [INFO] Pacing: sleep 1.5s
+2026-12-22 18:59:48,823 [INFO] Page 8 | Collected: 0
+2026-12-22 18:59:50,105 [INFO] Pacing: sleep 1.2s
+2026-12-22 18:59:51,305 [INFO] Page 9 | Collected: 0
+2026-12-22 18:59:52,275 [INFO] Pacing: sleep 0.6s
+2026-12-22 18:59:52,890 [INFO] Page 10 | Collected: 0
+2026-12-22 18:59:54,315 [INFO] Pacing: sleep 1.4s
+2026-12-22 18:59:55,696 [INFO] Page 11 | Collected: 250
+2026-12-22 18:59:56,862 [INFO] Pacing: sleep 1.1s
+2026-12-22 18:59:57,937 [INFO] Page 12 | Collected: 250
+2026-12-22 18:59:59,261 [INFO] Pacing: sleep 0.8s
+2026-12-22 19:00:00,024 [INFO] Page 13 | Collected: 250
+2026-12-22 19:00:00,998 [INFO] Pacing: sleep 1.0s
+2026-12-22 19:00:01,980 [INFO] Page 14 | Collected: 250
+2026-12-22 19:00:02,957 [INFO] Pacing: sleep 0.5s
+2026-12-22 19:00:03,464 [INFO] Page 15 | Collected: 250
+2026-12-22 19:00:04,876 [INFO] Pacing: sleep 0.8s
+2026-12-22 19:00:05,685 [INFO] Page 16 | Collected: 250
+2026-12-22 19:00:06,246 [INFO] Pacing: sleep 0.5s
+2026-12-22 19:00:06,750 [INFO] Page 17 | Collected: 250
+2026-12-22 19:00:07,419 [INFO] Pacing: sleep 1.3s
+2026-12-22 19:00:08,746 [INFO] Page 18 | Collected: 250
+2026-12-22 19:00:09,190 [INFO] Pacing: sleep 0.8s
+2026-12-22 19:00:09,996 [INFO] Page 19 | Collected: 250
+2026-12-22 19:00:10,378 [INFO] Pacing: sleep 1.0s
+2026-12-22 19:00:11,353 [INFO] Page 20 | Collected: 250
+2026-12-22 19:00:11,871 [INFO] Pacing: sleep 1.0s
+2026-12-22 19:00:12,852 [INFO] Page 21 | Collected: 500
+2026-12-22 19:00:13,158 [INFO] Pacing: sleep 1.4s
+2026-12-22 19:00:14,516 [INFO] Page 22 | Collected: 500
+2026-12-22 19:00:14,815 [INFO] Pacing: sleep 1.1s
+2026-12-22 19:00:15,936 [INFO] Page 23 | Collected: 500
+2026-12-22 19:00:16,526 [INFO] Pacing: sleep 1.0s
+2026-12-22 19:00:17,531 [INFO] Page 24 | Collected: 500
+2026-12-22 19:00:17,824 [INFO] Pacing: sleep 1.0s
+2026-12-22 19:00:18,777 [INFO] Page 25 | Collected: 500
+2026-12-22 19:00:19,090 [INFO] Pacing: sleep 1.2s
+2026-12-22 19:00:20,334 [INFO] Page 26 | Collected: 500
+2026-12-22 19:00:20,587 [INFO] Pacing: sleep 0.5s
+2026-12-22 19:00:21,088 [INFO] Page 27 | Collected: 500
+2026-12-22 19:00:21,345 [INFO] Pacing: sleep 1.5s
+2026-12-22 19:00:22,800 [INFO] Page 28 | Collected: 500
+2026-12-22 19:00:23,169 [INFO] Pacing: sleep 1.2s
+2026-12-22 19:00:24,322 [INFO] Page 29 | Collected: 500
+2026-12-22 19:00:24,563 [INFO] Pacing: sleep 0.7s
+2026-12-22 19:00:25,288 [INFO] Page 30 | Collected: 500
+2026-12-22 19:00:25,548 [INFO] Pacing: sleep 1.4s
+2026-12-22 19:00:26,902 [INFO] Page 31 | Collected: 750
+2026-12-22 19:00:26,985 [WARNING] Block detected on page 31: HTTP 429
+2026-12-22 19:00:26,986 [INFO] Saved raw HTML for debugging: blocked_0031.html
+2026-12-22 19:00:26,986 [WARNING] Initiating ADAPTIVE THROTTLING. Sleeping 180s, switching to SAFE mode.
+2026-12-22 19:03:26,986 [INFO] Pacing: sleep 60.8s | Short Cooldown: 53.5s
+2026-12-22 19:04:27,788 [INFO] Page 31 | Collected: 750
+2026-12-22 19:04:28,235 [INFO] Pacing: sleep 4.0s
+2026-12-22 19:04:32,236 [INFO] Page 32 | Collected: 750
+2026-12-22 19:04:32,468 [INFO] Pacing: sleep 7.4s
+2026-12-22 19:04:39,828 [INFO] Page 33 | Collected: 750
+2026-12-22 19:04:40,134 [INFO] Pacing: sleep 5.1s
+2026-12-22 19:04:45,276 [INFO] Page 34 | Collected: 750
+2026-12-22 19:04:45,498 [INFO] Pacing: sleep 6.7s
+2026-12-22 19:04:52,164 [INFO] Page 35 | Collected: 750
+2026-12-22 19:04:52,389 [INFO] Pacing: sleep 7.8s
+2026-12-22 19:05:00,201 [INFO] Page 36 | Collected: 750
+2026-12-22 19:05:00,544 [INFO] Pacing: sleep 4.5s
+2026-12-22 19:05:05,025 [INFO] Page 37 | Collected: 750
+2026-12-22 19:05:05,257 [INFO] Pacing: sleep 4.5s
+2026-12-22 19:05:09,719 [INFO] Page 38 | Collected: 750
+2026-12-22 19:05:09,948 [INFO] Pacing: sleep 4.8s
+2026-12-22 19:05:14,761 [INFO] Page 39 | Collected: 750
+2026-12-22 19:05:15,066 [INFO] Pacing: sleep 4.8s
+2026-12-22 19:05:19,903 [INFO] Page 40 | Collected: 750
+2026-12-22 19:05:20,152 [INFO] Pacing: sleep 218.8s | Long Cooldown: 211.1s
+2026-12-22 19:08:58,958 [INFO] Page 41 | Collected: 1000
+2026-12-22 19:08:59,306 [INFO] Pacing: sleep 6.7s
+2026-12-22 19:09:05,994 [INFO] Page 42 | Collected: 1000
+2026-12-22 19:09:06,399 [INFO] Pacing: sleep 5.8s
+2026-12-22 19:09:12,151 [INFO] Page 43 | Collected: 1000
+2026-12-22 19:09:12,399 [INFO] Pacing: sleep 5.3s
+2026-12-22 19:09:17,649 [INFO] Page 44 | Collected: 1000
+2026-12-22 19:09:17,832 [WARNING] Block detected on page 44: Suspicious term found: 'captcha'
+2026-12-22 19:09:17,832 [INFO] Saved raw HTML for debugging: blocked_0044.html
+2026-12-22 19:09:17,832 [ERROR] Blocked again even after safe mode. Stopping gracefully.
+2026-12-22 19:09:17,833 [INFO] Crawl stopped. Reason: adaptive_throttle_failed_page_44. Finalizing...
+2026-12-22 19:09:17,833 [INFO] Merging intermediate pages from work_dir: /home/runner/work/steam-diploma/steam-diploma/data/snapshots/data/snapshots/_in_progress/154124e4-6580-40aa-af6d-2697f2504e1f
