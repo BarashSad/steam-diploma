@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-22T19:09:20.535239+00:00,4258880,Basement To The Sky,data/spike_explainer/2026-12-22__appid_4258880__rank_918_to_884__up_34,34,85,data/spike_explainer/2026-12-22__appid_4258880__rank_918_to_884__up_34/llm_summary_input.md
+2026-12-23T05:41:05.412389+00:00,4258880,Basement To The Sky,data/spike_explainer/2026-12-23__appid_4258880__rank_884_to_861__up_23,23,70,data/spike_explainer/2026-12-23__appid_4258880__rank_884_to_861__up_23/llm_summary_input.md
