@@ -1,0 +1,182 @@
+{
+    "appnews": {
+        "appid": 4455810,
+        "newsitems": [
+            {
+                "gid": "1852363463751138",
+                "title": "As Our WPCA Closed Alpha Test Comes to a Close",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751138",
+                "is_external_url": true,
+                "author": "WPCA OPS",
+                "contents": "Hello, everyone! We're Team Canary. The WPCA Closed Alpha Test (CAT) has officially come to an end. First and foremost, we would like to sincerely thank everyone who took the time to experience this early version of WPCA and shared their thoughts and feedback with us. This test was a meaningful opportunity to share WPCA as it continues to take shape and discover, together with you, the direction we should take moving forward. Watching you engage in intense battles against Phasebounds, discover new strategies alongside your fellow Operators, and push your own limits has been both a joy and a source of inspiration for our development team. Your warm encouragement, honest feedback about where we fell short, and thoughtful suggestions are all helping shape the future of WPCA. \ud83d\udcac Your Key Feedback Throughout the CAT, we received a wide range of feedback covering many aspects of the game. In particular, many of your comments focused on WPCA's core combat experience, including weapon actions, controls and lock-on, and weapon variety and performance. We've summarized some of the most frequently raised suggestions below. Weapon Actions \u2014 Expanded weapon combos and follow-up moves, improved usefulness of aerial attacks, improvements to Pile Bunker controls and moves Controls and Lock-on \u2014 Improved control responsiveness, attack direction correction toward locked-on targets, body-part lock-on, improvements to the lock-on camera Weapon Types and Performance \u2014 Additional weapon types, improved attack effects of Dimension Fixtures Character and Art \u2014 Expanded character customization, improved art quality Hunting and Farming \u2014 Options to lock random equipment stats and reforge equipment Information and Guidance \u2014 More detailed explanations of in-game terminology, controls, and skills Our development team takes these suggestions seriously and is looking into the context behind each one, along with your actual gameplay experiences. We are also gathering and reviewing the many other suggestions you shared beyond those listed above. With this feedback, we will carefully consider WPCA's development direction and areas that need improvement, using your insights to inform future development. We will continue to build upon what you enjoyed, carefully consider where we fell short, and work toward bringing you an even better WPCA. \ud83d\udcdd Share Your Feedback If you haven't completed our Player Feedback Survey yet, we'd love to hear about the moments you enjoyed, the areas you felt could be improved, and what you hope to see in the future of WPCA. The survey will remain open until January 1, 14:59 UTC, even after the test ends. Every piece of honest feedback helps us make WPCA a better game. \ud83d\udc49 Take the Player Feedback Survey \u2b50 Stay With Us on the Road Ahead The test may be over, but our journey is only beginning. We'll continue sharing development updates and news through our official community and social channels. If you enjoyed your time with WPCA, please add the game to your wishlist, join our official Discord, and follow us on X to stay connected as our journey continues. \u2b50 Wishlist WPCA on Steam \ud83d\udcac Join Our Official Discord \ud83d\udce2 Follow Us on X Your interest and support give us the motivation to keep building a better game. Thank you once again to everyone who helped us discover WPCA's potential and took these first steps alongside us. We look forward to returning with an even better WPCA and more news to share. Team Canary",
+                "feedlabel": "Community Announcements",
+                "date": 1797940876,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4455810
+            },
+            {
+                "gid": "1852363463735166",
+                "title": "WPCA CAT Patch Notes | December 18",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463735166",
+                "is_external_url": true,
+                "author": "WPCA OPS",
+                "contents": "\u2705 Patch Now Live The patch went live at 08:00 UTC on December 18. Please update your game to the latest version before playing. Hello, this is the WPCA Team! Since the start of the Closed Alpha Test (CAT), we have been reviewing your valuable feedback and reports and preparing a patch to provide a more stable and seamless gameplay experience. The patch is planned for December 18. We will update this announcement once the exact schedule is confirmed. Here are the key fixes and improvements. Co-op Fixed an issue that caused an error when a third and fourth Operator attempted to join the game lobby at the same time. Fixed an issue where the boss stopped moving and gameplay was interrupted after Dimension Fixtures hit the boss simultaneously during co-op play. Missions & Combat Fixed an issue where immediately selecting the revive option caused the mission to forcibly end. Fixed an issue that caused an error when returning to the title screen immediately after retreating to the lobby following a Phasebound map transition. Fixed an intermittent error during a specific attack pattern of the Red Mask Mutated Variant. Fixed some issues in the Training Room. Improved dodge roll responsiveness when directional input and dodge roll input are performed at nearly the same time while idle. UI & Stability Fixed an issue where UI text disappeared on ultrawide resolutions. Fixed an issue where parts of the skip UI remained on screen. Fixed numerous other issues that could cause the game to crash. \u2b50 Add WPCA to Your Wishlist! Once the patch is applied, you will be able to visit each platform's store directly using the button on the game's title screen. If you're enjoying WPCA, please add it to your wishlist and join us on our ongoing development journey as we share more news and updates. Your interest and support mean a great deal to us as we continue to develop WPCA. Thank you to everyone participating in the Closed Alpha Test and sharing your valuable feedback. We will continue listening to your feedback and working to provide a better gameplay experience. Thank you! The WPCA Team",
+                "feedlabel": "Community Announcements",
+                "date": 1797567970,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4455810,
+                "tags": [
+                    "mod_reviewed",
+                    "ModAct_1434573178_1797574561_0",
+                    "mod_require_rereview"
+                ]
+            },
+            {
+                "gid": "1852363463723261",
+                "title": "A Letter from the Producer",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723261",
+                "is_external_url": true,
+                "author": "WPCA OPS",
+                "contents": "",
+                "feedlabel": "Community Announcements",
+                "date": 1797401090,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4455810,
+                "tags": [
+                    "mod_reviewed",
+                    "ModAct_1896160435_1797402049_0",
+                    "mod_require_rereview"
+                ]
+            },
+            {
+                "gid": "1852363463722496",
+                "title": "WPCA: World Phasebound Control Authority \u2013 Closed Alpha Test Begins!",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463722496",
+                "is_external_url": true,
+                "author": "WPCA OPS",
+                "contents": "Hello, everyone! We're Team Canary. First of all, thank you for your incredible interest in and support for WPCA: World Phasebound Control Authority. The WPCA Closed Alpha Test runs from December 16 to 22, giving selected testers a chance to experience WPCA's hunting action firsthand. This test marks an important milestone in our development. Through your gameplay experiences and feedback, we hope to better understand what makes WPCA enjoyable and where we can improve. \ud83d\udcc5 Closed Alpha Test Schedule December 16, 00:00 \u2013 December 22, 12:00 UTC \ud83d\udd11 How to Participate Invitation emails have been sent to selected testers. Selected testers can check their test keys on the official WPCA website starting at 00:00 UTC on December 16. \ud83d\udd17 Check your test key Please refer to your invitation email for detailed instructions. Participation in this Closed Alpha Test is limited to selected testers. \ud83d\udee0\ufe0f Key Fixes and Improvements Before the Test Ahead of the Closed Alpha Test, we've implemented fixes and improvements based on feedback received during pre-test gameplay and issues identified, aiming to provide a more stable and smoother gameplay experience. Bug Fixes Fixed a crash at a specific location during the Standard Variant Red Mask isolation mission in the main quest. Fixed a crash when retreating on the metro map before entering combat. Fixed a crash when continuing the game after opening and closing the costume page at least once and returning to the title screen. Fixed an issue where the Vitamin Jelly consumable effect was not applied correctly. Fixed an issue where the Q character could not be entered in the co-op mission session ID field when using a keyboard and mouse. Improvements The game now launches in English by default when the system language is not supported. Multiplayer sessions now remain active after completing a co-op mission, allowing players to continue other missions together. We will continue listening to your feedback, responding promptly to identified issues, and working to deliver a better gameplay experience. \ud83d\udcac Help Us Shape WPCA WPCA is still in the early stages of development. The test build may contain bugs, unfinished content, and elements that are subject to change. We encourage you to share your gameplay experiences and feedback, including what you enjoyed and what you think could be improved. We've opened dedicated channels for bug reports, game feedback, and general questions on our official Discord server. \ud83d\udd17 Join our official Discord We welcome all feedback and look forward to learning from your experiences. Thank You for Being Part of Our Journey Whether you're joining us for this Closed Alpha Test or following WPCA's development, thank you for being part of our community. There's much more to come from WPCA, and we look forward to sharing it with you as development continues. Wishlist WPCA on Steam and stay tuned for future updates! \u2014 Team Canary",
+                "feedlabel": "Community Announcements",
+                "date": 1797379162,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4455810,
+                "tags": [
+                    "mod_reviewed",
+                    "ModAct_1890460210_1797379874_0",
+                    "mod_require_rereview"
+                ]
+            },
+            {
+                "gid": "1851095567566293",
+                "title": "\u0412 WPCA: World Phasebound Control Authority \u043f\u043e\u043a\u0430\u0437\u0430\u043b\u0438 \u043e\u0445\u043e\u0442\u0443 \u043d\u0430 \u043f\u0430\u0440\u0430\u043d\u043e\u0440\u043c\u0430\u043b\u044c\u043d\u044b\u0445 \u0432\u0440\u0430\u0433\u043e\u0432",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u0430\u044f \u0433\u0440\u0443\u043f\u043f\u0430/1851095567566293",
+                "is_external_url": true,
+                "author": "",
+                "contents": "\u0421\u0442\u0443\u0434\u0438\u044f 5minlab Corp. \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u043b\u0430 \u0445\u043e\u0440\u0440\u043e\u0440\u043d\u044b\u0439 \u0440\u043e\u043b\u0435\u0432\u043e\u0439 \u044d\u043a\u0448\u0435\u043d WPCA: World Phasebound Control Authority. \u0420\u043e\u043b\u0438\u043a \u0434\u0435\u043c\u043e\u043d\u0441\u0442\u0440\u0438\u0440\u0443\u0435\u0442 \u0441\u0440\u0430\u0436\u0435\u043d\u0438\u044f \u0441 \u0431\u043e\u0441\u0441\u0430\u043c\u0438, \u0441\u0432\u0435\u0440\u0445\u044a\u0435\u0441\u0442\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0445 \u043f\u0440\u043e\u0442\u0438\u0432\u043d\u0438\u043a\u043e\u0432 \u0438 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0438\u0445 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0435\u0439. \u0414\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u0440\u0430\u0437\u0432\u043e\u0440\u0430\u0447\u0438\u0432\u0430\u0435\u0442\u0441\u044f \u0432 \u0433\u043e\u0440\u043e\u0434\u0435, \u043a\u043e\u0442\u043e\u0440\u043e\u043c\u0443 \u0443\u0433\u0440\u043e\u0436\u0430\u044e\u0442 \u0444\u0430\u0437\u043e\u0432\u044b\u0435 \u0443\u0436\u0430\u0441\u044b \u2014 \u0432\u043e\u043f\u043b\u043e\u0449\u0451\u043d\u043d\u044b\u0435 \u0432\u044b\u043c\u044b\u0441\u043b\u044b, \u043f\u0440\u043e\u043d\u0438\u043a\u0430\u044e\u0449\u0438\u0435 \u0432 \u0440\u0435\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u044c. \u0418\u0433\u0440\u043e\u043a\u0430\u043c \u043f\u0440\u0435\u0434\u0441\u0442\u043e\u0438\u0442 \u0441\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0442\u044c \u044d\u0442\u0443 \u0443\u0433\u0440\u043e\u0437\u0443 \u0438 \u0431\u043e\u0440\u043e\u0442\u044c\u0441\u044f \u0437\u0430 \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435 \u0447\u0435\u043b\u043e\u0432\u0435\u0447\u0435\u0441\u0442\u0432\u0430. \u0412 \u0431\u043e\u044f\u0445 \u043d\u0443\u0436\u043d\u043e \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0445\u043e\u0434 \u0441\u0442\u043e\u043b\u043a\u043d\u043e\u0432\u0435\u043d\u0438\u0439 \u0438 \u043f\u043e\u0434\u0431\u0438\u0440\u0430\u0442\u044c \u0442\u0430\u043a\u0442\u0438\u043a\u0443 \u043f\u0440\u043e\u0442\u0438\u0432 \u043a\u0430\u0436\u0434\u043e\u0433\u043e \u043f\u0440\u043e\u0442\u0438\u0432\u043d\u0438\u043a\u0430. ",
+                "feedlabel": "PlayGround.ru - \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u0430\u044f \u0433\u0440\u0443\u043f\u043f\u0430",
+                "date": 1796165469,
+                "feedname": "PlayGround.ru - \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u0430\u044f \u0433\u0440\u0443\u043f\u043f\u0430",
+                "feed_type": 0,
+                "appid": 4455810
+            },
+            {
+                "gid": "1850460852988775",
+                "title": "KRAFTON \u043f\u043e\u043a\u0430\u0437\u0430\u043b\u0430 \u043c\u0438\u0440 WPCA \u0438 \u043e\u0442\u043a\u0440\u044b\u043b\u0430 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044e \u043d\u0430 \u0437\u0430\u043a\u0440\u044b\u0442\u044b\u0439 \u0430\u043b\u044c\u0444\u0430-\u0442\u0435\u0441\u0442 - \u0438\u0441\u043f\u044b\u0442\u0430\u043d\u0438\u044f \u043f\u0440\u043e\u0439\u0434\u0443\u0442 \u0432 \u0434\u0435\u043a\u0430\u0431\u0440\u0435",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u0430\u044f \u0433\u0440\u0443\u043f\u043f\u0430/1850460852988775",
+                "is_external_url": true,
+                "author": "",
+                "contents": "\u0418\u0437\u0434\u0430\u0442\u0435\u043b\u044c KRAFTON \u0438 \u0441\u0442\u0443\u0434\u0438\u044f 5minlab \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u043b\u0438 \u043d\u043e\u0432\u044b\u0439 \u0442\u0440\u0435\u0439\u043b\u0435\u0440 \u043a\u043e\u043e\u043f\u0435\u0440\u0430\u0442\u0438\u0432\u043d\u043e\u0433\u043e \u044d\u043a\u0448\u0435\u043d\u0430 WPCA: World Phasebound Control Authority. \u0420\u043e\u043b\u0438\u043a \u043f\u043e\u0441\u0432\u044f\u0449\u0451\u043d \u0438\u0433\u0440\u043e\u0432\u043e\u043c\u0443 \u043c\u0438\u0440\u0443 \u0438 \u0441\u0432\u0435\u0440\u0445\u044a\u0435\u0441\u0442\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u043c \u0443\u0433\u0440\u043e\u0437\u0430\u043c, \u0441 \u043a\u043e\u0442\u043e\u0440\u044b\u043c\u0438 \u043f\u0440\u0435\u0434\u0441\u0442\u043e\u0438\u0442 \u0441\u0442\u043e\u043b\u043a\u043d\u0443\u0442\u044c\u0441\u044f \u0443\u0447\u0430\u0441\u0442\u043d\u0438\u043a\u0430\u043c \u0441\u043f\u0435\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u0433\u043e \u043f\u043e\u0434\u0440\u0430\u0437\u0434\u0435\u043b\u0435\u043d\u0438\u044f. \u041e\u0434\u043d\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u043e \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u0447\u0438\u043a\u0438 \u043e\u0431\u044a\u044f\u0432\u0438\u043b\u0438 \u043e \u0437\u0430\u043a\u0440\u044b\u0442\u043e\u043c \u0430\u043b\u044c\u0444\u0430-\u0442\u0435\u0441\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0438, \u043a\u043e\u0442\u043e\u0440\u043e\u0435 \u0441\u043e\u0441\u0442\u043e\u0438\u0442\u0441\u044f \u0441 16 \u043f\u043e 22 \u0434\u0435\u043a\u0430\u0431\u0440\u044f \u043d\u0430 PC \u0438 PlayStation 5. \u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u0436\u0435\u043b\u0430\u044e\u0449\u0438\u0445 \u0443\u0436\u0435 \u043e\u0442\u043a\u0440\u044b\u0442\u0430 \u043d\u0430 \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u043c \u0441\u0430\u0439\u0442\u0435 \u043f\u0440\u043e\u0435\u043a\u0442\u0430. \u0412 WPCA \u0438\u0433\u0440\u043e\u043a\u0430\u043c \u043f\u0440\u0435\u0434\u0441\u0442\u043e\u0438\u0442 \u0432\u0437\u044f\u0442\u044c \u043d\u0430 \u0441\u0435\u0431\u044f \u0440\u043e\u043b\u044c \u0441\u043e\u0442\u0440\u0443\u0434\u043d\u0438\u043a\u043e\u0432 \u043a\u043e\u0440\u0435\u0439\u0441\u043a\u043e\u0433\u043e \u043e\u0442\u0434\u0435\u043b\u0435\u043d\u0438\u044f \u043e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0446\u0438\u0438 World Phasebound Control Authority, \u0437\u0430\u043d\u0438\u043c\u0430\u044e\u0449\u0435\u0439\u0441\u044f \u043f\u043e\u0438\u0441\u043a\u043e\u043c \u0438 \u043b\u043e\u043a\u0430\u043b\u0438\u0437\u0430\u0446\u0438\u0435\u0439 \u0441\u0432\u0435\u0440\u0445\u044a\u0435\u0441\u0442\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0445 \u0430\u043d\u043e\u043c\u0430\u043b\u0438\u0439. \u042d\u0442\u0438 \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u0430 \u0438 \u044f\u0432\u043b\u0435\u043d\u0438\u044f \u043f\u043e\u043b\u0443\u0447\u0438\u043b\u0438 \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u0435 Phasebounds \u0438 \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043b\u044f\u044e\u0442 \u043e\u0441\u043d\u043e\u0432\u043d\u0443\u044e \u0443\u0433\u0440\u043e\u0437\u0443 \u0432 \u0438\u0433\u0440\u0435. \u041e\u0445\u043e\u0442\u0430 \u043d\u0430 \u043d\u0438\u0445 \u043d\u0435 \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0438\u0442\u0441\u044f \u043f\u0440\u043e\u0441\u0442\u044b\u043c \u0443\u043d\u0438\u0447\u0442\u043e\u0436\u0435\u043d\u0438\u0435\u043c \u043f\u0440\u043e\u0442\u0438\u0432\u043d\u0438\u043a\u043e\u0432. \u0423\u0447\u0430\u0441\u0442\u043d\u0438\u043a\u0430\u043c \u043f\u0440\u0435\u0434\u0441\u0442\u043e\u0438\u0442 \u0432\u044b\u0441\u043b\u0435\u0436\u0438\u0432\u0430\u0442\u044c \u0430\u043d\u043e\u043c\u0430\u043b\u0438\u0438, \u043e\u0431\u0435\u0437\u0432\u0440\u0435\u0436\u0438\u0432\u0430\u0442\u044c \u0438\u0445 \u0438 \u0433\u043e\u0442\u043e\u0432\u0438\u0442\u044c\u0441\u044f \u043a \u0441\u0442\u043e\u043b\u043a\u043d\u043e\u0432\u0435\u043d\u0438\u044f\u043c \u0441 \u0431\u043e\u043b\u0435\u0435 \u043e\u043f\u0430\u0441\u043d\u044b\u043c\u0438 \u0440\u0430\u0437\u043d\u043e\u0432\u0438\u0434\u043d\u043e\u0441\u0442\u044f\u043c\u0438. \u0414\u043b\u044f \u044d\u0442\u043e\u0433\u043e \u043f\u0440\u0435\u0434\u0443\u0441\u043c\u043e\u0442\u0440\u0435\u043d\u0430 \u0441\u0438\u0441\u0442\u0435\u043c\u0430 \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u044f \u043e\u0440\u0443\u0436\u0438\u044f \u0438 \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u044f \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0430: \u043f\u043e \u043c\u0435\u0440\u0435 \u043f\u0440\u043e\u0445\u043e\u0436\u0434\u0435\u043d\u0438\u044f \u0438\u0433\u0440\u043e\u043a\u0438 \u0441\u043c\u043e\u0433\u0443\u0442 \u0441\u043e\u0432\u0435\u0440\u0448\u0435\u043d\u0441\u0442\u0432\u043e\u0432\u0430\u0442\u044c \u0441\u0432\u043e\u0451 \u0441\u043d\u0430\u0440\u044f\u0436\u0435\u043d\u0438\u0435 \u0438 \u043e\u0442\u043a\u0440\u044b\u0432\u0430\u0442\u044c \u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e\u0441\u0442\u0438, \u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u044b\u0435 \u0434\u043b\u044f \u0431\u043e\u0440\u044c\u0431\u044b \u0441 \u043d\u043e\u0432\u044b\u043c\u0438 \u0443\u0433\u0440\u043e\u0437\u0430\u043c\u0438. \u041a\u043e\u043e\u043f\u0435\u0440\u0430\u0442\u0438\u0432\u043d\u0430\u044f \u0441\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u044e\u0449\u0430\u044f \u0441\u0442\u0430\u043d\u0435\u0442 \u0432\u0430\u0436\u043d\u043e\u0439 \u0447\u0430\u0441\u0442\u044c\u044e \u0438\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u043f\u0440\u043e\u0446\u0435\u0441\u0441\u0430, \u0445\u043e\u0442\u044f \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u0447\u0438\u043a\u0438 \u043f\u043e\u043a\u0430 \u043d\u0435 \u0440\u0430\u0441\u043a\u0440\u044b\u043b\u0438 \u043f\u043e\u0434\u0440\u043e\u0431\u043d\u043e\u0441\u0442\u0438 \u043a\u043e\u043c\u0430\u043d\u0434\u043d\u044b\u0445 \u043c\u0435\u0445\u0430\u043d\u0438\u043a \u0438 \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u044b\u0445 \u0440\u0435\u0436\u0438\u043c\u043e\u0432. \u041f\u0440\u0435\u0434\u0441\u0442\u043e\u044f\u0449\u0430\u044f \u0430\u043b\u044c\u0444\u0430-\u0432\u0435\u0440\u0441\u0438\u044f \u043f\u043e\u0437\u0432\u043e\u043b\u0438\u0442 \u043e\u0446\u0435\u043d\u0438\u0442\u044c \u0440\u0430\u043d\u043d\u0438\u0439 \u0432\u0430\u0440\u0438\u0430\u043d\u0442 \u043f\u0440\u043e\u0435\u043a\u0442\u0430 \u0438, \u0432\u0435\u0440\u043e\u044f\u0442\u043d\u043e, \u0434\u0430\u0441\u0442 \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u0438\u0435 \u043e \u0442\u043e\u043c, \u043a\u0430\u043a \u0443\u0441\u0442\u0440\u043e\u0435\u043d\u0430 \u043e\u0445\u043e\u0442\u0430 \u043d\u0430 Phasebounds. \u041f\u043e\u043b\u043d\u043e\u0446\u0435\u043d\u043d\u044b\u0439 \u0440\u0435\u043b\u0438\u0437 WPCA: World Phasebound Control Authority \u0437\u0430\u043f\u043b\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d \u043d\u0430 2028 \u0433\u043e\u0434. \u0418\u0433\u0440\u0430 \u0432\u044b\u0439\u0434\u0435\u0442 \u043d\u0430 PC \u0447\u0435\u0440\u0435\u0437 Steam \u0438 PlayStation 5. \u0414\u043e \u044d\u0442\u043e\u0433\u043e \u043c\u043e\u043c\u0435\u043d\u0442\u0430 \u0443 \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u0447\u0438\u043a\u043e\u0432 \u0431\u0443\u0434\u0435\u0442 \u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u0432\u0440\u0435\u043c\u0435\u043d\u0438 \u043d\u0430 \u0434\u043e\u0440\u0430\u0431\u043e\u0442\u043a\u0443 \u043f\u0440\u043e\u0435\u043a\u0442\u0430, \u0430 \u0434\u0435\u043a\u0430\u0431\u0440\u044c\u0441\u043a\u043e\u0435 \u0442\u0435\u0441\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u0441\u0442\u0430\u043d\u0435\u0442 \u043e\u0434\u043d\u043e\u0439 \u0438\u0437 \u043f\u0435\u0440\u0432\u044b\u0445 \u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e\u0441\u0442\u0435\u0439 \u0434\u043b\u044f \u0438\u0433\u0440\u043e\u043a\u043e\u0432 \u043f\u043e\u0437\u043d\u0430\u043a\u043e\u043c\u0438\u0442\u044c\u0441\u044f \u0441 \u043d\u0438\u043c. ",
+                "feedlabel": "PlayGround.ru - \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u0430\u044f \u0433\u0440\u0443\u043f\u043f\u0430",
+                "date": 1795769713,
+                "feedname": "PlayGround.ru - \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u0430\u044f \u0433\u0440\u0443\u043f\u043f\u0430",
+                "feed_type": 0,
+                "appid": 4455810
+            },
+            {
+                "gid": "1850460852987905",
+                "title": "WPCA Closed Alpha Test \u2014 Sign-Ups Are Open | Second Official Trailer",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852987905",
+                "is_external_url": true,
+                "author": "yunolee_5ml",
+                "contents": "Hello, we're Team Canary. The second official trailer is here, and sign-ups for WPCA's first Closed Alpha Test (CAT) are now open! Phasebounds won't contain themselves. It's time to face them: bring down massive enemies, craft weapons and gear from their debris, and take on stronger threats \u2014 solo or in online co-op with up to three players. \ud83c\udfac Second Official Trailer\ud83d\udccb CAT Schedule (UTC-12)Sign-ups: Nov 26 (Thu), 12:00 \u2013 Dec 13 (Sun), 00:00Test keys: emailed to winners on a rolling basis, Dec 14 (Mon), 12:00 \u2013 Dec 15 (Tue), 00:00CAT: Dec 15 (Tue), 12:00 \u2013 Dec 22 (Tue), 00:00Platforms: PC (Steam), PlayStation 5 In UTC: sign-ups Nov 27 00:00 \u2013 Dec 13 12:00 \u00b7 keys Dec 15 00:00 \u2013 12:00 \u00b7 CAT Dec 16 00:00 \u2013 Dec 22 12:00 \ud83d\udcdd How to ApplyApply on our official website: answer a short survey, enter your email, and choose your platform. Winners are chosen by random draw and receive a test key for their selected platform by email. \ud83d\udcdd Apply for the CAT \ud83d\udcac A message from Team CanaryWe're opening the doors early, on purpose. This CAT is your first chance to experience WPCA's core hunting action and help us improve it with your hands-on feedback. This is a very early alpha with only the foundations in place: bugs and technical issues may occur, most systems are unfinished, and much of the game will change. But we want you in the fight from the start. Your honest feedback will help shape what WPCA becomes, and we're committed to building a better WPCA with you. Wishlist and follow WPCA on Steam to support us! \u2014 Team Canary",
+                "feedlabel": "Community Announcements",
+                "date": 1795747890,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4455810
+            },
+            {
+                "gid": "1847920302237388",
+                "title": "WPCA \u2014 Closed Alpha Test Coming Soon",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302237388",
+                "is_external_url": true,
+                "author": "yunolee",
+                "contents": "Hello, everyone. We're the WPCA team.The WPCA closed alpha test is coming soon. We'll share more details in November.If WPCA has caught your interest, consider adding it to your wishlist and following the game.\u203b The image shown is early design material and may differ from the final game.\u25b6 Official X: https://x.com/wpca_dev\u25b6 Official YouTube: \u25b6 Official Discord: https://discord.gg/P9bbP6Uhzn",
+                "feedlabel": "Community Announcements",
+                "date": 1793341258,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4455810
+            },
+            {
+                "gid": "1846018067942700",
+                "title": "WPCA \u2014 Notes in the Elevator",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067942700",
+                "is_external_url": true,
+                "author": "yunolee",
+                "contents": "An elevator wall covered in handwritten notes.There's a lot to take in here: the notes, the floor number, even the reflection.Tell us what you notice.We'll keep sharing more glimpses of the world Containment Agents step into.Wishlist WPCA now.\u203b Images shown are early design materials and may differ from actual in-game visuals. \u25b6 Official X: https://x.com/wpca_dev\u25b6 Official YouTube: \u25b6 Official Discord: https://discord.gg/P9bbP6Uhzn",
+                "feedlabel": "Community Announcements",
+                "date": 1791858901,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4455810
+            },
+            {
+                "gid": "1843481262703662",
+                "title": "WPCA \u2014 Welcome to Seoul",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262703662",
+                "is_external_url": true,
+                "author": "yunolee",
+                "contents": "Since our reveal, we've introduced some of WPCA's combat and the Phasebound Horrors. This time, we're showing a little more of where it all takes place. WPCA is set in Seoul, South Korea \u2014 where familiar streets and everyday spaces become the backdrop to encounters with the Phasebound Horrors. Wishlist WPCA now. Discord: https://discord.gg/P9bbP6Uhzn\u203b Images shown are early design materials and may differ from actual in-game visuals. ",
+                "feedlabel": "Community Announcements",
+                "date": 1789451758,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4455810
+            },
+            {
+                "gid": "1842846814443717",
+                "title": "WPCA: World Phasebound Control Authority - Announcement Trailer",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814443717",
+                "is_external_url": true,
+                "author": "yunolee",
+                "contents": "Confront what you didn't know was real.Hello, everyone. We're the WPCA development team.Previously introduced as a project in development, the game now has its official title: WPCA: World Phasebound Control Authority.Thank you to everyone who discovered the project on Steam and showed early interest in what we're building. Today, we're sharing new game information and the official trailer for WPCA.\\ WPCA is a hunting action game set in the shadows of a modern city, where supernatural Phasebound Horrors encroach upon our world.Take on large-scale encounters solo or in co-op with up to three players.WPCA is still in development. We\u2019ll continue revealing the game step by step through new footage and materials that highlight its gameplay and world.We\u2019ll share the closed alpha test schedule and participation details through our official channels in October. Stay tuned for more.If the official trailer catches your interest, add WPCA to your Steam Wishlist and follow the game. Your support means a great deal to both our development and community teams.Stay tuned for more from WPCA.",
+                "feedlabel": "Community Announcements",
+                "date": 1788448612,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4455810
+            },
+            {
+                "gid": "1826992588594659",
+                "title": "Urban Fantasy Monster-Containment Action Game \"WPCA\" First News.",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1826992588594659",
+                "is_external_url": true,
+                "author": "WPCA_Dev",
+                "contents": "Greetings, Prospective Agents.We are thrilled to unveil our urban fantasy monster-containment action game, WPCA: World Phasebound Control Authority.Step into the shoes of an agent of the WPCA. Your mission is to contain surreal entities and overwhelming colossi that threaten our very reality. Experience the raw essence of action gaming through intense boss rushes, strategic build progression, and the thrill of the \"one more try\" loop\u2014all designed to deliver maximum impact and pure adrenaline.Join our Discord for the latest updates on release schedules, beta testing, and behind-the-scenes development news!YouTube: @wpca_officialDiscord: Join CommunityX (Twitter): @wpca_devFor the Eternal Safety of Mankind!The WPCA welcomes the bold challenge of every passionate recruit.",
+                "feedlabel": "Community Announcements",
+                "date": 1773384979,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4455810,
+                "tags": [
+                    "workshop"
+                ]
+            }
+        ],
+        "count": 12
+    }
+}
