@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5437270,AEROSET,"""AEROSET"" Steam",general,1,tavily,True,,5
+5437270,AEROSET,"""AEROSET"" trailer",general,1,tavily,True,,5
+5437270,AEROSET,"""AEROSET"" gameplay",general,1,tavily,True,,5
+5437270,AEROSET,"""AEROSET"" demo",general,1,tavily,True,,5
+5437270,AEROSET,"""AEROSET"" release date",general,1,tavily,True,,5
+5437270,AEROSET,"""AEROSET"" announcement",general,1,tavily,True,,5
+5437270,AEROSET,"""AEROSET"" preview",general,1,tavily,True,,5
+5437270,AEROSET,"""AEROSET"" review",general,1,tavily,True,,5
+5437270,AEROSET,"""AEROSET"" publisher",general,1,tavily,True,,5
+5437270,AEROSET,"""AEROSET"" developer",general,1,tavily,True,,5
+5437270,AEROSET,"site:pcgamer.com ""AEROSET""",press,2,tavily,False,General budget exhausted,0
+5437270,AEROSET,"site:rockpapershotgun.com ""AEROSET""",press,2,tavily,False,General budget exhausted,0
+5437270,AEROSET,"site:ign.com ""AEROSET""",press,2,tavily,False,General budget exhausted,0
+5437270,AEROSET,"site:gamespot.com ""AEROSET""",press,2,tavily,False,General budget exhausted,0
+5437270,AEROSET,"site:game8.co ""AEROSET""",press,2,tavily,False,General budget exhausted,0
+5437270,AEROSET,"site:reddit.com ""AEROSET""",social,3,tavily,True,,0
+5437270,AEROSET,"site:tiktok.com ""AEROSET""",social,4,tavily,True,,5
+5437270,AEROSET,"site:instagram.com ""AEROSET""",social,4,tavily,True,,5
+5437270,AEROSET,"site:x.com ""AEROSET""",social,4,tavily,True,,5
+5437270,AEROSET,"site: ""AEROSET""",social,4,tavily,True,,5

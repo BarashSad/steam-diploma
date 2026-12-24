@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-23T19:00:18.922677+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261223_185153/rank_changes.csv",
+    "started_at": "2026-12-24T05:44:33.543733+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261224_053617/rank_changes.csv",
     "selected_appid": "5437270",
     "selected_game_title": "AEROSET",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-20",
-    "new_snapshot_date": "2026-12-23",
+    "old_snapshot_date": "2026-12-21",
+    "new_snapshot_date": "2026-12-24",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-23T19:00:18.922692+00:00",
+    "finished_at": "2026-12-24T05:44:33.543754+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
