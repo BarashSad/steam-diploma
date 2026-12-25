@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+4303380,Catomino,"""Catomino"" Steam",general,1,tavily,True,,5
+4303380,Catomino,"""Catomino"" trailer",general,1,tavily,True,,5
+4303380,Catomino,"""Catomino"" gameplay",general,1,tavily,True,,5
+4303380,Catomino,"""Catomino"" demo",general,1,tavily,True,,5
+4303380,Catomino,"""Catomino"" release date",general,1,tavily,True,,5
+4303380,Catomino,"""Catomino"" announcement",general,1,tavily,True,,5
+4303380,Catomino,"""Catomino"" preview",general,1,tavily,True,,5
+4303380,Catomino,"""Catomino"" review",general,1,tavily,True,,5
+4303380,Catomino,"""Catomino"" publisher",general,1,tavily,True,,5
+4303380,Catomino,"""Catomino"" developer",general,1,tavily,True,,5
+4303380,Catomino,"site:pcgamer.com ""Catomino""",press,2,tavily,False,General budget exhausted,0
+4303380,Catomino,"site:rockpapershotgun.com ""Catomino""",press,2,tavily,False,General budget exhausted,0
+4303380,Catomino,"site:ign.com ""Catomino""",press,2,tavily,False,General budget exhausted,0
+4303380,Catomino,"site:gamespot.com ""Catomino""",press,2,tavily,False,General budget exhausted,0
+4303380,Catomino,"site:game8.co ""Catomino""",press,2,tavily,False,General budget exhausted,0
+4303380,Catomino,"site:reddit.com ""Catomino""",social,3,tavily,True,,0
+4303380,Catomino,"site:tiktok.com ""Catomino""",social,4,tavily,True,,5
+4303380,Catomino,"site:instagram.com ""Catomino""",social,4,tavily,True,,5
+4303380,Catomino,"site:x.com ""Catomino""",social,4,tavily,True,,5
+4303380,Catomino,"site: ""Catomino""",social,4,tavily,True,,5

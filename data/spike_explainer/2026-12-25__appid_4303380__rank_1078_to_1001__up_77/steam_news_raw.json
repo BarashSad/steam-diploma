@@ -1,0 +1,34 @@
+{
+    "appnews": {
+        "appid": 4303380,
+        "newsitems": [
+            {
+                "gid": "1842212951310999",
+                "title": "7,500+ Wishlists in 14 Days! Thank You! \ud83d\udc3e",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951310999",
+                "is_external_url": true,
+                "author": "Driko Stuff",
+                "contents": "It's been exactly 14 days since we first opened the Catomino Steam page at Ukrainian Games Festival 2026, and in that time the game has crossed 7,500 wishlists!That's more than double our previous milestone of 3,000, which we hit just a week ago. We still can't quite believe how warmly the Steam community has welcomed our cats.Thank you to everyone who added Catomino to their wishlist, shared the page, or simply left a kind word. For our small indie team, that means the world.The game page is now translated into 30 languages.We've put a lot of effort into making Catomino accessible to players everywhere. If you spot a mistake or something off in the translation for your language, we'd really appreciate it if you let us know on our Discord https://discord.gg/8BvCYYyVp3, it genuinely helps us make the page better for everyone.Development is moving forward.Right now we're working on new cat designs, additional levels, character voice acting, and testing new mechanics, including dynamic obstacles that will add more movement and surprises to the puzzles.Thank you for being with us! \u2764\ufe0fIf you haven't wishlisted Catomino yet, now's a great time to do it.",
+                "feedlabel": "Community Announcements",
+                "date": 1788197435,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4303380
+            },
+            {
+                "gid": "1841579228676479",
+                "title": "We hit 3,000 Wishlists! Thank you! \ud83d\udc3e",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228676479",
+                "is_external_url": true,
+                "author": "Driko Stuff",
+                "contents": "It's been only one week since we revealed the Steam page for Catomino during the Ukrainian Games Festival 2026, and the game has already gathered over 3,000 wishlists on Steam!For our small indie team, this level of support at the very beginning of our journey means the world to us.Thank you to everyone who added Catomino to their wishlist, shared the page, told friends about these jiggly cats, or simply supported us with kind words.This is just the beginning of our cozy journey!There is still a lot of work ahead with the levels and polyomino shapes, but now we know we aren't going on this adventure alone.Thank you for being with us! \u2764\ufe0fIf you haven't added Catomino to your wishlist yet, it's the best way to support the project right now.",
+                "feedlabel": "Community Announcements",
+                "date": 1787599231,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 4303380
+            }
+        ],
+        "count": 2
+    }
+}

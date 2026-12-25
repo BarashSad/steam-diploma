@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-25T18:43:24.827044+00:00",
+    "timestamp": "20261225_184324",
+    "input_file": "data/spike_explainer/2026-12-25__appid_4303380__rank_1078_to_1001__up_77/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-25__appid_4303380__rank_1078_to_1001__up_77/llm_outputs/gemini_20261225_184324.md",
+    "game_title": "Catomino",
+    "appid": "4303380",
+    "duration_sec": 11.07,
+    "response_length": 3833,
+    "error": null
+}

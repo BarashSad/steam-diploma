@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-25T05:33:28.807454+00:00,2593980,Trainfort,data/spike_explainer/2026-12-25__appid_2593980__rank_1068_to_1050__up_18,18,70,data/spike_explainer/2026-12-25__appid_2593980__rank_1068_to_1050__up_18/llm_summary_input.md
+2026-12-25T18:43:14.549610+00:00,4303380,Catomino,data/spike_explainer/2026-12-25__appid_4303380__rank_1078_to_1001__up_77,77,70,data/spike_explainer/2026-12-25__appid_4303380__rank_1078_to_1001__up_77/llm_summary_input.md
