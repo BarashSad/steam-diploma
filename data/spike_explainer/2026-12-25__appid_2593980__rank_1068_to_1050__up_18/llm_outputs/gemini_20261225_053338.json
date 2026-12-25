@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-25T05:33:38.498744+00:00",
+    "timestamp": "20261225_053338",
+    "input_file": "data/spike_explainer/2026-12-25__appid_2593980__rank_1068_to_1050__up_18/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-25__appid_2593980__rank_1068_to_1050__up_18/llm_outputs/gemini_20261225_053338.md",
+    "game_title": "Trainfort",
+    "appid": "2593980",
+    "duration_sec": 4.92,
+    "response_length": 4029,
+    "error": null
+}

@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+2593980,Trainfort,"""Trainfort"" Steam",general,1,tavily,True,,5
+2593980,Trainfort,"""Trainfort"" trailer",general,1,tavily,True,,5
+2593980,Trainfort,"""Trainfort"" gameplay",general,1,tavily,True,,5
+2593980,Trainfort,"""Trainfort"" demo",general,1,tavily,True,,5
+2593980,Trainfort,"""Trainfort"" release date",general,1,tavily,True,,5
+2593980,Trainfort,"""Trainfort"" announcement",general,1,tavily,True,,5
+2593980,Trainfort,"""Trainfort"" preview",general,1,tavily,True,,5
+2593980,Trainfort,"""Trainfort"" review",general,1,tavily,True,,5
+2593980,Trainfort,"""Trainfort"" publisher",general,1,tavily,True,,5
+2593980,Trainfort,"""Trainfort"" developer",general,1,tavily,True,,5
+2593980,Trainfort,"site:pcgamer.com ""Trainfort""",press,2,tavily,False,General budget exhausted,0
+2593980,Trainfort,"site:rockpapershotgun.com ""Trainfort""",press,2,tavily,False,General budget exhausted,0
+2593980,Trainfort,"site:ign.com ""Trainfort""",press,2,tavily,False,General budget exhausted,0
+2593980,Trainfort,"site:gamespot.com ""Trainfort""",press,2,tavily,False,General budget exhausted,0
+2593980,Trainfort,"site:game8.co ""Trainfort""",press,2,tavily,False,General budget exhausted,0
+2593980,Trainfort,"site:reddit.com ""Trainfort""",social,3,tavily,True,,0
+2593980,Trainfort,"site:tiktok.com ""Trainfort""",social,4,tavily,True,,5
+2593980,Trainfort,"site:instagram.com ""Trainfort""",social,4,tavily,True,,5
+2593980,Trainfort,"site:x.com ""Trainfort""",social,4,tavily,True,,5
+2593980,Trainfort,"site: ""Trainfort""",social,4,tavily,True,,5
