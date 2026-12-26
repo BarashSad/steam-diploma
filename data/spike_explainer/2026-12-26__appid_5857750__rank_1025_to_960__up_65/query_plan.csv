@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5857750,Resident Evil Requiem - Echoes of Spencer,"""Resident Evil Requiem - Echoes of Spencer"" Steam",general,1,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"""Resident Evil Requiem - Echoes of Spencer"" trailer",general,1,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"""Resident Evil Requiem - Echoes of Spencer"" gameplay",general,1,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"""Resident Evil Requiem - Echoes of Spencer"" demo",general,1,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"""Resident Evil Requiem - Echoes of Spencer"" release date",general,1,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"""Resident Evil Requiem - Echoes of Spencer"" announcement",general,1,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"""Resident Evil Requiem - Echoes of Spencer"" preview",general,1,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"""Resident Evil Requiem - Echoes of Spencer"" review",general,1,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"""Resident Evil Requiem - Echoes of Spencer"" publisher",general,1,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"""Resident Evil Requiem - Echoes of Spencer"" developer",general,1,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"site:pcgamer.com ""Resident Evil Requiem - Echoes of Spencer""",press,2,tavily,False,General budget exhausted,0
+5857750,Resident Evil Requiem - Echoes of Spencer,"site:rockpapershotgun.com ""Resident Evil Requiem - Echoes of Spencer""",press,2,tavily,False,General budget exhausted,0
+5857750,Resident Evil Requiem - Echoes of Spencer,"site:ign.com ""Resident Evil Requiem - Echoes of Spencer""",press,2,tavily,False,General budget exhausted,0
+5857750,Resident Evil Requiem - Echoes of Spencer,"site:gamespot.com ""Resident Evil Requiem - Echoes of Spencer""",press,2,tavily,False,General budget exhausted,0
+5857750,Resident Evil Requiem - Echoes of Spencer,"site:game8.co ""Resident Evil Requiem - Echoes of Spencer""",press,2,tavily,False,General budget exhausted,0
+5857750,Resident Evil Requiem - Echoes of Spencer,"site:reddit.com ""Resident Evil Requiem - Echoes of Spencer""",social,3,tavily,True,,0
+5857750,Resident Evil Requiem - Echoes of Spencer,"site:tiktok.com ""Resident Evil Requiem - Echoes of Spencer""",social,4,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"site:instagram.com ""Resident Evil Requiem - Echoes of Spencer""",social,4,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"site:x.com ""Resident Evil Requiem - Echoes of Spencer""",social,4,tavily,True,,5
+5857750,Resident Evil Requiem - Echoes of Spencer,"site: ""Resident Evil Requiem - Echoes of Spencer""",social,4,tavily,True,,5

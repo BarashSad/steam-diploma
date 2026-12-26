@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-25T18:43:24.736266+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261225_183302/rank_changes.csv",
-    "selected_appid": "4303380",
-    "selected_game_title": "Catomino",
+    "started_at": "2026-12-26T05:30:17.042194+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261226_052014/rank_changes.csv",
+    "selected_appid": "5857750",
+    "selected_game_title": "Resident Evil Requiem - Echoes of Spencer",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-22",
-    "new_snapshot_date": "2026-12-25",
+    "old_snapshot_date": "2026-12-23",
+    "new_snapshot_date": "2026-12-26",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-25T18:43:24.736280+00:00",
+    "finished_at": "2026-12-26T05:30:17.042215+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
