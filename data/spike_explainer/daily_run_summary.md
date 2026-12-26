@@ -1,4 +1,4 @@
 # Daily Spike Run
-Analyzed: Resident Evil Requiem - Echoes of Spencer
+Analyzed: Catomino
 Tavily Budget Used: 15
 Errors: 0
