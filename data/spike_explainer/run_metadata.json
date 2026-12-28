@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-27T18:04:26.266170+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261227_175515/rank_changes.csv",
+    "started_at": "2026-12-28T05:49:17.561590+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261228_053938/rank_changes.csv",
     "selected_appid": "5604610",
     "selected_game_title": "ALL PASSENGERS BUCKLE UP",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-24",
-    "new_snapshot_date": "2026-12-27",
+    "old_snapshot_date": "2026-12-25",
+    "new_snapshot_date": "2026-12-28",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-27T18:04:26.266185+00:00",
+    "finished_at": "2026-12-28T05:49:17.561615+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
