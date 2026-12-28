@@ -1,0 +1,6 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+5604610,ALL PASSENGERS BUCKLE UP,ALL PASSENGERS BUCKLE UP,434,313,121,121,up,upward_spike,Free,Free,False,"Jan 12, 2027","Jan 12, 2027",False
+4303380,Catomino,Catomino,828,804,24,24,up,upward_spike,Free,Free,False,Coming soon,Coming soon,False
+5857750,Resident Evil Requiem - Echoes of Spencer,Resident Evil Requiem - Echoes of Spencer,821,798,23,23,up,upward_spike,$9.99,$9.99,False,"Mar 18, 2027","Mar 18, 2027",False
+5402540,UNFIT,UNFIT,792,770,22,22,up,upward_spike,Free,Free,False,Coming soon,Coming soon,False
+3764180,Lone City,Lone City,948,926,22,22,up,upward_spike,Free,Free,False,"Dec 31, 2026","Dec 31, 2026",False
