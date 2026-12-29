@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-29T06:48:39.322125+00:00",
+    "timestamp": "20261229_064839",
+    "input_file": "data/spike_explainer/2026-12-29__appid_5604610__rank_313_to_292__up_21/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-29__appid_5604610__rank_313_to_292__up_21/llm_outputs/gemini_20261229_064839.md",
+    "game_title": "ALL PASSENGERS BUCKLE UP",
+    "appid": "5604610",
+    "duration_sec": 3.97,
+    "response_length": 2962,
+    "error": null
+}

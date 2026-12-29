@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5604610,ALL PASSENGERS BUCKLE UP,"""ALL PASSENGERS BUCKLE UP"" Steam",general,1,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"""ALL PASSENGERS BUCKLE UP"" trailer",general,1,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"""ALL PASSENGERS BUCKLE UP"" gameplay",general,1,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"""ALL PASSENGERS BUCKLE UP"" demo",general,1,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"""ALL PASSENGERS BUCKLE UP"" release date",general,1,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"""ALL PASSENGERS BUCKLE UP"" announcement",general,1,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"""ALL PASSENGERS BUCKLE UP"" preview",general,1,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"""ALL PASSENGERS BUCKLE UP"" review",general,1,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"""ALL PASSENGERS BUCKLE UP"" publisher",general,1,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"""ALL PASSENGERS BUCKLE UP"" developer",general,1,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"site:pcgamer.com ""ALL PASSENGERS BUCKLE UP""",press,2,tavily,False,General budget exhausted,0
+5604610,ALL PASSENGERS BUCKLE UP,"site:rockpapershotgun.com ""ALL PASSENGERS BUCKLE UP""",press,2,tavily,False,General budget exhausted,0
+5604610,ALL PASSENGERS BUCKLE UP,"site:ign.com ""ALL PASSENGERS BUCKLE UP""",press,2,tavily,False,General budget exhausted,0
+5604610,ALL PASSENGERS BUCKLE UP,"site:gamespot.com ""ALL PASSENGERS BUCKLE UP""",press,2,tavily,False,General budget exhausted,0
+5604610,ALL PASSENGERS BUCKLE UP,"site:game8.co ""ALL PASSENGERS BUCKLE UP""",press,2,tavily,False,General budget exhausted,0
+5604610,ALL PASSENGERS BUCKLE UP,"site:reddit.com ""ALL PASSENGERS BUCKLE UP""",social,3,tavily,True,,0
+5604610,ALL PASSENGERS BUCKLE UP,"site:tiktok.com ""ALL PASSENGERS BUCKLE UP""",social,4,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"site:instagram.com ""ALL PASSENGERS BUCKLE UP""",social,4,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"site:x.com ""ALL PASSENGERS BUCKLE UP""",social,4,tavily,True,,5
+5604610,ALL PASSENGERS BUCKLE UP,"site: ""ALL PASSENGERS BUCKLE UP""",social,4,tavily,True,,5

@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-28T22:22:05.767874+00:00,5604610,ALL PASSENGERS BUCKLE UP,data/spike_explainer/2026-12-28__appid_5604610__rank_434_to_313__up_121,121,90,data/spike_explainer/2026-12-28__appid_5604610__rank_434_to_313__up_121/llm_summary_input.md
+2026-12-29T06:48:29.819570+00:00,5604610,ALL PASSENGERS BUCKLE UP,data/spike_explainer/2026-12-29__appid_5604610__rank_313_to_292__up_21,21,90,data/spike_explainer/2026-12-29__appid_5604610__rank_313_to_292__up_21/llm_summary_input.md
