@@ -1,0 +1,5 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+5631960,DeadBit: Extraction,DeadBit: Extraction,1089,1018,71,71,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,To be announced,To be announced,False
+5604610,ALL PASSENGERS BUCKLE UP,ALL PASSENGERS BUCKLE UP,292,234,58,58,up,upward_spike,Free,Free,False,"Jan 12, 2027","Jan 12, 2027",False
+4455810,WPCA: World Phasebound Control Authority,WPCA: World Phasebound Control Authority,723,702,21,21,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,To be announced,To be announced,False
+3764180,Lone City,Lone City,924,903,21,21,up,upward_spike,Free,Free,False,"Dec 31, 2026","Dec 31, 2026",False

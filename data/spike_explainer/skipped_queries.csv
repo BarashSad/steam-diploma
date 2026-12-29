@@ -1,6 +1,6 @@
 appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
-5604610,ALL PASSENGERS BUCKLE UP,"site:pcgamer.com ""ALL PASSENGERS BUCKLE UP""",press,2,tavily,False,General budget exhausted,0
-5604610,ALL PASSENGERS BUCKLE UP,"site:rockpapershotgun.com ""ALL PASSENGERS BUCKLE UP""",press,2,tavily,False,General budget exhausted,0
-5604610,ALL PASSENGERS BUCKLE UP,"site:ign.com ""ALL PASSENGERS BUCKLE UP""",press,2,tavily,False,General budget exhausted,0
-5604610,ALL PASSENGERS BUCKLE UP,"site:gamespot.com ""ALL PASSENGERS BUCKLE UP""",press,2,tavily,False,General budget exhausted,0
-5604610,ALL PASSENGERS BUCKLE UP,"site:game8.co ""ALL PASSENGERS BUCKLE UP""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:pcgamer.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:rockpapershotgun.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:ign.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:gamespot.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:game8.co ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0

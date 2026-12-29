@@ -1,8 +1,8 @@
 {
-    "started_at": "2026-12-29T06:48:39.216736+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261229_063906/rank_changes.csv",
-    "selected_appid": "5604610",
-    "selected_game_title": "ALL PASSENGERS BUCKLE UP",
+    "started_at": "2026-12-29T19:56:54.842681+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20261229_194710/rank_changes.csv",
+    "selected_appid": "5631960",
+    "selected_game_title": "DeadBit: Extraction",
     "top_n": 1,
     "old_snapshot_date": "2026-12-26",
     "new_snapshot_date": "2026-12-29",
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-29T06:48:39.216754+00:00",
+    "finished_at": "2026-12-29T19:56:54.842701+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
