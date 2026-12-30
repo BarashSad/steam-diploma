@@ -1,0 +1,4 @@
+appid,title_old,title_new,rank_old,rank_new,rank_delta,abs_rank_delta,movement_type,spike_type,price_text_old,price_text_new,price_changed,release_text_old,release_text_new,release_changed
+5818620,Peel the Earth,Peel the Earth,1037,902,135,135,up,upward_spike,Free,Free,False,"Mar 2, 2027","Mar 2, 2027",False
+5631960,DeadBit: Extraction,DeadBit: Extraction,992,945,47,47,up,upward_spike,Unpriced (Coming Soon),Unpriced (Coming Soon),False,To be announced,To be announced,False
+5604610,ALL PASSENGERS BUCKLE UP,ALL PASSENGERS BUCKLE UP,223,188,35,35,up,upward_spike,Free,Free,False,"Jan 12, 2027","Jan 12, 2027",False
