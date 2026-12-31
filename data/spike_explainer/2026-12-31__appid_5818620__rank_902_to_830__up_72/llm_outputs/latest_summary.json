@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2026-12-31T05:55:23.935886+00:00",
+    "timestamp": "20261231_055523",
+    "input_file": "data/spike_explainer/2026-12-31__appid_5818620__rank_902_to_830__up_72/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2026-12-31__appid_5818620__rank_902_to_830__up_72/llm_outputs/gemini_20261231_055523.md",
+    "game_title": "Peel the Earth",
+    "appid": "5818620",
+    "duration_sec": 3.8,
+    "response_length": 3634,
+    "error": null
+}

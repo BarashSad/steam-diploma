@@ -1,2 +1,2 @@
 analysis_date,appid,game_title,folder_path,rank_delta,top_evidence_score,llm_summary_input_path
-2026-12-30T19:24:41.304018+00:00,5818620,Peel the Earth,data/spike_explainer/2026-12-30__appid_5818620__rank_1037_to_902__up_135,135,85,data/spike_explainer/2026-12-30__appid_5818620__rank_1037_to_902__up_135/llm_summary_input.md
+2026-12-31T05:55:13.951683+00:00,5818620,Peel the Earth,data/spike_explainer/2026-12-31__appid_5818620__rank_902_to_830__up_72,72,85,data/spike_explainer/2026-12-31__appid_5818620__rank_902_to_830__up_72/llm_summary_input.md
