@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "base_url": null,
+    "created_at_utc": "2027-01-01T19:48:06.989031+00:00",
+    "timestamp": "20270101_194806",
+    "input_file": "data/spike_explainer/2027-01-01__appid_5631960__rank_845_to_790__up_55/llm_summary_input.md",
+    "output_path": "data/spike_explainer/2027-01-01__appid_5631960__rank_845_to_790__up_55/llm_outputs/gemini_20270101_194806.md",
+    "game_title": "DeadBit: Extraction",
+    "appid": "5631960",
+    "duration_sec": 3.3,
+    "response_length": 3294,
+    "error": null
+}

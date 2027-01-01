@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5631960,DeadBit: Extraction,"""DeadBit: Extraction"" Steam",general,1,tavily,True,,5
+5631960,DeadBit: Extraction,"""DeadBit: Extraction"" trailer",general,1,tavily,True,,5
+5631960,DeadBit: Extraction,"""DeadBit: Extraction"" gameplay",general,1,tavily,True,,5
+5631960,DeadBit: Extraction,"""DeadBit: Extraction"" demo",general,1,tavily,True,,5
+5631960,DeadBit: Extraction,"""DeadBit: Extraction"" release date",general,1,tavily,True,,5
+5631960,DeadBit: Extraction,"""DeadBit: Extraction"" announcement",general,1,tavily,True,,5
+5631960,DeadBit: Extraction,"""DeadBit: Extraction"" preview",general,1,tavily,True,,5
+5631960,DeadBit: Extraction,"""DeadBit: Extraction"" review",general,1,tavily,True,,5
+5631960,DeadBit: Extraction,"""DeadBit: Extraction"" publisher",general,1,tavily,True,,5
+5631960,DeadBit: Extraction,"""DeadBit: Extraction"" developer",general,1,tavily,True,,5
+5631960,DeadBit: Extraction,"site:pcgamer.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:rockpapershotgun.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:ign.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:gamespot.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:game8.co ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:reddit.com ""DeadBit: Extraction""",social,3,tavily,True,,0
+5631960,DeadBit: Extraction,"site:tiktok.com ""DeadBit: Extraction""",social,4,tavily,True,,5
+5631960,DeadBit: Extraction,"site:instagram.com ""DeadBit: Extraction""",social,4,tavily,True,,5
+5631960,DeadBit: Extraction,"site:x.com ""DeadBit: Extraction""",social,4,tavily,True,,5
+5631960,DeadBit: Extraction,"site: ""DeadBit: Extraction""",social,4,tavily,True,,5

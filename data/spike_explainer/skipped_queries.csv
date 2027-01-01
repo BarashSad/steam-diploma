@@ -1,6 +1,6 @@
 appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
-5818620,Peel the Earth,"site:pcgamer.com ""Peel the Earth""",press,2,tavily,False,General budget exhausted,0
-5818620,Peel the Earth,"site:rockpapershotgun.com ""Peel the Earth""",press,2,tavily,False,General budget exhausted,0
-5818620,Peel the Earth,"site:ign.com ""Peel the Earth""",press,2,tavily,False,General budget exhausted,0
-5818620,Peel the Earth,"site:gamespot.com ""Peel the Earth""",press,2,tavily,False,General budget exhausted,0
-5818620,Peel the Earth,"site:game8.co ""Peel the Earth""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:pcgamer.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:rockpapershotgun.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:ign.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:gamespot.com ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
+5631960,DeadBit: Extraction,"site:game8.co ""DeadBit: Extraction""",press,2,tavily,False,General budget exhausted,0
