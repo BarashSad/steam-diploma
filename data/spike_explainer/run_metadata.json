@@ -1,11 +1,11 @@
 {
-    "started_at": "2026-12-31T19:50:52.571901+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20261231_194141/rank_changes.csv",
+    "started_at": "2027-01-01T06:15:26.266151+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20270101_060611/rank_changes.csv",
     "selected_appid": "5818620",
     "selected_game_title": "Peel the Earth",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-28",
-    "new_snapshot_date": "2026-12-31",
+    "old_snapshot_date": "2026-12-29",
+    "new_snapshot_date": "2027-01-01",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2026-12-31T19:50:52.571919+00:00",
+    "finished_at": "2027-01-01T06:15:26.266166+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }

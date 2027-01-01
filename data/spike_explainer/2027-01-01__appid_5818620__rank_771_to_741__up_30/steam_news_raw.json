@@ -1,0 +1,217 @@
+{
+    "appnews": {
+        "appid": 5818620,
+        "newsitems": [
+            {
+                "gid": "1852363463783659",
+                "title": "Demo update: fairer times, a clear screen and lots of fixes",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463783659",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "A new update for the demo is out, with many things you reported! New Press F1 to hide everything on the screen, and press it again to bring it back. Great for videos and screenshots! Fastest times If we update the demo in the middle of your run, the run still counts. The clock now also runs in the main menu while your robots, a friend or the tape are still working. Impossible times and times from changed saves no longer count. If you leave while the tape is still ripping, you'll find it as a full roll when you come back. Fixed If the ground was missing on your PC, you should now see it, with a little less detail. If you couldn't see the ground you had already peeled, that should work now too. The game should no longer close by itself in some rare cases, mostly shortly after the start. Laptops with a Snapdragon X chip should now start the demo. The very first start takes a few seconds longer. Steering wheels, pedals, flight sticks and worn controller sticks no longer make you walk by yourself. The pieces in front of the vacuum are no longer black for a moment. The soil on low ground by the sea has its real color again, for example in Gambia, Dominica and Kiribati. If you play with friends, everyone needs the new version. If the update doesn't show up, restart Steam. Your progress stays. If something still isn't right, tell us in the discussions or on Discord.",
+                "feedlabel": "Community Announcements",
+                "date": 1798761239,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1852363463779826",
+                "title": "How fast can you peel the demo?",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463779826",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "Some of you have started racing through the demo and asking each other for the best time. So we've made it official! The demo now keeps a list of the fastest times: one for playing alone one for playing with friends When you reach the end, you'll see your place among all players and the times of your Steam friends. The clock starts when you press \"Start here\", so you'll need to start a new world for your time to count. Post your best time in the comments, and tell us your trick!",
+                "feedlabel": "Community Announcements",
+                "date": 1798669281,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620
+            },
+            {
+                "gid": "1852363463779366",
+                "title": "Demo update: smoother on Windows, and a new map setting",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463779366",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "Our second demo update today, based on your reports. We've fixed something that could slow the game down on Windows. It may help if your laptop got stuck at around 10 fps, and other PCs could see fewer small hitches. There's a new setting: \"Map view\". Turn it off if you don't want the map to open every time you lay down your load. You'll find it under Settings > Display. The tape's outline is much easier to see. There's now a dot on the \"Upgrades\" sign when you can afford a new tool. The \"Hold to peel\" hint shows up again if you're new and let go too early. The percentage in the top right corner no longer goes down. When you choose where to start, you can click anywhere on the globe. The game then takes you to the nearest starting place. If a friend's connection drops for a moment, they now have 30 seconds instead of 10 before they're removed from the game. On weaker computers, the game now lowers the quality by itself in the main menu too. If the game can't start, it tells you why. If you were stuck at 10 fps, please tell us if it runs better now! If you play with friends, everyone needs the new version. If the update doesn't show up, restart Steam. Your progress stays.",
+                "feedlabel": "Community Announcements",
+                "date": 1798656926,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1852363463778326",
+                "title": "Small demo update: two graphics cards, co-op bags and the tape",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778326",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "A small update to the demo, with fixes for things you reported. When you hold Q, the tape's outline now draws itself from your feet to the far end. The \"Hold to peel\" hint no longer comes back once you've peeled your first piece. When you play with friends, the pieces in your bag now stay the same for everyone while you lay a big load on the table. If your graphics card can't run the game, the message now names the card the game found. It also comes up if Windows has no graphics driver installed. On some PCs with two graphics cards, the game used the weaker one. It should now switch to your NVIDIA card by itself. If you play with friends, everyone needs the new version. If the update doesn't show up, restart Steam. Your progress stays. If something still isn't right, tell us in the discussions or on Discord.",
+                "feedlabel": "Community Announcements",
+                "date": 1798641373,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1852363463777697",
+                "title": "Peel apart the entire planet in the upcoming co-op incremental Peel the Earth",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1852363463777697",
+                "is_external_url": true,
+                "author": "",
+                "contents": "Peel the Earth is an amusing sounding co-op incremental game, where you're tasked with stripping away the land from the entire planet. Read the full article here: https://www.gamingonlinux.com/2026/12/peel-apart-the-entire-planet-in-the-upcoming-co-op-incremental-peel-the-earth/ ",
+                "feedlabel": "GamingOnLinux",
+                "date": 1798627951,
+                "feedname": "GamingOnLinux",
+                "feed_type": 0,
+                "appid": 5818620
+            },
+            {
+                "gid": "1852363463776521",
+                "title": "The last bag now really holds 3,000 m\u00b2",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776521",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "We've updated the demo with the things you reported most. Game The last bag now holds its full 3,000 m\u00b2. Before, it was already full at about 2,050. The tape's outline only shows while you hold Q. Let go to throw the tape, or just tap Q to throw it right away. The vacuum no longer leaves tiny bits of grass behind. The last two speed upgrades for hand tools now make you as fast as the shop says. Performance The first start is faster, by about half a minute on weaker computers. There are new graphics settings for weaker computers: a \"Very low\" quality level, a frame rate limit and the 3D resolution. If your graphics card can't run the game, it now tells you, instead of showing you a black world. Mac The demo now runs on Macs with an Apple chip (M1 or newer). Mac, Windows and Linux players can play together. If you play with friends, everyone needs the new version. If the update doesn't show up, restart Steam. Your progress stays. Thanks to everyone who wrote to us! If something still isn't right, tell us in the discussions or on Discord.",
+                "feedlabel": "Community Announcements",
+                "date": 1798594456,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1852363463772951",
+                "title": "Fewer crashes, and robots that pay right away",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772951",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "We updated the demo. This update is mostly fixes. Crashes Quitting after you played with friends no longer crashes the game. On Windows, if your graphics card stops responding while the game loads and the game closes, the next start switches to DirectX 12 by itself. We can't promise that this fixes every crash, so please tell us if the game still closes. Game Robots that empty themselves now pay you right away, and they are much quieter. The tape now starts where you are looking. You can now start in 187 countries instead of 119, close to where people live. The tall grass in places like Venezuela no longer blocks your view. The end screen shows your play time to a hundredth of a second. Co-op Your friends' games no longer stutter when a robot empties its tank. Everyone needs the new version to play together. If Steam hasn't updated the demo yet, restart Steam. Your save stays as it is. If something breaks, please write in the discussions and tell us which graphics card you have.",
+                "feedlabel": "Community Announcements",
+                "date": 1798501112,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1852363463769393",
+                "title": "RTX 50 graphics cards and clearer signs",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463769393",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "Crashes If you have an RTX 50 graphics card on Windows, the game now starts in a different graphics mode right away. It looks the same. We don't know the cause of these crashes yet, so please tell us if it still happens. If you entered a launch option because of the crashes, please remove it. If the game closes while loading three times in a row, it now tries another graphics mode by itself. Settings > Display has a new entry, \"Open log folder\". The files in it help us a lot if you want to report a crash. Game If the tape or the dash isn't ready yet, you now see and hear it right away. A full bag is now shown right where you're working. Tall grass no longer blocks your view as much. The Earth in the main menu now looks different each time: by day, in the morning, in the evening or at night. Co-op The game now tells you if the host's computer stops responding for a few seconds. All players need the new version to play together, so please let Steam update the demo. If something breaks, please tell me which graphics card you have: peeltheearth@loerting.at",
+                "feedlabel": "Community Announcements",
+                "date": 1798405833,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1852363463768402",
+                "title": "More ground, better robots, two rolls at once",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463768402",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "Crashes On some graphics cards, the demo crashed on Windows. If that happens to you, the game now starts in a safer graphics mode next time. You don't have to do anything. If you entered a launch option because of the crashes, please remove it. More to do The fence stands farther out, so there's about 1.7 times as much ground. Your world grows too, and you keep everything. Next to water it grows less or not at all. New upgrade: robots peel strips up to 3.2 m wide instead of 1.2 m. New upgrade: carry two rolls of ground at once. One more step for the bag, the boots, the vacuum and the tape. Robots You can see what each robot's load is worth. Robots leave the ground right next to you for you. Less stuttering with many robots. Smoother Peeling and the map run more smoothly, and the game needs less graphics memory. The game closes right away when you quit. The game keeps two older backups of your save. With a controller, moving the left stick in a menu no longer switches the button prompts to keyboard and mouse. Thank you for all your feedback! If something breaks, please tell me which graphics card you have: peeltheearth@loerting.at",
+                "feedlabel": "Community Announcements",
+                "date": 1798379864,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620
+            },
+            {
+                "gid": "1852363463765958",
+                "title": "Fix for a freeze at your first tool",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463765958",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "I fixed a freeze of a few seconds that could happen when you bought your first tool.",
+                "feedlabel": "Community Announcements",
+                "date": 1798306141,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1852363463764204",
+                "title": "Fix for the loading screen",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463764204",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "On some computers, the game could get stuck on the loading screen, usually the first time you started it after installing or updating. That's fixed now. If the game still freezes or closes for you, please tell us which graphics card and how much memory (RAM) you have: peeltheearth@loerting.at",
+                "feedlabel": "Community Announcements",
+                "date": 1798245618,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1852363463763381",
+                "title": "Fixes for freezes and slow graphics",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763381",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "Some of you told us that the demo froze or ran slowly on your computer. Thank you, and sorry about that! We've updated the demo today: On some computers, the game could freeze for up to half a minute shortly after the very first start. We fixed that. On rare occasions, the game could close by itself or freeze while loading. We found the cause and fixed it. If your graphics card is too slow, the game now also lowers the graphics quality while you stand still and peel. It only does this if you've never picked a quality in the settings yourself. On 4K screens and in even larger windows, the graphics card has less to do now, unless you've picked a high quality yourself. The ground was missing on Linux computers with Intel graphics and on Snapdragon laptops. It should be there now. If another program is using your save file when the game starts, the game no longer replaces it with an older save. If the game still closes by itself or runs slowly for you, please tell us with the Feedback button in the main menu. The game can fill in your computer and its speed for you, and you can see everything before you send it. If you play with friends, everyone needs the new version.",
+                "feedlabel": "Community Announcements",
+                "date": 1798221921,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620,
+                "tags": [
+                    "patchnotes"
+                ]
+            },
+            {
+                "gid": "1852363463762145",
+                "title": "New skies, real mountains and an office for the Bureau",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762145",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "We've updated the demo again, and this time most of it is about how the Earth looks. {STEAM_CLAN_IMAGE}/46898336/f2a5ce9280cafdf1699e7d4f3cdb50aa4ab937d6.jpg At sunset, the sky now glows golden and pink, and at night you can see real stars and a hint of the Milky Way. When you zoom all the way out, the Earth looks like a photo from space, with real clouds, deep blue sea and white ice. From high above, mountains now have ridges and valleys, and forests are where they really are. The hut is now an office that somebody works in, with papers, a calendar and a desk lamp. {STEAM_CLAN_IMAGE}/46898336/1bb7f50cd2fdca9a6e863716d8ec3110f574efc2.jpg Playing got better too: Two dashes in a row now both take you the full 5 meters. Knives and scrapers now reach the last bits right at the fence. The main menu appears earlier when you start the demo for the first time. We corrected about 1,500 lines in 30 translations. We fixed many bugs. {STEAM_CLAN_IMAGE}/46898336/fe4d22e952d848c703322cd821cdc04d76306861.jpg If you play with friends, everyone needs the new version. If someone still has the old one, the game tells you who has to update.",
+                "feedlabel": "Community Announcements",
+                "date": 1798191828,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620
+            },
+            {
+                "gid": "1852363463760392",
+                "title": "The demo is longer now, and placing your pieces is much faster",
+                "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463760392",
+                "is_external_url": true,
+                "author": "kohlgames",
+                "contents": "We've updated the demo. The first minutes are better paced, and there is more to play before you reach the end. {STEAM_CLAN_IMAGE}/46898336/85d1bdbed73f0400a18a8a2b9935b6f6b571fe3c.gif You can buy the knife, the bag and more speed from your first visit to the upgrades. A whole load of pieces now goes onto the map in one quick burst. {STEAM_CLAN_IMAGE}/46898336/3d73659605fec59bc64df420ec453df53bba98f6.gif The dash is easier to control. {STEAM_CLAN_IMAGE}/46898336/5655a28e42039692d921e91ba94731aae480c422.gif The main menu now works with a controller or keyboard right after the start. We fixed many small bugs. If you already have a save, two things have changed for you: the robots' bigger tanks hold less (170 and 200 m\u00b2 instead of 250 and 500), and the vacuum is a little slower at the last Speed level. Thank you to everyone who told us the demo was too short!",
+                "feedlabel": "Community Announcements",
+                "date": 1798135997,
+                "feedname": "steam_community_announcements",
+                "feed_type": 1,
+                "appid": 5818620
+            }
+        ],
+        "count": 14
+    }
+}
