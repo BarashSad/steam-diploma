@@ -1,6 +1,6 @@
 {
-    "started_at": "2027-01-02T05:46:13.996271+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20270102_053610/rank_changes.csv",
+    "started_at": "2027-01-02T18:11:40.192762+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20270102_180323/rank_changes.csv",
     "selected_appid": "5818620",
     "selected_game_title": "Peel the Earth",
     "top_n": 1,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2027-01-02T05:46:13.996291+00:00",
+    "finished_at": "2027-01-02T18:11:40.192778+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
