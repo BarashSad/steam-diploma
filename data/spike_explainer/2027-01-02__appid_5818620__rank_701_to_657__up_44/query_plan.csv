@@ -1,0 +1,21 @@
+appid,game_title,query,query_group,priority,planned_provider,executed,skipped_reason,results_count
+5818620,Peel the Earth,"""Peel the Earth"" Steam",general,1,tavily,True,,5
+5818620,Peel the Earth,"""Peel the Earth"" trailer",general,1,tavily,True,,5
+5818620,Peel the Earth,"""Peel the Earth"" gameplay",general,1,tavily,True,,5
+5818620,Peel the Earth,"""Peel the Earth"" demo",general,1,tavily,True,,5
+5818620,Peel the Earth,"""Peel the Earth"" release date",general,1,tavily,True,,5
+5818620,Peel the Earth,"""Peel the Earth"" announcement",general,1,tavily,True,,5
+5818620,Peel the Earth,"""Peel the Earth"" preview",general,1,tavily,True,,5
+5818620,Peel the Earth,"""Peel the Earth"" review",general,1,tavily,True,,5
+5818620,Peel the Earth,"""Peel the Earth"" publisher",general,1,tavily,True,,5
+5818620,Peel the Earth,"""Peel the Earth"" developer",general,1,tavily,True,,5
+5818620,Peel the Earth,"site:pcgamer.com ""Peel the Earth""",press,2,tavily,False,General budget exhausted,0
+5818620,Peel the Earth,"site:rockpapershotgun.com ""Peel the Earth""",press,2,tavily,False,General budget exhausted,0
+5818620,Peel the Earth,"site:ign.com ""Peel the Earth""",press,2,tavily,False,General budget exhausted,0
+5818620,Peel the Earth,"site:gamespot.com ""Peel the Earth""",press,2,tavily,False,General budget exhausted,0
+5818620,Peel the Earth,"site:game8.co ""Peel the Earth""",press,2,tavily,False,General budget exhausted,0
+5818620,Peel the Earth,"site:reddit.com ""Peel the Earth""",social,3,tavily,True,,0
+5818620,Peel the Earth,"site:tiktok.com ""Peel the Earth""",social,4,tavily,True,,5
+5818620,Peel the Earth,"site:instagram.com ""Peel the Earth""",social,4,tavily,True,,5
+5818620,Peel the Earth,"site:x.com ""Peel the Earth""",social,4,tavily,True,,5
+5818620,Peel the Earth,"site: ""Peel the Earth""",social,4,tavily,True,,5

@@ -1,11 +1,11 @@
 {
-    "started_at": "2027-01-01T19:48:06.883747+00:00",
-    "input_diff_csv": "data/comparisons/comparison_20270101_193903/rank_changes.csv",
-    "selected_appid": "5631960",
-    "selected_game_title": "DeadBit: Extraction",
+    "started_at": "2027-01-02T05:46:13.996271+00:00",
+    "input_diff_csv": "data/comparisons/comparison_20270102_053610/rank_changes.csv",
+    "selected_appid": "5818620",
+    "selected_game_title": "Peel the Earth",
     "top_n": 1,
-    "old_snapshot_date": "2026-12-29",
-    "new_snapshot_date": "2027-01-01",
+    "old_snapshot_date": "2026-12-30",
+    "new_snapshot_date": "2027-01-02",
     "tavily_enabled": true,
     "tavily_queries_budget": 15,
     "tavily_queries_used": 15,
@@ -14,7 +14,7 @@
     "youtube_queries_used": 3,
     "social_search_enabled": true,
     "output_dir": "data/spike_explainer",
-    "finished_at": "2027-01-01T19:48:06.883764+00:00",
+    "finished_at": "2027-01-02T05:46:13.996291+00:00",
     "errors_count": 0,
     "skipped_queries_count": 5
 }
